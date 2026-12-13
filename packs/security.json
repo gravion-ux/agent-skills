@@ -1,0 +1,129 @@
+{
+  "name": "security",
+  "title": "Security & Bug Bounty Pack",
+  "description": "Flagship pack: hunt, verify, dedupe and report vulnerabilities, scope and run penetration tests, fix the classic web flaws, and keep secrets and dependencies clean. Curated from the security domain so an agent loads 30 routable skills instead of the full catalogue.",
+  "domain": "security",
+  "skill_count": 30,
+  "skills": [
+    {
+      "name": "hunt-verify-and-report-a-bug-bounty-finding",
+      "path": "skills/security/hunt-verify-and-report-a-bug-bounty-finding/SKILL.md"
+    },
+    {
+      "name": "triage-a-bug-bounty-finding",
+      "path": "skills/security/triage-a-bug-bounty-finding/SKILL.md"
+    },
+    {
+      "name": "dedupe-a-vulnerability-report",
+      "path": "skills/security/dedupe-a-vulnerability-report/SKILL.md"
+    },
+    {
+      "name": "write-a-vulnerability-report",
+      "path": "skills/security/write-a-vulnerability-report/SKILL.md"
+    },
+    {
+      "name": "triage-a-security-finding",
+      "path": "skills/security/triage-a-security-finding/SKILL.md"
+    },
+    {
+      "name": "scope-a-penetration-test",
+      "path": "skills/security/scope-a-penetration-test/SKILL.md"
+    },
+    {
+      "name": "plan-a-penetration-test",
+      "path": "skills/security/plan-a-penetration-test/SKILL.md"
+    },
+    {
+      "name": "design-a-privilege-escalation-test",
+      "path": "skills/security/design-a-privilege-escalation-test/SKILL.md"
+    },
+    {
+      "name": "test-object-level-authorisation-on-an-api",
+      "path": "skills/security/test-object-level-authorisation-on-an-api/SKILL.md"
+    },
+    {
+      "name": "write-a-security-test-case",
+      "path": "skills/security/write-a-security-test-case/SKILL.md"
+    },
+    {
+      "name": "fix-an-sql-injection",
+      "path": "skills/security/fix-an-sql-injection/SKILL.md"
+    },
+    {
+      "name": "fix-an-xss-vulnerability",
+      "path": "skills/security/fix-an-xss-vulnerability/SKILL.md"
+    },
+    {
+      "name": "add-input-validation-to-an-endpoint",
+      "path": "skills/security/add-input-validation-to-an-endpoint/SKILL.md"
+    },
+    {
+      "name": "enforce-authorisation-on-an-api",
+      "path": "skills/security/enforce-authorisation-on-an-api/SKILL.md"
+    },
+    {
+      "name": "implement-secure-file-uploads",
+      "path": "skills/security/implement-secure-file-uploads/SKILL.md"
+    },
+    {
+      "name": "implement-secure-session-handling",
+      "path": "skills/security/implement-secure-session-handling/SKILL.md"
+    },
+    {
+      "name": "store-passwords-safely",
+      "path": "skills/security/store-passwords-safely/SKILL.md"
+    },
+    {
+      "name": "configure-cors-safely",
+      "path": "skills/security/configure-cors-safely/SKILL.md"
+    },
+    {
+      "name": "add-security-headers-to-a-web-app",
+      "path": "skills/security/add-security-headers-to-a-web-app/SKILL.md"
+    },
+    {
+      "name": "secure-a-public-api-surface",
+      "path": "skills/security/secure-a-public-api-surface/SKILL.md"
+    },
+    {
+      "name": "detect-secret-leaks-in-ci",
+      "path": "skills/security/detect-secret-leaks-in-ci/SKILL.md"
+    },
+    {
+      "name": "respond-to-a-leaked-secret",
+      "path": "skills/security/respond-to-a-leaked-secret/SKILL.md"
+    },
+    {
+      "name": "rotate-a-compromised-api-key",
+      "path": "skills/security/rotate-a-compromised-api-key/SKILL.md"
+    },
+    {
+      "name": "scan-dependencies-for-known-vulnerabilities",
+      "path": "skills/security/scan-dependencies-for-known-vulnerabilities/SKILL.md"
+    },
+    {
+      "name": "set-up-a-vulnerability-scanning-gate",
+      "path": "skills/security/set-up-a-vulnerability-scanning-gate/SKILL.md"
+    },
+    {
+      "name": "verify-software-supply-chain-integrity",
+      "path": "skills/security/verify-software-supply-chain-integrity/SKILL.md"
+    },
+    {
+      "name": "triage-a-dependency-confusion-risk",
+      "path": "skills/security/triage-a-dependency-confusion-risk/SKILL.md"
+    },
+    {
+      "name": "threat-model-a-new-feature",
+      "path": "skills/security/threat-model-a-new-feature/SKILL.md"
+    },
+    {
+      "name": "review-code-for-injection-risks",
+      "path": "skills/security/review-code-for-injection-risks/SKILL.md"
+    },
+    {
+      "name": "review-permissions-in-an-iam-policy",
+      "path": "skills/security/review-permissions-in-an-iam-policy/SKILL.md"
+    }
+  ]
+}

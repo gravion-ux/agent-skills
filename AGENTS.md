@@ -53,6 +53,9 @@ the uniqueness rules; the test suite enforces the per-domain skill counts.
 | `src/agentskills/data/catalog.json` | Generated machine-readable index, shipped in the wheel |
 | `scripts/` | `generate_skills.py`, `build_index.py`, `validate_skills.py`, `scan-secrets.py` |
 | `catalog/CATALOG.md` | Generated human-readable catalogue mirror |
+| `index.json` | Generated slim public index (name, description, domain, path) for external routers |
+| `packs/` | Hand-curated pack manifests (10–30 skills each); every entry must exist in `index.json` |
+| `scripts/lint_descriptions.py` | Description trigger-quality lint (presence, length, "Use when", duplicates) |
 | `docs/` | Architecture, format, routing and contribution guides |
 
 `skills/master/SKILL.md` is the one file under `skills/` that is **hand-written**. The

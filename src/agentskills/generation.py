@@ -219,6 +219,30 @@ def render_index_json(skills: Sequence[Skill], version: str) -> str:
     return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
 
 
+def render_public_index_json(skills: Sequence[Skill], version: str) -> str:
+    """Render the slim public index: name, description, domain and path per skill.
+
+    This is the file external routers and pack installers consume, so it stays
+    small (one entry per skill, no bodies) while ``catalog.json`` remains the
+    full packaged index.
+    """
+    payload = {
+        "version": version,
+        "generated_from": "catalog/source",
+        "skill_count": len(skills),
+        "skills": [
+            {
+                "name": skill.name,
+                "description": skill.description,
+                "domain": skill.domain,
+                "path": f"skills/{skill.domain}/{skill.name}/SKILL.md",
+            }
+            for skill in sorted(skills, key=lambda item: (item.domain, item.name))
+        ],
+    }
+    return json.dumps(payload, indent=2, ensure_ascii=False) + "\n"
+
+
 def render_catalog_markdown(skills: Sequence[Skill], version: str) -> str:
     """Render the human-readable catalogue mirror."""
     by_domain: dict[str, list[Skill]] = {}
@@ -316,6 +340,12 @@ def generate(
     index_path.write_text(render_index_json(skills, version), encoding="utf-8", newline="\n")
     written.append(index_path)
 
+    public_index_path = root / "index.json"
+    public_index_path.write_text(
+        render_public_index_json(skills, version), encoding="utf-8", newline="\n"
+    )
+    written.append(public_index_path)
+
     catalog_path = root / "catalog" / "CATALOG.md"
     catalog_path.parent.mkdir(parents=True, exist_ok=True)
     catalog_path.write_text(
@@ -341,6 +371,7 @@ __all__ = [
     "render_frontmatter",
     "render_index_json",
     "render_master_appendix",
+    "render_public_index_json",
     "render_router_markdown",
     "render_skill_markdown",
 ]

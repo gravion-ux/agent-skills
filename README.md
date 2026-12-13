@@ -133,6 +133,14 @@ for hit in route(catalogue, "write a migration runbook", top=5):
 The three layers are complementary: the scorer narrows 1,224 skills to a shortlist, the
 routers give structural context, and the master skill applies judgement.
 
+**External routers and packs.** [`index.json`](index.json) is the slim public index —
+name, description, domain and path for every skill — for tools that route without
+installing the package. [`packs/`](packs/README.md) holds curated 10–30 skill subsets
+(flagship: the [security & bug bounty pack](packs/security.json)) so an agent loads one
+job's worth of skills instead of ~120k tokens of catalogue metadata.
+`scripts/lint_descriptions.py` guards the trigger surface: every description must say
+what the skill does and when to use it, within spec length, with no duplicates.
+
 ## Skill file format
 
 Every leaf skill is a `SKILL.md` with YAML frontmatter and nine sections in a fixed order:
@@ -175,6 +183,8 @@ Full rules and an annotated example: [`docs/SKILL_FORMAT.md`](docs/SKILL_FORMAT.
 ```text
 catalog/source/     hand-authored source of truth (one module per domain)
 catalog/CATALOG.md  generated human-readable catalogue
+index.json          generated slim public index (name/description/domain/path)
+packs/              curated skill-pack manifests (see packs/README.md)
 skills/             generated leaf skills + the hand-written master skill
 routers/            generated per-domain routers
 src/agentskills/    the installable package (router, generator, validator, CLI)
