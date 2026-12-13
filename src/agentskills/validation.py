@@ -59,7 +59,11 @@ def validate_skill_file(path: Path, expected_name: str) -> list[Finding]:
     for key in fields:
         if key not in SPEC_FRONTMATTER:
             findings.append(
-                Finding("error", str(path), f"frontmatter field '{key}' is not in the Agent Skills spec")
+                Finding(
+                    "error",
+                    str(path),
+                    f"frontmatter field '{key}' is not in the Agent Skills spec",
+                )
             )
 
     name = str(fields.get("name", ""))
