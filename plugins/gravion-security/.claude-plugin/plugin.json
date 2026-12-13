@@ -1,0 +1,9 @@
+{
+  "name": "gravion-security",
+  "description": "Bug bounty and WordPress security workflow: scope, dedupe, lab verification, patch-diff triage and report drafting, with read-only reviewer subagents.",
+  "version": "0.1.0",
+  "author": { "name": "Priyanshu Kumar Thakur" },
+  "homepage": "https://github.com/gravion-ux/agent-skills",
+  "license": "MIT",
+  "keywords": ["security", "bug-bounty", "wordpress", "penetration-testing"]
+}

@@ -28,6 +28,23 @@
       "skills": [
         "./skills/security"
       ]
+    },
+    {
+      "name": "gravion-security",
+      "source": "./plugins/gravion-security",
+      "description": "Bug bounty and WordPress security workflow subagents: scope checker, dedupe analyst, false-positive verifier, report writer.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Priyanshu Kumar Thakur"
+      },
+      "homepage": "https://github.com/gravion-ux/agent-skills",
+      "license": "MIT",
+      "keywords": [
+        "security",
+        "bug-bounty",
+        "wordpress",
+        "subagents"
+      ]
     }
   ]
 }
