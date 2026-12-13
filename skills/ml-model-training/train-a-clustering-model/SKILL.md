@@ -1,9 +1,11 @@
 ---
 name: train-a-clustering-model
 description: Fit a clustering model and document the structure of its discovered groups. Use when the user needs to discover unlabeled groups in training data.
-domain: ml-model-training
-tags: [clustering, unsupervised-learning, model-training]
-triggers: ["train clustering model", "fit clustering model", "cluster training data"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: clustering, unsupervised-learning, model-training
+  triggers: train clustering model; fit clustering model; cluster training data
 ---
 
 # Fit a clustering model and document the structure of its discovered groups

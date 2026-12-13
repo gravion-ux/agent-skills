@@ -1,9 +1,11 @@
 ---
 name: analyse-a-slow-dashboard-query
 description: Analyze a slow dashboard query and improve its measured latency without changing results. Use when the user needs to speed up a dashboard query with filters or aggregations.
-domain: databases
-tags: [dashboards, query-performance, analytics]
-triggers: ["analyse a slow dashboard query", "slow analytics dashboard sql", "speed up dashboard query"]
+license: MIT
+metadata:
+  domain: databases
+  tags: dashboards, query-performance, analytics
+  triggers: analyse a slow dashboard query; slow analytics dashboard sql; speed up dashboard query
 ---
 
 # Analyze a slow dashboard query and improve its measured latency without changing results

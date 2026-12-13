@@ -1,9 +1,11 @@
 ---
 name: protect-a-service-with-a-rate-limit
 description: Protect a service with a distributed rate limit keyed to abuse-prone request dimensions. Use when the user wants an endpoint or service shielded from excessive or abusive request volume.
-domain: security
-tags: [rate-limiting, abuse-prevention, service-protection]
-triggers: ["protect a service with a rate limit", "throttle abusive api traffic", "add distributed request limiting"]
+license: MIT
+metadata:
+  domain: security
+  tags: rate-limiting, abuse-prevention, service-protection
+  triggers: protect a service with a rate limit; throttle abusive api traffic; add distributed request limiting
 ---
 
 # Protect a service with a distributed rate limit keyed to abuse-prone request dimensions

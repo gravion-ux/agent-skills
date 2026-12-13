@@ -1,9 +1,11 @@
 ---
 name: triage-a-security-finding
 description: Triage a security finding by confirming exploitability, impact, and the first safe fix. Use when the user has a new security finding that needs validation and prioritisation.
-domain: security
-tags: [finding-triage, severity-assessment, remediation]
-triggers: ["triage a security finding", "validate and prioritise a vulnerability report", "decide the severity and fix order for a finding"]
+license: MIT
+metadata:
+  domain: security
+  tags: finding-triage, severity-assessment, remediation
+  triggers: triage a security finding; validate and prioritise a vulnerability report; decide the severity and fix order for a finding
 ---
 
 # Triage a security finding by confirming exploitability, impact, and the first safe fix

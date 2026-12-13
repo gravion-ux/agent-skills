@@ -1,9 +1,11 @@
 ---
 name: track-citations-and-sources
 description: Maintain a citation ledger that links every claim to a dated, accessible source. Use when the user needs repeatable citation tracking across a multi-source investigation.
-domain: research
-tags: [citation-ledger, source-tracking, audit-trail]
-triggers: ["research citation tracker", "track research citations and sources"]
+license: MIT
+metadata:
+  domain: research
+  tags: citation-ledger, source-tracking, audit-trail
+  triggers: research citation tracker; track research citations and sources
 ---
 
 # Maintain a citation ledger that links every claim to a dated, accessible source

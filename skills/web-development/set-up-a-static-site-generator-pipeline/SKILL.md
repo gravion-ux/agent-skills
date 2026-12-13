@@ -1,9 +1,11 @@
 ---
 name: set-up-a-static-site-generator-pipeline
 description: Set up a static site generator pipeline that builds every page and deploys the output cleanly. Use when the user wants a documentation or content site built from a static generator.
-domain: web-development
-tags: [static-site, build-pipeline, documentation]
-triggers: ["static site generator pipeline", "build a docs site from markdown", "set up a static site build"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: static-site, build-pipeline, documentation
+  triggers: static site generator pipeline; build a docs site from markdown; set up a static site build
 ---
 
 # Set up a static site generator pipeline that builds every page and deploys the output cleanly

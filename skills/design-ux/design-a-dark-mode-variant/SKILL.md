@@ -1,9 +1,11 @@
 ---
 name: design-a-dark-mode-variant
 description: Design a dark-mode variant that preserves hierarchy, legibility, and brand intent. Use when the user needs to adapt an existing visual system to dark appearance.
-domain: design-ux
-tags: [dark-mode, theming, colour-system, design-tokens]
-triggers: ["dark mode variant", "design a dark mode variant", "create a dark theme for a ui"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: dark-mode, theming, colour-system, design-tokens
+  triggers: dark mode variant; design a dark mode variant; create a dark theme for a ui
 ---
 
 # Design a dark-mode variant that preserves hierarchy, legibility, and brand intent

@@ -1,9 +1,11 @@
 ---
 name: remove-a-dependency-safely
 description: Remove an unused dependency after verifying imports, plugins, runtime features, and lockfile effects. Use when the user wants an unused package removed from a maintained project.
-domain: software-engineering
-tags: [dependencies, cleanup, dependency-audit]
-triggers: ["remove dependency safely", "drop unused package", "prune project dependency"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: dependencies, cleanup, dependency-audit
+  triggers: remove dependency safely; drop unused package; prune project dependency
 ---
 
 # Remove an unused dependency after verifying imports, plugins, runtime features, and lockfile effects

@@ -1,9 +1,11 @@
 ---
 name: write-podcast-show-notes
 description: Write show notes with a summary, timestamps, links and episode credits. Use when the user wants publishable notes for a podcast episode.
-domain: content-creation
-tags: [podcast, show-notes, transcript]
-triggers: ["write podcast show notes", "episode notes for my podcast", "podcast timestamps and links"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: podcast, show-notes, transcript
+  triggers: write podcast show notes; episode notes for my podcast; podcast timestamps and links
 ---
 
 # Write show notes with a summary, timestamps, links and episode credits

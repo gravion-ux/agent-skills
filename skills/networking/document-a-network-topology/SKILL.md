@@ -1,9 +1,11 @@
 ---
 name: document-a-network-topology
 description: Document a network topology that maps links, boundaries, owners, and verified paths. Use when the user needs an accurate record of how network components connect in production.
-domain: networking
-tags: [topology, documentation, network-map, inventory]
-triggers: ["document a network topology", "create a diagram of our network", "map the connections between network devices"]
+license: MIT
+metadata:
+  domain: networking
+  tags: topology, documentation, network-map, inventory
+  triggers: document a network topology; create a diagram of our network; map the connections between network devices
 ---
 
 # Document a network topology that maps links, boundaries, owners, and verified paths

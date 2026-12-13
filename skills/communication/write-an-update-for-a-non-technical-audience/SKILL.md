@@ -1,9 +1,11 @@
 ---
 name: write-an-update-for-a-non-technical-audience
 description: Explain a technical update to a non-technical audience in terms of what it means for them. Use when the user needs to communicate technical work to people who do not work with the system.
-domain: communication
-tags: [non-technical, explainer, update]
-triggers: ["write an update for a non technical audience", "explain this to the client in plain words", "translate technical work for leadership"]
+license: MIT
+metadata:
+  domain: communication
+  tags: non-technical, explainer, update
+  triggers: write an update for a non technical audience; explain this to the client in plain words; translate technical work for leadership
 ---
 
 # Explain a technical update to a non-technical audience in terms of what it means for them

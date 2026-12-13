@@ -1,9 +1,11 @@
 ---
 name: persist-local-state-on-a-device
 description: Persist device-local state with a versioned schema, atomic writes, and recovery defaults. Use when the user needs an app to retain state safely on one device.
-domain: mobile-desktop
-tags: [local-state, persistence, device-storage]
-triggers: ["device local state", "persist state on a device", "recover saved app state"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: local-state, persistence, device-storage
+  triggers: device local state; persist state on a device; recover saved app state
 ---
 
 # Persist device-local state with a versioned schema, atomic writes, and recovery defaults

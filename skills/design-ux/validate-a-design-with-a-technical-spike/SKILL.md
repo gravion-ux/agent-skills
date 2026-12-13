@@ -1,9 +1,11 @@
 ---
 name: validate-a-design-with-a-technical-spike
 description: Validate a design with a focused technical spike that tests its riskiest assumption. Use when the user needs evidence that a proposed design is feasible before full implementation.
-domain: design-ux
-tags: [technical-spike, prototyping, feasibility, engineering-validation]
-triggers: ["design technical spike", "validate a design with a technical spike", "run a design feasibility spike"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: technical-spike, prototyping, feasibility, engineering-validation
+  triggers: design technical spike; validate a design with a technical spike; run a design feasibility spike
 ---
 
 # Validate a design with a focused technical spike that tests its riskiest assumption

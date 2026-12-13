@@ -1,9 +1,11 @@
 ---
 name: add-analytics-and-track-events
 description: Instrument a website with a named analytics event taxonomy, consent controls, and privacy-safe payloads. Use when the user wants measurable interactions tracked on a website.
-domain: web-development
-tags: [web-analytics, event-tracking, privacy-safe-events]
-triggers: ["web analytics event tracking", "track named events in a web analytics tool", "instrument a website with consent-aware analytics"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: web-analytics, event-tracking, privacy-safe-events
+  triggers: web analytics event tracking; track named events in a web analytics tool; instrument a website with consent-aware analytics
 ---
 
 # Instrument a website with a named analytics event taxonomy, consent controls, and privacy-safe payloads

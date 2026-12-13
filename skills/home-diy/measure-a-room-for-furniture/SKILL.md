@@ -1,9 +1,11 @@
 ---
 name: measure-a-room-for-furniture
 description: Measure a room properly so new furniture fits with clearance to spare. Use when the user wants to buy furniture and needs the room measured first.
-domain: home-diy
-tags: [measuring, furniture, planning]
-triggers: ["measure a room for furniture", "room measurements before buying a sofa", "will this furniture fit my room"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: measuring, furniture, planning
+  triggers: measure a room for furniture; room measurements before buying a sofa; will this furniture fit my room
 ---
 
 # Measure a room properly so new furniture fits with clearance to spare

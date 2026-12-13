@@ -1,9 +1,11 @@
 ---
 name: design-a-model-in-the-loop-classifier
 description: Design a model-based classifier with labeled examples, calibrated thresholds, and a safe fallback. Use when the user wants an LLM to classify incoming records on a fixed taxonomy.
-domain: llm-engineering
-tags: [classification, thresholds, evaluation, fallbacks]
-triggers: ["model in loop classifier", "llm classification prompt", "classify records with confidence"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: classification, thresholds, evaluation, fallbacks
+  triggers: model in loop classifier; llm classification prompt; classify records with confidence
 ---
 
 # Design a model-based classifier with labeled examples, calibrated thresholds, and a safe fallback

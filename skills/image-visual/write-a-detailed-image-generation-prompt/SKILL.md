@@ -1,9 +1,11 @@
 ---
 name: write-a-detailed-image-generation-prompt
 description: Write a detailed image-generation prompt that fixes subject, composition, lighting, and finish. Use when the user needs a production-ready prompt for a specific still image.
-domain: image-visual
-tags: [image-prompt, generation, composition]
-triggers: ["detailed image generation prompt", "write an image prompt", "prompt for a still image"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: image-prompt, generation, composition
+  triggers: detailed image generation prompt; write an image prompt; prompt for a still image
 ---
 
 # Write a detailed image-generation prompt that fixes subject, composition, lighting, and finish

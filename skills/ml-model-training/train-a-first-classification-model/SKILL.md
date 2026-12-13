@@ -1,9 +1,11 @@
 ---
 name: train-a-first-classification-model
 description: Build a classification model and measure its errors on an untouched test set. Use when the user needs to train and evaluate a first classification model.
-domain: ml-model-training
-tags: [classification, model-training, binary-classifier]
-triggers: ["train first classification model", "first classification model", "train binary classifier"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: classification, model-training, binary-classifier
+  triggers: train first classification model; first classification model; train binary classifier
 ---
 
 # Build a classification model and measure its errors on an untouched test set

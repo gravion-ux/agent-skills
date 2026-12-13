@@ -1,9 +1,11 @@
 ---
 name: review-privileged-access-requests
 description: Review a privileged access request against the justification, the scope and the expiry. Use when the user must decide whether to grant temporary elevated access.
-domain: security
-tags: [access-review, privilege, approval]
-triggers: ["review a privileged access request", "approve temporary elevated access", "decide on a standing admin request"]
+license: MIT
+metadata:
+  domain: security
+  tags: access-review, privilege, approval
+  triggers: review a privileged access request; approve temporary elevated access; decide on a standing admin request
 ---
 
 # Review a privileged access request against the justification, the scope and the expiry

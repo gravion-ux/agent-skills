@@ -1,9 +1,11 @@
 ---
 name: review-a-balance-sheet
 description: Review a balance sheet by testing whether each balance is supported and current. Use when the user wants to check a balance sheet for accuracy and risk before it is filed or used.
-domain: finance-accounting
-tags: [balance-sheet, review, audit]
-triggers: ["review a balance sheet", "check the balance sheet for errors", "sanity check my statement of financial position"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: balance-sheet, review, audit
+  triggers: review a balance sheet; check the balance sheet for errors; sanity check my statement of financial position
 ---
 
 # Review a balance sheet by testing whether each balance is supported and current

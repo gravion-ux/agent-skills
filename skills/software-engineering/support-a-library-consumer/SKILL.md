@@ -1,9 +1,11 @@
 ---
 name: support-a-library-consumer
 description: Resolve a library consumer issue with a minimal compatibility fix, focused regression test, and usage guidance. Use when the user is supporting a downstream consumer of a published library.
-domain: software-engineering
-tags: [library-support, compatibility, consumers]
-triggers: ["support a library consumer", "fix a downstream library issue"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: library-support, compatibility, consumers
+  triggers: support a library consumer; fix a downstream library issue
 ---
 
 # Resolve a library consumer issue with a minimal compatibility fix, focused regression test, and usage guidance

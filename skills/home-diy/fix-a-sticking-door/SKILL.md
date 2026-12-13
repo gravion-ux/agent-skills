@@ -1,9 +1,11 @@
 ---
 name: fix-a-sticking-door
 description: Fix a sticking door by finding where it binds and correcting that point first. Use when the user has a door that sticks, catches or takes force to close.
-domain: home-diy
-tags: [doors, repair, trimming]
-triggers: ["fix a sticking door", "door catches on the frame", "door rubs and will not close"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: doors, repair, trimming
+  triggers: fix a sticking door; door catches on the frame; door rubs and will not close
 ---
 
 # Fix a sticking door by finding where it binds and correcting that point first

@@ -1,9 +1,11 @@
 ---
 name: parse-structured-tool-arguments
 description: Parse structured tool arguments into validated objects and report malformed calls precisely. Use when the user needs to validate model-generated arguments before passing them to a tool.
-domain: llm-engineering
-tags: [schema, parsing, validation, tool-calling]
-triggers: ["parse tool arguments", "validate structured tool arguments", "handle malformed tool calls"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: schema, parsing, validation, tool-calling
+  triggers: parse tool arguments; validate structured tool arguments; handle malformed tool calls
 ---
 
 # Parse structured tool arguments into validated objects and report malformed calls precisely

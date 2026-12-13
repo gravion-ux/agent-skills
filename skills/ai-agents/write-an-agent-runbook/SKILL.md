@@ -1,9 +1,11 @@
 ---
 name: write-an-agent-runbook
 description: Write an agent runbook with actionable diagnosis, containment, rollback, and escalation steps. Use when the user needs a reliable operational guide for an agent service or workflow.
-domain: ai-agents
-tags: [runbooks, operations, incident-response]
-triggers: ["write an agent runbook", "create an operational guide for an agent", "document agent incident procedures"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: runbooks, operations, incident-response
+  triggers: write an agent runbook; create an operational guide for an agent; document agent incident procedures
 ---
 
 # Write an agent runbook with actionable diagnosis, containment, rollback, and escalation steps

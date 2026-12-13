@@ -1,9 +1,11 @@
 ---
 name: add-structured-request-logging
 description: Add structured request logs with stable fields, correlation identifiers, and secret-safe redaction. Use when the user needs searchable logs for incoming service requests.
-domain: observability
-tags: [logging, structured-logs, redaction]
-triggers: ["add structured request logging", "structured logs for requests", "log requests as json"]
+license: MIT
+metadata:
+  domain: observability
+  tags: logging, structured-logs, redaction
+  triggers: add structured request logging; structured logs for requests; log requests as json
 ---
 
 # Add structured request logs with stable fields, correlation identifiers, and secret-safe redaction

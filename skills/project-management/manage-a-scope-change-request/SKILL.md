@@ -1,9 +1,11 @@
 ---
 name: manage-a-scope-change-request
 description: Evaluate a scope change against value, capacity, dependencies, and impact before approving it. Use when the user needs to assess a proposed change to committed project scope.
-domain: project-management
-tags: [scope-change, change-control, trade-offs]
-triggers: ["manage a scope change request", "evaluate a project scope change", "approve a scope change"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: scope-change, change-control, trade-offs
+  triggers: manage a scope change request; evaluate a project scope change; approve a scope change
 ---
 
 # Evaluate a scope change against value, capacity, dependencies, and impact before approving it

@@ -1,9 +1,11 @@
 ---
 name: optimise-a-landing-page-for-conversion
 description: Optimise a landing page by finding the one point where visitors leave. Use when the user wants to improve the conversion rate of an existing landing page.
-domain: sales-marketing
-tags: [conversion, landing-page, testing]
-triggers: ["optimise a landing page for conversion", "improve my landing page conversion rate", "why do visitors leave my page"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: conversion, landing-page, testing
+  triggers: optimise a landing page for conversion; improve my landing page conversion rate; why do visitors leave my page
 ---
 
 # Optimise a landing page by finding the one point where visitors leave

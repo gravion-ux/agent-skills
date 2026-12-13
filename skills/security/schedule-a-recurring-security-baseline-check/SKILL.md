@@ -1,9 +1,11 @@
 ---
 name: schedule-a-recurring-security-baseline-check
 description: Set up a recurring security baseline check that fails on drift and records the result. Use when the user wants configuration drift against the security baseline detected on a schedule.
-domain: security
-tags: [baseline, drift, scheduling]
-triggers: ["set up a recurring security baseline check", "fail a security baseline on drift", "run a periodic security configuration review"]
+license: MIT
+metadata:
+  domain: security
+  tags: baseline, drift, scheduling
+  triggers: set up a recurring security baseline check; fail a security baseline on drift; run a periodic security configuration review
 ---
 
 # Set up a recurring security baseline check that fails on drift and records the result

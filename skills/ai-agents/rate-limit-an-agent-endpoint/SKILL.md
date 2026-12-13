@@ -1,9 +1,11 @@
 ---
 name: rate-limit-an-agent-endpoint
 description: Rate-limit an agent endpoint by identity while returning clear retry guidance and usable metrics. Use when the user needs to protect an agent service from excessive or abusive request volume.
-domain: ai-agents
-tags: [rate-limiting, quotas, endpoint-protection]
-triggers: ["rate limit an agent endpoint", "throttle requests to an agent service", "enforce agent API quotas"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: rate-limiting, quotas, endpoint-protection
+  triggers: rate limit an agent endpoint; throttle requests to an agent service; enforce agent API quotas
 ---
 
 # Rate-limit an agent endpoint by identity while returning clear retry guidance and usable metrics

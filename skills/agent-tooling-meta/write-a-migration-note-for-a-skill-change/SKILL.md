@@ -1,9 +1,11 @@
 ---
 name: write-a-migration-note-for-a-skill-change
 description: Write a migration note that tells the people using a skill exactly what changed for them. Use when the user changes a skill in a way that alters how it should be called or used.
-domain: agent-tooling-meta
-tags: [migration-note, communication, changelog]
-triggers: ["write a migration note for a skill change", "tell users what changed in my skill", "breaking change note for a skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: migration-note, communication, changelog
+  triggers: write a migration note for a skill change; tell users what changed in my skill; breaking change note for a skill
 ---
 
 # Write a migration note that tells the people using a skill exactly what changed for them

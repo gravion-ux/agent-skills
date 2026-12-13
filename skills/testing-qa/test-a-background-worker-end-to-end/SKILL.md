@@ -1,9 +1,11 @@
 ---
 name: test-a-background-worker-end-to-end
 description: Test a background worker end to end by enqueueing a job and asserting its committed effect. Use when the user wants proof that a queued job completes and writes the right result.
-domain: testing-qa
-tags: [end-to-end-testing, background-jobs, queue]
-triggers: ["test a background worker end to end", "test a queued job processing", "assert a worker job side effect"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: end-to-end-testing, background-jobs, queue
+  triggers: test a background worker end to end; test a queued job processing; assert a worker job side effect
 ---
 
 # Test a background worker end to end by enqueueing a job and asserting its committed effect

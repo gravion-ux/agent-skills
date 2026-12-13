@@ -1,9 +1,11 @@
 ---
 name: implement-infinite-scroll-safely
 description: Implement infinite scroll with guarded pagination, scroll restoration, and an explicit retry path. Use when the user wants a long feed that loads more rows as the reader reaches the end.
-domain: web-development
-tags: [infinite-scroll, pagination, resilience]
-triggers: ["infinite scroll feed", "load more rows while scrolling", "implement infinite scroll"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: infinite-scroll, pagination, resilience
+  triggers: infinite scroll feed; load more rows while scrolling; implement infinite scroll
 ---
 
 # Implement infinite scroll with guarded pagination, scroll restoration, and an explicit retry path

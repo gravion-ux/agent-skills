@@ -1,9 +1,11 @@
 ---
 name: upload-a-file-with-progress
 description: Upload a file with progress feedback, cancellation, and validation before transfer starts. Use when the user wants a file upload that reports progress and can be cancelled.
-domain: web-development
-tags: [file-upload, progress, resilience]
-triggers: ["file upload with progress", "show upload progress for a file", "cancelable file upload"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: file-upload, progress, resilience
+  triggers: file upload with progress; show upload progress for a file; cancelable file upload
 ---
 
 # Upload a file with progress feedback, cancellation, and validation before transfer starts

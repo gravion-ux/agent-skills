@@ -1,9 +1,11 @@
 ---
 name: manage-data-encryption-at-rest
 description: Protect stored data with managed encryption keys, key rotation and access logging for every dataset. Use when the user needs data at rest encrypted and key handling under explicit control.
-domain: data-engineering
-tags: [encryption, key-management, security]
-triggers: ["encryption at rest", "manage encryption keys for data", "encrypt warehouse storage"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: encryption, key-management, security
+  triggers: encryption at rest; manage encryption keys for data; encrypt warehouse storage
 ---
 
 # Protect stored data with managed encryption keys, key rotation and access logging for every dataset

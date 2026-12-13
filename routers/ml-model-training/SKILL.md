@@ -1,9 +1,11 @@
 ---
 name: router-ml-model-training
 description: Route work in the Machine learning and model training domain to the right leaf skill. Use when a task clearly belongs to ml-model-training.
-domain: ml-model-training
-tags: [router, routing, ml-model-training]
-triggers: ["route a ml-model-training task", "which ml-model-training skill should I use"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: router, routing, ml-model-training
+  triggers: route a ml-model-training task; which ml-model-training skill should I use
 ---
 
 # Machine learning and model training router

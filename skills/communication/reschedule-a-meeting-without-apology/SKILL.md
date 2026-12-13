@@ -1,9 +1,11 @@
 ---
 name: reschedule-a-meeting-without-apology
 description: Reschedule a meeting by offering two concrete times and keeping the reason to one line. Use when the user needs to move a meeting without over-apologising for it.
-domain: communication
-tags: [reschedule, meeting, email]
-triggers: ["reschedule a meeting without apologising", "move a meeting to a different time", "propose new times for our call"]
+license: MIT
+metadata:
+  domain: communication
+  tags: reschedule, meeting, email
+  triggers: reschedule a meeting without apologising; move a meeting to a different time; propose new times for our call
 ---
 
 # Reschedule a meeting by offering two concrete times and keeping the reason to one line

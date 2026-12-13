@@ -1,9 +1,11 @@
 ---
 name: handle-a-network-failure-gracefully
 description: Handle a network failure with a clear error state, a retry action, and preserved user input. Use when the user wants a page that degrades gracefully when a request or asset fails to load.
-domain: web-development
-tags: [error-handling, network, resilience]
-triggers: ["handle network failure", "graceful error state for a failed request", "retry when the request fails"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: error-handling, network, resilience
+  triggers: handle network failure; graceful error state for a failed request; retry when the request fails
 ---
 
 # Handle a network failure with a clear error state, a retry action, and preserved user input

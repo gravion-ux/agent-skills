@@ -1,9 +1,11 @@
 ---
 name: run-a-compliance-gap-assessment
 description: Map a compliance obligation to the current control and record the gap with a dated action. Use when the user wants to find where a standard is not yet met.
-domain: security
-tags: [compliance, gap-analysis, control]
-triggers: ["run a compliance gap assessment", "map a standard to the current controls", "find where compliance is not met"]
+license: MIT
+metadata:
+  domain: security
+  tags: compliance, gap-analysis, control
+  triggers: run a compliance gap assessment; map a standard to the current controls; find where compliance is not met
 ---
 
 # Map a compliance obligation to the current control and record the gap with a dated action

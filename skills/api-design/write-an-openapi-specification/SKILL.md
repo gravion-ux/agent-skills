@@ -1,9 +1,11 @@
 ---
 name: write-an-openapi-specification
 description: Writes an OpenAPI contract that captures schemas, operations, and error responses. Use when the user needs an executable or implementation-ready description of an HTTP API.
-domain: api-design
-tags: [openapi, api-specification, documentation]
-triggers: ["openapi specification", "write an openapi spec", "document an http api in openapi"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: openapi, api-specification, documentation
+  triggers: openapi specification; write an openapi spec; document an http api in openapi
 ---
 
 # Writes an OpenAPI contract that captures schemas, operations, and error responses

@@ -1,9 +1,11 @@
 ---
 name: choose-travel-insurance
 description: Choose travel insurance that covers the actual risks of the trip rather than the cheapest policy. Use when the user wants to buy travel insurance for an upcoming trip.
-domain: travel-lifestyle
-tags: [insurance, cover, travel]
-triggers: ["choose travel insurance", "what travel insurance cover do I need", "compare travel insurance policies"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: insurance, cover, travel
+  triggers: choose travel insurance; what travel insurance cover do I need; compare travel insurance policies
 ---
 
 # Choose travel insurance that covers the actual risks of the trip rather than the cheapest policy

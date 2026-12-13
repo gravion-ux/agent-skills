@@ -1,9 +1,11 @@
 ---
 name: verify-a-deployment-after-release
 description: Confirm a released service is healthy, reachable, and behaving as expected before closing the change. Use when the user wants post-release verification that a deployment completed correctly.
-domain: devops-cloud
-tags: [verification, post-release, health-check, observability]
-triggers: ["verify a deployment after release", "post release deployment verification", "confirm deployment health"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: verification, post-release, health-check, observability
+  triggers: verify a deployment after release; post release deployment verification; confirm deployment health
 ---
 
 # Confirm a released service is healthy, reachable, and behaving as expected before closing the change

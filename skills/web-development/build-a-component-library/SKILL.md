@@ -1,9 +1,11 @@
 ---
 name: build-a-component-library
 description: Assemble a reusable, documented component library with typed props and consistent visual states. Use when the user wants a shared set of reusable interface components for a product.
-domain: web-development
-tags: [component-library, design-system, reuse]
-triggers: ["build a component library", "create reusable ui components", "component library for our product"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: component-library, design-system, reuse
+  triggers: build a component library; create reusable ui components; component library for our product
 ---
 
 # Assemble a reusable, documented component library with typed props and consistent visual states

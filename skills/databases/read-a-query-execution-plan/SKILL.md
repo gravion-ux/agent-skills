@@ -1,9 +1,11 @@
 ---
 name: read-a-query-execution-plan
 description: Read a database execution plan and identify the operation that dominates query cost. Use when the user wants to diagnose a query using its execution plan.
-domain: databases
-tags: [query-plan, performance-analysis, sql]
-triggers: ["read a query execution plan", "explain database query plan", "analyze SQL execution plan"]
+license: MIT
+metadata:
+  domain: databases
+  tags: query-plan, performance-analysis, sql
+  triggers: read a query execution plan; explain database query plan; analyze SQL execution plan
 ---
 
 # Read a database execution plan and identify the operation that dominates query cost

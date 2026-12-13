@@ -1,9 +1,11 @@
 ---
 name: give-status-on-a-blocked-task
 description: Report a blocked task with impact, attempted remedies, owner, and a dated recovery path. Use when the user needs to communicate the status and impact of blocked work.
-domain: business-ops
-tags: [blockers, status-reporting, recovery-planning]
-triggers: ["status on blocked task", "report blocked work status", "unblock task with recovery path"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: blockers, status-reporting, recovery-planning
+  triggers: status on blocked task; report blocked work status; unblock task with recovery path
 ---
 
 # Report a blocked task with impact, attempted remedies, owner, and a dated recovery path

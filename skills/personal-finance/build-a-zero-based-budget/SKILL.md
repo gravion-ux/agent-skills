@@ -1,9 +1,11 @@
 ---
 name: build-a-zero-based-budget
 description: Build a zero-based budget where every unit of income has a named job. Use when the user wants a monthly budget that assigns every pound or dollar a purpose.
-domain: personal-finance
-tags: [budget, money, planning]
-triggers: ["zero based budget", "budget where every dollar has a job", "assign all of my income"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: budget, money, planning
+  triggers: zero based budget; budget where every dollar has a job; assign all of my income
 ---
 
 # Build a zero-based budget where every unit of income has a named job

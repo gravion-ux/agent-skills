@@ -1,9 +1,11 @@
 ---
 name: configure-a-firewall-rule
 description: Add a narrowly scoped firewall rule and prove it blocks only the intended traffic. Use when the user needs controlled inbound or outbound access through a host or network firewall.
-domain: networking
-tags: [firewall, access-control, ports, security]
-triggers: ["configure a firewall rule", "allow this port through the firewall", "block or permit traffic with a firewall rule"]
+license: MIT
+metadata:
+  domain: networking
+  tags: firewall, access-control, ports, security
+  triggers: configure a firewall rule; allow this port through the firewall; block or permit traffic with a firewall rule
 ---
 
 # Add a narrowly scoped firewall rule and prove it blocks only the intended traffic

@@ -1,9 +1,11 @@
 ---
 name: sign-and-publish-an-app-release
 description: Sign, notarize, and publish an app release with retained checksums and rollout controls. Use when the user needs to sign and publish a mobile or desktop application release.
-domain: mobile-desktop
-tags: [release-signing, publishing, rollout]
-triggers: ["sign and publish an app release", "publish a signed mobile build", "roll out a desktop app release"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: release-signing, publishing, rollout
+  triggers: sign and publish an app release; publish a signed mobile build; roll out a desktop app release
 ---
 
 # Sign, notarize, and publish an app release with retained checksums and rollout controls

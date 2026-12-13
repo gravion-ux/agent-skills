@@ -1,9 +1,11 @@
 ---
 name: plan-a-zero-downtime-schema-change
 description: Plan a zero-downtime schema change using expand, migrate, and contract phases. Use when the user needs to alter a live database schema while services remain available.
-domain: architecture-design
-tags: [zero-downtime, database-migration, backfill]
-triggers: ["zero downtime schema change", "live database migration plan", "expand and contract schema rollout"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: zero-downtime, database-migration, backfill
+  triggers: zero downtime schema change; live database migration plan; expand and contract schema rollout
 ---
 
 # Plan a zero-downtime schema change using expand, migrate, and contract phases

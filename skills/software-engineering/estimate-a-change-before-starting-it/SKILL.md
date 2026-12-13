@@ -1,9 +1,11 @@
 ---
 name: estimate-a-change-before-starting-it
 description: Estimate a code change from repository evidence and state assumptions, uncertainty, and validation slices. Use when the user wants a delivery estimate before implementation begins.
-domain: software-engineering
-tags: [estimation, delivery-planning, risk]
-triggers: ["estimate code change upfront", "size repository work before starting", "forecast implementation effort"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: estimation, delivery-planning, risk
+  triggers: estimate code change upfront; size repository work before starting; forecast implementation effort
 ---
 
 # Estimate a code change from repository evidence and state assumptions, uncertainty, and validation slices

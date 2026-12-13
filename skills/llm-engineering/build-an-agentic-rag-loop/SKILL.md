@@ -1,9 +1,11 @@
 ---
 name: build-an-agentic-rag-loop
 description: Build an agentic retrieval loop that grounds answers in searched evidence and cites each claim. Use when the user wants an LLM agent to retrieve, verify, and use documents before answering.
-domain: llm-engineering
-tags: [agentic-rag, retrieval, citations, agents]
-triggers: ["build agentic rag loop", "agent retrieval grounded answer", "iterative rag with citations"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: agentic-rag, retrieval, citations, agents
+  triggers: build agentic rag loop; agent retrieval grounded answer; iterative rag with citations
 ---
 
 # Build an agentic retrieval loop that grounds answers in searched evidence and cites each claim

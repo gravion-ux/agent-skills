@@ -1,9 +1,11 @@
 ---
 name: update-an-outdated-article
 description: Refresh an older article so its facts, examples and links are current. Use when the user wants to bring a dated post back up to date.
-domain: content-creation
-tags: [content-refresh, accuracy, maintenance]
-triggers: ["update an outdated article", "refresh this old blog post", "bring an article up to date"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: content-refresh, accuracy, maintenance
+  triggers: update an outdated article; refresh this old blog post; bring an article up to date
 ---
 
 # Refresh an older article so its facts, examples and links are current

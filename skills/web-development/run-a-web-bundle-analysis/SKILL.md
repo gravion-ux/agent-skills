@@ -1,9 +1,11 @@
 ---
 name: run-a-web-bundle-analysis
 description: Run a bundle analysis that identifies the largest dependencies and the assets driving page weight. Use when the user wants to understand why a front-end bundle is large and trim it.
-domain: web-development
-tags: [bundle-analysis, performance, optimization]
-triggers: ["analyse the web bundle", "why is our javascript bundle large", "bundle size report"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: bundle-analysis, performance, optimization
+  triggers: analyse the web bundle; why is our javascript bundle large; bundle size report
 ---
 
 # Run a bundle analysis that identifies the largest dependencies and the assets driving page weight

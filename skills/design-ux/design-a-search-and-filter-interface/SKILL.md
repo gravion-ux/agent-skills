@@ -1,9 +1,11 @@
 ---
 name: design-a-search-and-filter-interface
 description: Design search and filters that let users narrow results while preserving a clear way back. Use when the user needs to find, refine, and understand results in a large collection.
-domain: design-ux
-tags: [search-interface, filtering, faceted-search, results]
-triggers: ["search and filter interface", "design search and filters", "create a faceted filter ui"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: search-interface, filtering, faceted-search, results
+  triggers: search and filter interface; design search and filters; create a faceted filter ui
 ---
 
 # Design search and filters that let users narrow results while preserving a clear way back

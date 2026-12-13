@@ -1,9 +1,11 @@
 ---
 name: handle-a-social-invitation-you-cannot-accept
 description: Decline a social invitation warmly, briefly and without inventing an excuse. Use when the user cannot attend an event and wants to decline without damaging the relationship.
-domain: relationships-social
-tags: [decline, invitation, social]
-triggers: ["decline a social invitation", "say no to an invitation without an excuse", "politely refuse an event I cannot attend"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: decline, invitation, social
+  triggers: decline a social invitation; say no to an invitation without an excuse; politely refuse an event I cannot attend
 ---
 
 # Decline a social invitation warmly, briefly and without inventing an excuse

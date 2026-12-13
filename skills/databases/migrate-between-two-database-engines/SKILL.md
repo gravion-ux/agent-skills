@@ -1,9 +1,11 @@
 ---
 name: migrate-between-two-database-engines
 description: Migrate data between database engines while preserving semantics and proving equivalence. Use when the user needs to move an application from one database engine to another.
-domain: databases
-tags: [engine-migration, data-portability, database-operations]
-triggers: ["migrate between database engines", "move sql database to another engine", "database vendor migration"]
+license: MIT
+metadata:
+  domain: databases
+  tags: engine-migration, data-portability, database-operations
+  triggers: migrate between database engines; move sql database to another engine; database vendor migration
 ---
 
 # Migrate data between database engines while preserving semantics and proving equivalence

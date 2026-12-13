@@ -1,9 +1,11 @@
 ---
 name: router-observability
 description: Route work in the Observability and operations domain to the right leaf skill. Use when a task clearly belongs to observability.
-domain: observability
-tags: [router, routing, observability]
-triggers: ["route a observability task", "which observability skill should I use"]
+license: MIT
+metadata:
+  domain: observability
+  tags: router, routing, observability
+  triggers: route a observability task; which observability skill should I use
 ---
 
 # Observability and operations router

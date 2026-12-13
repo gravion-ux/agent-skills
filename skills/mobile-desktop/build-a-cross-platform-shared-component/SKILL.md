@@ -1,9 +1,11 @@
 ---
 name: build-a-cross-platform-shared-component
 description: Build a shared cross-platform component with a common API and platform-specific rendering. Use when the user needs one component to behave consistently across mobile and desktop platforms.
-domain: mobile-desktop
-tags: [cross-platform, shared-component, platform-adapter]
-triggers: ["cross-platform shared component", "build one component for mobile and desktop", "share native UI behavior"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: cross-platform, shared-component, platform-adapter
+  triggers: cross-platform shared component; build one component for mobile and desktop; share native UI behavior
 ---
 
 # Build a shared cross-platform component with a common API and platform-specific rendering

@@ -1,9 +1,11 @@
 ---
 name: run-a-sprint-planning-session
 description: Run a sprint planning session that converts prioritized backlog items into owned, sized commitments. Use when the user needs to plan an upcoming sprint using an ordered and estimated backlog.
-domain: project-management
-tags: [sprint-planning, backlog, capacity]
-triggers: ["run a sprint planning session", "plan the next sprint", "sprint commitment planning"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: sprint-planning, backlog, capacity
+  triggers: run a sprint planning session; plan the next sprint; sprint commitment planning
 ---
 
 # Run a sprint planning session that converts prioritized backlog items into owned, sized commitments

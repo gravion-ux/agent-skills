@@ -1,9 +1,11 @@
 ---
 name: review-a-tooling-upgrade-proposal
 description: Review a tooling upgrade proposal against compatibility, migration effort, and developer impact. Use when the user is evaluating a proposed upgrade to shared developer tooling.
-domain: dev-experience
-tags: [tooling-upgrade, migration-review, developer-experience]
-triggers: ["review a tooling upgrade proposal", "assess a dev tool upgrade", "approve or reject a tooling migration"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: tooling-upgrade, migration-review, developer-experience
+  triggers: review a tooling upgrade proposal; assess a dev tool upgrade; approve or reject a tooling migration
 ---
 
 # Review a tooling upgrade proposal against compatibility, migration effort, and developer impact

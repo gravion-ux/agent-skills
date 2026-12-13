@@ -1,9 +1,11 @@
 ---
 name: review-an-api-change-for-clients
 description: Reviews an API change for client breakage, compatibility, and migration impact. Use when the user needs to assess how a proposed contract change affects existing consumers.
-domain: api-design
-tags: [client-compatibility, change-review, migration]
-triggers: ["review an api change for clients", "assess client breaking changes", "check api migration impact"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: client-compatibility, change-review, migration
+  triggers: review an api change for clients; assess client breaking changes; check api migration impact
 ---
 
 # Reviews an API change for client breakage, compatibility, and migration impact

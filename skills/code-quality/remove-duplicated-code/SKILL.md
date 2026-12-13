@@ -1,9 +1,11 @@
 ---
 name: remove-duplicated-code
 description: Remove duplicated code by extracting one focused implementation and preserving every caller contract. Use when the user wants repeated code consolidated into a smaller maintainable implementation.
-domain: code-quality
-tags: [duplication, refactoring, abstraction, code-quality]
-triggers: ["duplicate code removal", "extract duplicated code", "consolidate repeated code"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: duplication, refactoring, abstraction, code-quality
+  triggers: duplicate code removal; extract duplicated code; consolidate repeated code
 ---
 
 # Remove duplicated code by extracting one focused implementation and preserving every caller contract

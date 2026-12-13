@@ -1,9 +1,11 @@
 ---
 name: red-team-an-agent
 description: Red-team an agent with authorized adversarial cases that expose unsafe tool use and instruction failures. Use when the user wants an agent evaluated against realistic adversarial and misuse scenarios.
-domain: ai-agents
-tags: [red-teaming, adversarial-testing, safety]
-triggers: ["red team an agent", "run adversarial tests against an agent", "test an agent for prompt injection"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: red-teaming, adversarial-testing, safety
+  triggers: red team an agent; run adversarial tests against an agent; test an agent for prompt injection
 ---
 
 # Red-team an agent with authorized adversarial cases that expose unsafe tool use and instruction failures

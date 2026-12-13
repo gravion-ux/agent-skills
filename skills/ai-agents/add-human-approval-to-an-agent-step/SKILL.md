@@ -1,9 +1,11 @@
 ---
 name: add-human-approval-to-an-agent-step
 description: Add a human approval gate before an agent step that changes external state, with a recorded decision. Use when the user wants a human to confirm risky agent actions before they run.
-domain: ai-agents
-tags: [human-in-loop, approval, oversight]
-triggers: ["human approval for an agent step", "pause an agent for confirmation", "add a confirm-before-run gate"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: human-in-loop, approval, oversight
+  triggers: human approval for an agent step; pause an agent for confirmation; add a confirm-before-run gate
 ---
 
 # Add a human approval gate before an agent step that changes external state, with a recorded decision

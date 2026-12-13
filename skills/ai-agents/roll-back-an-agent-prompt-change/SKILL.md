@@ -1,9 +1,11 @@
 ---
 name: roll-back-an-agent-prompt-change
 description: Roll back an agent prompt to a prior verified release with a controlled diff and validation. Use when the user needs a harmful or regressing agent prompt change reverted safely.
-domain: ai-agents
-tags: [rollback, prompt-versioning, incident-response]
-triggers: ["roll back an agent prompt", "revert a regressing prompt release", "restore a previous agent prompt"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: rollback, prompt-versioning, incident-response
+  triggers: roll back an agent prompt; revert a regressing prompt release; restore a previous agent prompt
 ---
 
 # Roll back an agent prompt to a prior verified release with a controlled diff and validation

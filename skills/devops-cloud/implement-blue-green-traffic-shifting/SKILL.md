@@ -1,9 +1,11 @@
 ---
 name: implement-blue-green-traffic-shifting
 description: Shift production traffic between blue and green stacks with weighted routing and a tested rollback. Use when the user wants to release infrastructure changes through a blue-green deployment.
-domain: devops-cloud
-tags: [blue-green, traffic-shift, load-balancer, release]
-triggers: ["blue green traffic shifting", "shift traffic to the green stack", "blue-green deployment routing"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: blue-green, traffic-shift, load-balancer, release
+  triggers: blue green traffic shifting; shift traffic to the green stack; blue-green deployment routing
 ---
 
 # Shift production traffic between blue and green stacks with weighted routing and a tested rollback

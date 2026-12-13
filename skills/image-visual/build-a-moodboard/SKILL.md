@@ -1,9 +1,11 @@
 ---
 name: build-a-moodboard
 description: Build a moodboard that aligns references, palette, typography, and texture to a visual direction. Use when the user needs to collect visual references and define a shared creative direction.
-domain: image-visual
-tags: [moodboard, creative-direction, visual-reference]
-triggers: ["build a visual moodboard", "create an image moodboard", "compile a visual direction board"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: moodboard, creative-direction, visual-reference
+  triggers: build a visual moodboard; create an image moodboard; compile a visual direction board
 ---
 
 # Build a moodboard that aligns references, palette, typography, and texture to a visual direction

@@ -1,9 +1,11 @@
 ---
 name: apply-data-classification-labels
 description: Label data by sensitivity class so access, retention and sharing rules can follow the label. Use when the user wants to classify stored data and make the handling rules follow automatically.
-domain: security
-tags: [classification, data, governance]
-triggers: ["apply data classification labels", "label data by sensitivity level", "set a data classification scheme"]
+license: MIT
+metadata:
+  domain: security
+  tags: classification, data, governance
+  triggers: apply data classification labels; label data by sensitivity level; set a data classification scheme
 ---
 
 # Label data by sensitivity class so access, retention and sharing rules can follow the label

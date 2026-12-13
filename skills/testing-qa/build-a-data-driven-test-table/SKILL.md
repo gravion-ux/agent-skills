@@ -1,9 +1,11 @@
 ---
 name: build-a-data-driven-test-table
 description: Build a data-driven test table that runs one assertion body across many input cases. Use when the user has many similar cases and wants one readable test body.
-domain: testing-qa
-tags: [data-driven-testing, parametrisation, test-tables]
-triggers: ["data-driven test table", "parametrise a test with cases", "table driven test cases"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: data-driven-testing, parametrisation, test-tables
+  triggers: data-driven test table; parametrise a test with cases; table driven test cases
 ---
 
 # Build a data-driven test table that runs one assertion body across many input cases

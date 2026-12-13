@@ -1,9 +1,11 @@
 ---
 name: design-an-authentication-flow
 description: Designs token authentication with issuance, renewal, revocation, and failure behavior. Use when the user needs an API to authenticate clients safely.
-domain: api-design
-tags: [authentication, oauth, token-security]
-triggers: ["api authentication flow", "design token authentication", "specify an oauth login flow"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: authentication, oauth, token-security
+  triggers: api authentication flow; design token authentication; specify an oauth login flow
 ---
 
 # Designs token authentication with issuance, renewal, revocation, and failure behavior

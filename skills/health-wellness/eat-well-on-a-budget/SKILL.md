@@ -1,9 +1,11 @@
 ---
 name: eat-well-on-a-budget
 description: Eat well on a tight budget by planning around cheap staples and batch cooking. Use when the user wants to eat nutritious food without spending much money.
-domain: health-wellness
-tags: [budget, nutrition, planning]
-triggers: ["eat well on a budget", "cheap healthy meals for a tight budget", "affordable food shopping plan"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: budget, nutrition, planning
+  triggers: eat well on a budget; cheap healthy meals for a tight budget; affordable food shopping plan
 ---
 
 # Eat well on a tight budget by planning around cheap staples and batch cooking

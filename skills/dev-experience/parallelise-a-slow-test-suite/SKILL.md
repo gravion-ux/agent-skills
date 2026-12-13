@@ -1,9 +1,11 @@
 ---
 name: parallelise-a-slow-test-suite
 description: Parallelise a slow test suite by isolating suites, balancing workers, and preserving deterministic failures. Use when the user has a test suite whose runtime blocks the development feedback loop.
-domain: dev-experience
-tags: [test-parallelisation, test-performance, ci-testing]
-triggers: ["parallelise a slow test suite", "run test suites in parallel", "speed up the serial test suite"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: test-parallelisation, test-performance, ci-testing
+  triggers: parallelise a slow test suite; run test suites in parallel; speed up the serial test suite
 ---
 
 # Parallelise a slow test suite by isolating suites, balancing workers, and preserving deterministic failures

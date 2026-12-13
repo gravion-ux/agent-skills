@@ -1,9 +1,11 @@
 ---
 name: build-a-usage-report-for-a-team
 description: Build a team usage report from telemetry with fixed windows, deduplication, and budget notes. Use when the user needs recurring evidence of how a team or feature is being used.
-domain: observability
-tags: [usage, reporting, analytics]
-triggers: ["build a usage report for a team", "weekly product usage report", "telemetry based usage summary"]
+license: MIT
+metadata:
+  domain: observability
+  tags: usage, reporting, analytics
+  triggers: build a usage report for a team; weekly product usage report; telemetry based usage summary
 ---
 
 # Build a team usage report from telemetry with fixed windows, deduplication, and budget notes

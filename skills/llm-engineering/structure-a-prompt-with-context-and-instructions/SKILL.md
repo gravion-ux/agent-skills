@@ -1,9 +1,11 @@
 ---
 name: structure-a-prompt-with-context-and-instructions
 description: Organize a prompt into explicit context, task, instruction, and output sections. Use when the user wants a prompt with unambiguous sections and boundaries.
-domain: llm-engineering
-tags: [prompt-structure, context, instructions]
-triggers: ["structured llm prompt", "llm prompt context and instructions", "organize an llm prompt"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: prompt-structure, context, instructions
+  triggers: structured llm prompt; llm prompt context and instructions; organize an llm prompt
 ---
 
 # Organize a prompt into explicit context, task, instruction, and output sections

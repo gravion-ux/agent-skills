@@ -1,9 +1,11 @@
 ---
 name: manage-schema-evolution-in-a-stream
 description: Evolve a streaming schema safely by versioning it and tolerating older events. Use when the user wants to change the schema of an event stream without breaking consumers.
-domain: data-engineering
-tags: [schema, evolution, streaming]
-triggers: ["manage schema evolution in a stream", "version an event schema safely", "change a stream schema without breaking consumers"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: schema, evolution, streaming
+  triggers: manage schema evolution in a stream; version an event schema safely; change a stream schema without breaking consumers
 ---
 
 # Evolve a streaming schema safely by versioning it and tolerating older events

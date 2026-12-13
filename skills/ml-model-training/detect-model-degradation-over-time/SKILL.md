@@ -1,9 +1,11 @@
 ---
 name: detect-model-degradation-over-time
 description: Detect model performance degradation over time and diagnose its likely cause. Use when the user needs to detect and classify performance degradation over time.
-domain: ml-model-training
-tags: [model-degradation, production-monitoring, performance-metrics]
-triggers: ["detect model degradation over time", "track model metric degradation", "weekly model performance monitoring"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: model-degradation, production-monitoring, performance-metrics
+  triggers: detect model degradation over time; track model metric degradation; weekly model performance monitoring
 ---
 
 # Detect model performance degradation over time and diagnose its likely cause

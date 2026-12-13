@@ -1,9 +1,11 @@
 ---
 name: write-a-listicle-that-earns-its-links
 description: Write a list post whose entries are specific enough to be worth linking to. Use when the user wants a list-style article designed to attract references.
-domain: content-creation
-tags: [listicle, link-building, list-post]
-triggers: ["write a listicle that earns its links", "best of list article", "list post for backlinks"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: listicle, link-building, list-post
+  triggers: write a listicle that earns its links; best of list article; list post for backlinks
 ---
 
 # Write a list post whose entries are specific enough to be worth linking to

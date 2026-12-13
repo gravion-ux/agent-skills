@@ -1,9 +1,11 @@
 ---
 name: plan-a-safe-transit-day
 description: Plan a day of moving around a city with the transfers, buffers and backups worked out. Use when the user wants to get from one place to another across a day in an unfamiliar city.
-domain: travel-lifestyle
-tags: [transit, safety, planning]
-triggers: ["plan a safe transit day", "getting around an unfamiliar city all day", "city transport plan with buffers"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: transit, safety, planning
+  triggers: plan a safe transit day; getting around an unfamiliar city all day; city transport plan with buffers
 ---
 
 # Plan a day of moving around a city with the transfers, buffers and backups worked out

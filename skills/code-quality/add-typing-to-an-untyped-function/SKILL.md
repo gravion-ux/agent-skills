@@ -1,9 +1,11 @@
 ---
 name: add-typing-to-an-untyped-function
 description: Add precise type annotations to an untyped function without altering its runtime behavior. Use when the user wants type annotations added to a public or error-prone function.
-domain: code-quality
-tags: [type-annotations, static-types, code-quality, typing]
-triggers: ["add types to function", "annotate untyped function", "function typing pass"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: type-annotations, static-types, code-quality, typing
+  triggers: add types to function; annotate untyped function; function typing pass
 ---
 
 # Add precise type annotations to an untyped function without altering its runtime behavior

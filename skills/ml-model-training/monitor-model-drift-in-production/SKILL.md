@@ -1,9 +1,11 @@
 ---
 name: monitor-model-drift-in-production
 description: Detect production feature and prediction drift through scheduled reference checks. Use when the user needs a scheduled monitor for production model drift.
-domain: ml-model-training
-tags: [model-drift, production-monitoring, data-distribution]
-triggers: ["monitor model drift in production", "production model drift monitor", "detect feature prediction drift"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: model-drift, production-monitoring, data-distribution
+  triggers: monitor model drift in production; production model drift monitor; detect feature prediction drift
 ---
 
 # Detect production feature and prediction drift through scheduled reference checks

@@ -1,9 +1,11 @@
 ---
 name: keep-functions-short-and-focused
 description: Split a long function into focused units while preserving its public behavior and callers. Use when the user wants an oversized function divided into smaller single-purpose units.
-domain: code-quality
-tags: [function-size, refactoring, cohesion, code-quality]
-triggers: ["split a long function", "short focused functions", "function length refactor"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: function-size, refactoring, cohesion, code-quality
+  triggers: split a long function; short focused functions; function length refactor
 ---
 
 # Split a long function into focused units while preserving its public behavior and callers

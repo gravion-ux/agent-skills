@@ -1,9 +1,11 @@
 ---
 name: verify-a-third-party-library-integration
 description: Verify a third-party library integration through version, security, failure-handling, and compatibility checks. Use when the user wants to validate a new or upgraded external library dependency.
-domain: software-engineering
-tags: [dependencies, integration-testing, supply-chain]
-triggers: ["verify a third party integration", "validate an external library dependency"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: dependencies, integration-testing, supply-chain
+  triggers: verify a third party integration; validate an external library dependency
 ---
 
 # Verify a third-party library integration through version, security, failure-handling, and compatibility checks

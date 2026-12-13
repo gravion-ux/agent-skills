@@ -1,9 +1,11 @@
 ---
 name: write-a-model-cost-dashboard
 description: Write a model cost dashboard that breaks spend down by feature, model, latency, and budget variance. Use when the user wants a dashboard that tracks LLM usage and spend against a defined budget.
-domain: llm-engineering
-tags: [cost, dashboard, monitoring, budgeting]
-triggers: ["model cost dashboard", "llm spend tracking", "llm budget dashboard"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: cost, dashboard, monitoring, budgeting
+  triggers: model cost dashboard; llm spend tracking; llm budget dashboard
 ---
 
 # Write a model cost dashboard that breaks spend down by feature, model, latency, and budget variance

@@ -1,9 +1,11 @@
 ---
 name: measure-developer-productivity-signals
 description: Measure developer productivity signals without turning individual metrics into performance targets. Use when the user wants evidence about developer workflow efficiency and team friction.
-domain: dev-experience
-tags: [productivity-metrics, developer-metrics, measurement]
-triggers: ["measure developer productivity signals", "track dev team productivity metrics", "measure developer workflow efficiency"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: productivity-metrics, developer-metrics, measurement
+  triggers: measure developer productivity signals; track dev team productivity metrics; measure developer workflow efficiency
 ---
 
 # Measure developer productivity signals without turning individual metrics into performance targets

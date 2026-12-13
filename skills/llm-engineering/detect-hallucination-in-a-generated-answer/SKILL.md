@@ -1,9 +1,11 @@
 ---
 name: detect-hallucination-in-a-generated-answer
 description: Decompose a generated answer into claims and verify each claim against trusted evidence. Use when the user needs to assess unsupported claims in an llm answer.
-domain: llm-engineering
-tags: [hallucination, fact-checking, verification]
-triggers: ["detect llm hallucination", "llm fact check answer", "verify claims in an llm answer"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: hallucination, fact-checking, verification
+  triggers: detect llm hallucination; llm fact check answer; verify claims in an llm answer
 ---
 
 # Decompose a generated answer into claims and verify each claim against trusted evidence

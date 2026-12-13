@@ -1,9 +1,11 @@
 ---
 name: write-a-task-runner-for-a-repo
 description: Create a repository task runner that exposes common checks through consistent commands. Use when the user wants recurring repository tasks wrapped in predictable commands.
-domain: dev-experience
-tags: [task-runner, automation, developer-commands]
-triggers: ["write a repository task runner", "add a make task runner", "standardize repo commands"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: task-runner, automation, developer-commands
+  triggers: write a repository task runner; add a make task runner; standardize repo commands
 ---
 
 # Create a repository task runner that exposes common checks through consistent commands

@@ -1,9 +1,11 @@
 ---
 name: adopt-type-checking-in-an-untyped-codebase
 description: Introduce incremental static type checking that catches boundary mistakes without blocking unrelated work. Use when the user wants to add type safety to an untyped codebase.
-domain: software-engineering
-tags: [type-checking, static-analysis, typing]
-triggers: ["adopt static type checking", "type an untyped codebase incrementally"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: type-checking, static-analysis, typing
+  triggers: adopt static type checking; type an untyped codebase incrementally
 ---
 
 # Introduce incremental static type checking that catches boundary mistakes without blocking unrelated work

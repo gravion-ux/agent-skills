@@ -1,9 +1,11 @@
 ---
 name: evaluate-a-third-party-service
 description: Evaluate a third-party service against reliability, security, cost, and exit constraints. Use when the user is considering an external service as part of a system design.
-domain: architecture-design
-tags: [vendor-evaluation, due-diligence, exit-strategy]
-triggers: ["evaluate a third party service", "assess an api vendor", "third party dependency review"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: vendor-evaluation, due-diligence, exit-strategy
+  triggers: evaluate a third party service; assess an api vendor; third party dependency review
 ---
 
 # Evaluate a third-party service against reliability, security, cost, and exit constraints

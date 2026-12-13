@@ -1,9 +1,11 @@
 ---
 name: verify-a-backup-restore-in-a-staging-environment
 description: Verify a backup restore in staging with timed recovery, integrity checks, and evidence. Use when the user needs to prove that backups can be restored into a staging environment.
-domain: databases
-tags: [backup-restore, staging, disaster-recovery]
-triggers: ["verify backup restore in staging", "test database restore in staging", "staging restore drill"]
+license: MIT
+metadata:
+  domain: databases
+  tags: backup-restore, staging, disaster-recovery
+  triggers: verify backup restore in staging; test database restore in staging; staging restore drill
 ---
 
 # Verify a backup restore in staging with timed recovery, integrity checks, and evidence

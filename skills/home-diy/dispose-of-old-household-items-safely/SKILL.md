@@ -1,9 +1,11 @@
 ---
 name: dispose-of-old-household-items-safely
 description: Dispose of old household items safely by finding the right route for each material. Use when the user wants to get rid of old furniture, appliances or electronics.
-domain: home-diy
-tags: [disposal, recycling, safety]
-triggers: ["dispose of old household items safely", "how do I get rid of an old appliance", "old furniture disposal rules"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: disposal, recycling, safety
+  triggers: dispose of old household items safely; how do I get rid of an old appliance; old furniture disposal rules
 ---
 
 # Dispose of old household items safely by finding the right route for each material

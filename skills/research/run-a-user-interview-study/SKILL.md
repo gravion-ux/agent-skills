@@ -1,9 +1,11 @@
 ---
 name: run-a-user-interview-study
 description: Run a user interview study with a consistent guide, consent, and traceable notes. Use when the user needs to collect comparable qualitative evidence from target users.
-domain: research
-tags: [user-interviews, consent, qualitative-research]
-triggers: ["user interview study", "run a user interview study"]
+license: MIT
+metadata:
+  domain: research
+  tags: user-interviews, consent, qualitative-research
+  triggers: user interview study; run a user interview study
 ---
 
 # Run a user interview study with a consistent guide, consent, and traceable notes

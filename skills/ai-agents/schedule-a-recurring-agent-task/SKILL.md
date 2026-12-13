@@ -1,9 +1,11 @@
 ---
 name: schedule-a-recurring-agent-task
 description: Schedule a recurring agent task with isolated runs, bounded catch-up, and auditable outcomes. Use when the user wants an authorized agent action to run on a recurring schedule.
-domain: ai-agents
-tags: [scheduling, recurrence, automation]
-triggers: ["schedule a recurring agent task", "run an agent on a schedule", "repeat an automated agent job"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: scheduling, recurrence, automation
+  triggers: schedule a recurring agent task; run an agent on a schedule; repeat an automated agent job
 ---
 
 # Schedule a recurring agent task with isolated runs, bounded catch-up, and auditable outcomes

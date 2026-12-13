@@ -1,9 +1,11 @@
 ---
 name: write-candidate-feedback
 description: Write candidate feedback that is specific, evidence-based and safe to share. Use when the user needs to write the feedback that accompanies a hiring decision.
-domain: hr-recruiting
-tags: [feedback, candidate, writing]
-triggers: ["write candidate feedback", "hiring decision feedback for an applicant", "explain a rejection to a candidate"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: feedback, candidate, writing
+  triggers: write candidate feedback; hiring decision feedback for an applicant; explain a rejection to a candidate
 ---
 
 # Write candidate feedback that is specific, evidence-based and safe to share

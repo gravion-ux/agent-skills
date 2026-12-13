@@ -1,9 +1,11 @@
 ---
 name: design-an-agent-sandbox
 description: Design an agent sandbox that isolates tool execution, limits credentials and blocks writes outside approved paths. Use when the user wants to define an isolated execution environment for an agent.
-domain: ai-agents
-tags: [sandbox, isolation, security]
-triggers: ["agent sandbox", "isolate an AI agent's execution", "design a sandbox for agent tools"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: sandbox, isolation, security
+  triggers: agent sandbox; isolate an AI agent's execution; design a sandbox for agent tools
 ---
 
 # Design an agent sandbox that isolates tool execution, limits credentials and blocks writes outside approved paths

@@ -1,9 +1,11 @@
 ---
 name: map-a-process-from-start-to-finish
 description: Map a process from trigger to completion with handoffs, decisions, and time costs. Use when the user needs an end-to-end view of how work moves through a process.
-domain: business-ops
-tags: [process-mapping, handoffs, cycle-time]
-triggers: ["map process start to finish", "create end-to-end process map", "process handoff map"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: process-mapping, handoffs, cycle-time
+  triggers: map process start to finish; create end-to-end process map; process handoff map
 ---
 
 # Map a process from trigger to completion with handoffs, decisions, and time costs

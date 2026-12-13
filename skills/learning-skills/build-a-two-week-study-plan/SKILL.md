@@ -1,9 +1,11 @@
 ---
 name: build-a-two-week-study-plan
 description: Build a two-week study plan with daily practice and a mid-point checkpoint. Use when the user wants a structured plan to learn a topic in a fixed amount of time.
-domain: learning-skills
-tags: [study-plan, learning, planning]
-triggers: ["build a study plan", "plan to learn a topic in two weeks", "two-week study plan"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: study-plan, learning, planning
+  triggers: build a study plan; plan to learn a topic in two weeks; two-week study plan
 ---
 
 # Build a two-week study plan with daily practice and a mid-point checkpoint

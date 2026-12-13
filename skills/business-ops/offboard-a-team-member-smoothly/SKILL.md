@@ -1,9 +1,11 @@
 ---
 name: offboard-a-team-member-smoothly
 description: Coordinate a team member's offboarding with controlled access, handover, and closeout. Use when the user needs to offboard a departing team member without operational gaps.
-domain: business-ops
-tags: [offboarding, handover, access-management]
-triggers: ["offboard team member smoothly", "coordinate team member offboarding", "departing employee handover"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: offboarding, handover, access-management
+  triggers: offboard team member smoothly; coordinate team member offboarding; departing employee handover
 ---
 
 # Coordinate a team member's offboarding with controlled access, handover, and closeout

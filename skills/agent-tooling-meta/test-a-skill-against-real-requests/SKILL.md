@@ -1,9 +1,11 @@
 ---
 name: test-a-skill-against-real-requests
 description: Test a skill against the real requests it was written to handle. Use when the user wants to check that a skill works on the requests that motivated it.
-domain: agent-tooling-meta
-tags: [testing, evaluation, quality]
-triggers: ["test a skill against real requests", "check my skill on actual examples", "skill behaves right on real tasks"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: testing, evaluation, quality
+  triggers: test a skill against real requests; check my skill on actual examples; skill behaves right on real tasks
 ---
 
 # Test a skill against the real requests it was written to handle

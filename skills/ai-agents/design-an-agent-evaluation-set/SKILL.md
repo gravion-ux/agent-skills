@@ -1,9 +1,11 @@
 ---
 name: design-an-agent-evaluation-set
 description: Design an agent evaluation set of representative tasks with fixed inputs, expected outcomes and pass criteria. Use when the user wants to build a repeatable test set for an AI agent.
-domain: ai-agents
-tags: [evaluation, test-set, benchmarks]
-triggers: ["agent evaluation set", "build a test suite for an AI agent", "agent regression cases"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: evaluation, test-set, benchmarks
+  triggers: agent evaluation set; build a test suite for an AI agent; agent regression cases
 ---
 
 # Design an agent evaluation set of representative tasks with fixed inputs, expected outcomes and pass criteria

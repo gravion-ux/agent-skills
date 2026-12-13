@@ -1,9 +1,11 @@
 ---
 name: integrate-a-third-party-payment-widget
 description: Integrate a hosted payment widget without exposing credentials or collecting unnecessary card details. Use when the user wants a browser checkout to use a third-party payment service.
-domain: web-development
-tags: [payment-widget, checkout, payment-security]
-triggers: ["third-party payment widget", "integrate a hosted checkout payment widget", "embed a browser payment form safely"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: payment-widget, checkout, payment-security
+  triggers: third-party payment widget; integrate a hosted checkout payment widget; embed a browser payment form safely
 ---
 
 # Integrate a hosted payment widget without exposing credentials or collecting unnecessary card details

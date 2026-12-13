@@ -1,9 +1,11 @@
 ---
 name: prepare-a-vat-return
 description: Prepare a VAT return that ties to the underlying records and flags the doubtful items. Use when the user needs to prepare a VAT or sales tax return for a period.
-domain: finance-accounting
-tags: [vat, tax, compliance]
-triggers: ["prepare a vat return", "file my sales tax quarterly return", "vat reconciliation before filing"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: vat, tax, compliance
+  triggers: prepare a vat return; file my sales tax quarterly return; vat reconciliation before filing
 ---
 
 # Prepare a VAT return that ties to the underlying records and flags the doubtful items

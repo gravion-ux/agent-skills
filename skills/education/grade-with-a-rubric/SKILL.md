@@ -1,9 +1,11 @@
 ---
 name: grade-with-a-rubric
 description: Grade with a rubric by stating the criteria and the levels before the work is read. Use when the user wants to grade work consistently against stated criteria.
-domain: education
-tags: [rubric, grading, assessment]
-triggers: ["grade with a rubric", "build a marking criteria sheet", "consistent grading criteria for my class"]
+license: MIT
+metadata:
+  domain: education
+  tags: rubric, grading, assessment
+  triggers: grade with a rubric; build a marking criteria sheet; consistent grading criteria for my class
 ---
 
 # Grade with a rubric by stating the criteria and the levels before the work is read

@@ -1,9 +1,11 @@
 ---
 name: add-subtitles-and-captions
 description: Add subtitles that match the spoken audio exactly and stay readable on a small screen. Use when the user wants captions on a finished video.
-domain: video-audio
-tags: [subtitles, captions, accessibility]
-triggers: ["add subtitles and captions to a video", "caption a finished video", "put readable subtitles on footage"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: subtitles, captions, accessibility
+  triggers: add subtitles and captions to a video; caption a finished video; put readable subtitles on footage
 ---
 
 # Add subtitles that match the spoken audio exactly and stay readable on a small screen

@@ -1,9 +1,11 @@
 ---
 name: delegate-a-task-with-a-clear-outcome
 description: Delegate a task with an explicit outcome, owner, guardrails, and acceptance check. Use when the user needs to hand work to another person or agent.
-domain: business-ops
-tags: [delegation, handoff, acceptance-criteria]
-triggers: ["delegate task with clear outcome", "write task delegation brief", "delegate work with acceptance criteria"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: delegation, handoff, acceptance-criteria
+  triggers: delegate task with clear outcome; write task delegation brief; delegate work with acceptance criteria
 ---
 
 # Delegate a task with an explicit outcome, owner, guardrails, and acceptance check

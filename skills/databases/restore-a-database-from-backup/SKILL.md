@@ -1,9 +1,11 @@
 ---
 name: restore-a-database-from-backup
 description: Restore a database backup into an isolated target and prove it matches the source. Use when the user needs to recover a database from a backup without risking production.
-domain: databases
-tags: [backup-restore, disaster-recovery, data-integrity]
-triggers: ["restore database from backup", "database backup recovery", "restore a backup to staging"]
+license: MIT
+metadata:
+  domain: databases
+  tags: backup-restore, disaster-recovery, data-integrity
+  triggers: restore database from backup; database backup recovery; restore a backup to staging
 ---
 
 # Restore a database backup into an isolated target and prove it matches the source

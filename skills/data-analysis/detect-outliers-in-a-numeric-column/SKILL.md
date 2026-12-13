@@ -1,9 +1,11 @@
 ---
 name: detect-outliers-in-a-numeric-column
 description: Flag unusual numeric values with domain thresholds and assess whether they distort conclusions. Use when the user suspects extreme values may be affecting a numeric analysis.
-domain: data-analysis
-tags: [outlier-detection, anomaly-review, sensitivity-analysis]
-triggers: ["numeric outliers", "detect outliers in a column", "review unusual values"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: outlier-detection, anomaly-review, sensitivity-analysis
+  triggers: numeric outliers; detect outliers in a column; review unusual values
 ---
 
 # Flag unusual numeric values with domain thresholds and assess whether they distort conclusions

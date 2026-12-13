@@ -1,9 +1,11 @@
 ---
 name: set-up-a-workbench
 description: Set up a workbench that is stable, at the right height and strong enough for the work. Use when the user wants a dedicated bench for home projects.
-domain: home-diy
-tags: [workbench, workshop, setup]
-triggers: ["set up a workbench", "build a diy bench at home", "bench height and layout for projects"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: workbench, workshop, setup
+  triggers: set up a workbench; build a diy bench at home; bench height and layout for projects
 ---
 
 # Set up a workbench that is stable, at the right height and strong enough for the work

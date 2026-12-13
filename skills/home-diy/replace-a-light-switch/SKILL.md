@@ -1,9 +1,11 @@
 ---
 name: replace-a-light-switch
 description: Replace a light switch by isolating the circuit and matching the existing wiring type. Use when the user wants to swap a broken or outdated light switch for a new one.
-domain: home-diy
-tags: [electrical, switch, repair]
-triggers: ["replace a light switch", "swap a broken wall switch", "new dimmer switch fitting"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: electrical, switch, repair
+  triggers: replace a light switch; swap a broken wall switch; new dimmer switch fitting
 ---
 
 # Replace a light switch by isolating the circuit and matching the existing wiring type

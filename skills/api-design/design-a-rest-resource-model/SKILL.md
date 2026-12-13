@@ -1,9 +1,11 @@
 ---
 name: design-a-rest-resource-model
 description: Models API resources as URLs, methods, and relationships. Use when the user needs to shape a REST API around domain resources and consumer workflows.
-domain: api-design
-tags: [rest, resource-model, http-api]
-triggers: ["rest resource model", "model rest resources", "design rest endpoints"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: rest, resource-model, http-api
+  triggers: rest resource model; model rest resources; design rest endpoints
 ---
 
 # Models API resources as URLs, methods, and relationships

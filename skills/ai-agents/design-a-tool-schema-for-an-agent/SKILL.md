@@ -1,9 +1,11 @@
 ---
 name: design-a-tool-schema-for-an-agent
 description: Design a tool schema an agent can call correctly using clear names, typed fields and constrained outputs. Use when the user is defining the callable JSON schema for a new agent tool.
-domain: ai-agents
-tags: [tool-schema, function-calling, parameters]
-triggers: ["agent tool schema", "design a tool definition for an LLM", "write tool parameters for an agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: tool-schema, function-calling, parameters
+  triggers: agent tool schema; design a tool definition for an LLM; write tool parameters for an agent
 ---
 
 # Design a tool schema an agent can call correctly using clear names, typed fields and constrained outputs

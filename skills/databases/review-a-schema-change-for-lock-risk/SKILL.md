@@ -1,9 +1,11 @@
 ---
 name: review-a-schema-change-for-lock-risk
 description: Review a database schema change for blocking locks, rewrite risk, and safe execution order. Use when the user needs to assess a proposed schema change before production deployment.
-domain: databases
-tags: [schema-review, locking, deployment-safety]
-triggers: ["review schema change for lock risk", "database ddl lock review", "assess migration lock risk"]
+license: MIT
+metadata:
+  domain: databases
+  tags: schema-review, locking, deployment-safety
+  triggers: review schema change for lock risk; database ddl lock review; assess migration lock risk
 ---
 
 # Review a database schema change for blocking locks, rewrite risk, and safe execution order

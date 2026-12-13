@@ -1,9 +1,11 @@
 ---
 name: write-a-how-to-article
 description: Show a reader how to complete one task using the product with verifiable checkpoints. Use when the user wants an article that helps a reader complete a specific product task.
-domain: documentation
-tags: [how-to, task-guide, product-guide]
-triggers: ["how-to article", "write a product how-to", "step-by-step product guide"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: how-to, task-guide, product-guide
+  triggers: how-to article; write a product how-to; step-by-step product guide
 ---
 
 # Show a reader how to complete one task using the product with verifiable checkpoints

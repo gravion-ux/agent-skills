@@ -1,9 +1,11 @@
 ---
 name: build-a-search-box-with-debounced-results
 description: Build a search box that debounces requests, cancels stale responses, and announces result updates. Use when the user wants a website search field to avoid a request for every keystroke.
-domain: web-development
-tags: [search-ui, request-debounce, async-results]
-triggers: ["debounced browser search box", "build a search box with debounced web results", "cancel stale browser search requests"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: search-ui, request-debounce, async-results
+  triggers: debounced browser search box; build a search box with debounced web results; cancel stale browser search requests
 ---
 
 # Build a search box that debounces requests, cancels stale responses, and announces result updates

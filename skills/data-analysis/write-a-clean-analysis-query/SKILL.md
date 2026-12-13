@@ -1,9 +1,11 @@
 ---
 name: write-a-clean-analysis-query
 description: Write a reproducible SQL query that returns the exact measure needed for the decision. Use when the user needs SQL that computes an analytical result correctly.
-domain: data-analysis
-tags: [sql-analysis, query-writing, data-validation]
-triggers: ["clean analysis query", "write SQL for analysis", "build aggregation query"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: sql-analysis, query-writing, data-validation
+  triggers: clean analysis query; write SQL for analysis; build aggregation query
 ---
 
 # Write a reproducible SQL query that returns the exact measure needed for the decision

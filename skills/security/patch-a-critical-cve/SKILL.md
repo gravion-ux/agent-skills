@@ -1,9 +1,11 @@
 ---
 name: patch-a-critical-cve
 description: Patch a critical vulnerability by fixing the affected code or dependency and proving the path is closed. Use when the user wants to remediate a published critical vulnerability on a live system.
-domain: security
-tags: [cve, patching, remediation]
-triggers: ["patch a critical cve", "fix a published critical vulnerability", "remediate a high severity security advisory"]
+license: MIT
+metadata:
+  domain: security
+  tags: cve, patching, remediation
+  triggers: patch a critical cve; fix a published critical vulnerability; remediate a high severity security advisory
 ---
 
 # Patch a critical vulnerability by fixing the affected code or dependency and proving the path is closed

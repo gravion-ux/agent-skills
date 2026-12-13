@@ -1,9 +1,11 @@
 ---
 name: fetch-and-cache-data-in-a-browser
 description: Cache browser-fetched data with explicit freshness, revalidation, and failure behavior. Use when the user wants a web client to reuse fetched data without showing stale or broken results.
-domain: web-development
-tags: [browser-cache, data-fetching, revalidation]
-triggers: ["browser data caching", "cache fetched web data in the browser", "add stale-while-revalidate browser caching"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: browser-cache, data-fetching, revalidation
+  triggers: browser data caching; cache fetched web data in the browser; add stale-while-revalidate browser caching
 ---
 
 # Cache browser-fetched data with explicit freshness, revalidation, and failure behavior

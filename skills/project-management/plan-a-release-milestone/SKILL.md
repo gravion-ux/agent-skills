@@ -1,9 +1,11 @@
 ---
 name: plan-a-release-milestone
 description: Plan a release milestone around scope, quality gates, dependencies, communication, and rollback readiness. Use when the user needs to define and prepare a coordinated project release milestone.
-domain: project-management
-tags: [release-milestone, go-no-go, rollback]
-triggers: ["plan a release milestone", "release readiness plan", "prepare a project release"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: release-milestone, go-no-go, rollback
+  triggers: plan a release milestone; release readiness plan; prepare a project release
 ---
 
 # Plan a release milestone around scope, quality gates, dependencies, communication, and rollback readiness

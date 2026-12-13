@@ -1,9 +1,11 @@
 ---
 name: write-a-customer-newsletter
 description: Write a customer newsletter around one useful idea rather than a list of announcements. Use when the user wants to send a regular update to existing customers.
-domain: sales-marketing
-tags: [newsletter, email, customers]
-triggers: ["write a customer newsletter", "monthly update email to customers", "customer email with useful content"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: newsletter, email, customers
+  triggers: write a customer newsletter; monthly update email to customers; customer email with useful content
 ---
 
 # Write a customer newsletter around one useful idea rather than a list of announcements

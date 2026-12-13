@@ -1,9 +1,11 @@
 ---
 name: write-parent-communication-about-progress
 description: Write a parent message about a learner's progress that is specific, factual and actionable. Use when the user needs to inform a parent or guardian about how a learner is doing.
-domain: education
-tags: [parents, progress, communication]
-triggers: ["write parent communication about progress", "report to a parent about their child", "progress update letter home"]
+license: MIT
+metadata:
+  domain: education
+  tags: parents, progress, communication
+  triggers: write parent communication about progress; report to a parent about their child; progress update letter home
 ---
 
 # Write a parent message about a learner's progress that is specific, factual and actionable

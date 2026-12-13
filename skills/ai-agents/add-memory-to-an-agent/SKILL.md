@@ -1,9 +1,11 @@
 ---
 name: add-memory-to-an-agent
 description: Add an agent memory layer that stores useful facts, recalls them at the right time and forgets stale entries. Use when the user wants an AI agent to remember information across separate runs.
-domain: ai-agents
-tags: [agent-memory, retrieval, persistence]
-triggers: ["agent memory", "make an AI agent remember things", "add persistence to an agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: agent-memory, retrieval, persistence
+  triggers: agent memory; make an AI agent remember things; add persistence to an agent
 ---
 
 # Add an agent memory layer that stores useful facts, recalls them at the right time and forgets stale entries

@@ -1,9 +1,11 @@
 ---
 name: answer-a-question-you-do-not-know
 description: Answer a question you do not know by saying so clearly and offering a route to the answer. Use when the user is asked something they cannot answer accurately.
-domain: communication
-tags: [uncertainty, honesty, reply]
-triggers: ["answer a question you do not know", "what to say when I do not have the answer", "reply honestly when you are unsure"]
+license: MIT
+metadata:
+  domain: communication
+  tags: uncertainty, honesty, reply
+  triggers: answer a question you do not know; what to say when I do not have the answer; reply honestly when you are unsure
 ---
 
 # Answer a question you do not know by saying so clearly and offering a route to the answer

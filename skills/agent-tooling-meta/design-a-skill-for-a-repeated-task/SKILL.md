@@ -1,9 +1,11 @@
 ---
 name: design-a-skill-for-a-repeated-task
 description: Design a skill for a repeated task only after confirming the repetition is real. Use when the user thinks a task happens often enough to justify a skill.
-domain: agent-tooling-meta
-tags: [design, reuse, analysis]
-triggers: ["design a skill for a repeated task", "is this task worth a skill", "is this repetitive enough to automate"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: design, reuse, analysis
+  triggers: design a skill for a repeated task; is this task worth a skill; is this repetitive enough to automate
 ---
 
 # Design a skill for a repeated task only after confirming the repetition is real

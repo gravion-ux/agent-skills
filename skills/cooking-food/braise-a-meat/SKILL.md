@@ -1,9 +1,11 @@
 ---
 name: braise-a-meat
 description: Braise meat slowly in liquid until it is tender, with a clear browning and temperature plan. Use when the user wants to cook a tough cut of meat slowly in a braising liquid.
-domain: cooking-food
-tags: [braise, meat, slow-cooking]
-triggers: ["braise a piece of meat", "slow cook a tough cut until tender", "braising liquid and timing for meat"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: braise, meat, slow-cooking
+  triggers: braise a piece of meat; slow cook a tough cut until tender; braising liquid and timing for meat
 ---
 
 # Braise meat slowly in liquid until it is tender, with a clear browning and temperature plan

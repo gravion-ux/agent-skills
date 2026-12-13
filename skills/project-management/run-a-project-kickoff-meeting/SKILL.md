@@ -1,9 +1,11 @@
 ---
 name: run-a-project-kickoff-meeting
 description: Run a project kickoff that aligns outcomes, scope, owners, milestones, dependencies, and working agreements. Use when the user needs to start a project with a cross-functional team.
-domain: project-management
-tags: [kickoff, alignment, working-agreements]
-triggers: ["run a project kickoff meeting", "project kickoff agenda", "start a project kickoff"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: kickoff, alignment, working-agreements
+  triggers: run a project kickoff meeting; project kickoff agenda; start a project kickoff
 ---
 
 # Run a project kickoff that aligns outcomes, scope, owners, milestones, dependencies, and working agreements

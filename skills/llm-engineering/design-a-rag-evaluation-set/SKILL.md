@@ -1,9 +1,11 @@
 ---
 name: design-a-rag-evaluation-set
 description: Create a labelled evaluation set that tests retrieval and generation against realistic corpus questions. Use when the user needs a repeatable benchmark for a retrieval-augmented application.
-domain: llm-engineering
-tags: [rag-evaluation, test-set, retrieval]
-triggers: ["llm rag evaluation set", "build rag test set for an llm", "llm retrieval test questions"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: rag-evaluation, test-set, retrieval
+  triggers: llm rag evaluation set; build rag test set for an llm; llm retrieval test questions
 ---
 
 # Create a labelled evaluation set that tests retrieval and generation against realistic corpus questions

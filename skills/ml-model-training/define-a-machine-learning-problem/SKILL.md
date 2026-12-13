@@ -1,9 +1,11 @@
 ---
 name: define-a-machine-learning-problem
 description: Turn a business request into a scoped prediction task with labels, metrics, and constraints. Use when the user needs to frame a prediction task with measurable success criteria.
-domain: ml-model-training
-tags: [problem-definition, machine-learning, metrics]
-triggers: ["define machine learning problem", "turn business request into prediction task", "define ml objective"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: problem-definition, machine-learning, metrics
+  triggers: define machine learning problem; turn business request into prediction task; define ml objective
 ---
 
 # Turn a business request into a scoped prediction task with labels, metrics, and constraints

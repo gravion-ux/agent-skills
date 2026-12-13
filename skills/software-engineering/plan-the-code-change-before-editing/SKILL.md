@@ -1,9 +1,11 @@
 ---
 name: plan-the-code-change-before-editing
 description: Turn a requested code change into a bounded plan with touched files, tests, risks, and rollback. Use when the user wants a code-change plan before any repository files are edited.
-domain: software-engineering
-tags: [change-planning, repository-plan, scope-control]
-triggers: ["plan code change before editing", "map repository change", "scope a code modification"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: change-planning, repository-plan, scope-control
+  triggers: plan code change before editing; map repository change; scope a code modification
 ---
 
 # Turn a requested code change into a bounded plan with touched files, tests, risks, and rollback

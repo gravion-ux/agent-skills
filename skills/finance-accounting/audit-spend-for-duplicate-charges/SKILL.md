@@ -1,9 +1,11 @@
 ---
 name: audit-spend-for-duplicate-charges
 description: Audit spend for duplicate charges by grouping similar transactions by amount and date. Use when the user suspects the business is paying twice for the same thing.
-domain: finance-accounting
-tags: [audit, duplicates, spend]
-triggers: ["audit spend for duplicate charges", "find duplicate payments in our records", "we might be paying twice for the same invoice"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: audit, duplicates, spend
+  triggers: audit spend for duplicate charges; find duplicate payments in our records; we might be paying twice for the same invoice
 ---
 
 # Audit spend for duplicate charges by grouping similar transactions by amount and date

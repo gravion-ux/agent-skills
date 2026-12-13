@@ -1,9 +1,11 @@
 ---
 name: hand-over-code-to-the-next-owner
 description: Hand over code with a current-state map, verified commands, open risks, and an owner acknowledgement. Use when the user must transfer an active codebase change to another maintainer.
-domain: software-engineering
-tags: [handover, ownership-transfer, documentation]
-triggers: ["hand over code to next owner", "transfer active code change", "prepare maintainer handoff"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: handover, ownership-transfer, documentation
+  triggers: hand over code to next owner; transfer active code change; prepare maintainer handoff
 ---
 
 # Hand over code with a current-state map, verified commands, open risks, and an owner acknowledgement

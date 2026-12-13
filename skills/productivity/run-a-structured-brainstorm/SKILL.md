@@ -1,9 +1,11 @@
 ---
 name: run-a-structured-brainstorm
 description: Run a structured brainstorm that generates ideas divergently, transforms them with constraint flips and SCAMPER, then scores and shortlists them against stated criteria. Use when the user wants a wide range of fresh ideas for a problem, project or decision and needs them narrowed to a defensible shortlist.
-domain: productivity
-tags: [brainstorming, ideation, creativity, divergent-thinking, prioritisation]
-triggers: ["brainstorm ideas for a problem", "generate a wide range of ideas", "structured brainstorming session"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: brainstorming, ideation, creativity, divergent-thinking, prioritisation
+  triggers: brainstorm ideas for a problem; generate a wide range of ideas; structured brainstorming session
 ---
 
 # Run a structured brainstorm that generates ideas divergently, transforms them with constraint flips and SCAMPER, then scores and shortlists them against stated criteria

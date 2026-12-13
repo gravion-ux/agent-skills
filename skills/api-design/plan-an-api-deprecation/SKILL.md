@@ -1,9 +1,11 @@
 ---
 name: plan-an-api-deprecation
 description: Plans an API deprecation timeline, migration path, and safe endpoint sunset. Use when the user needs to retire an API version without leaving consumers stranded.
-domain: api-design
-tags: [deprecation, sunset, migration]
-triggers: ["api deprecation plan", "sunset an api version", "schedule an endpoint migration"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: deprecation, sunset, migration
+  triggers: api deprecation plan; sunset an api version; schedule an endpoint migration
 ---
 
 # Plans an API deprecation timeline, migration path, and safe endpoint sunset

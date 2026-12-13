@@ -1,9 +1,11 @@
 ---
 name: port-a-module-to-another-language
 description: Port a module to another language while preserving its API contract, edge cases, and observable behavior. Use when the user needs an existing module reimplemented in another programming language.
-domain: software-engineering
-tags: [cross-language, portability, parity]
-triggers: ["port a module to another language", "create cross language api parity"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: cross-language, portability, parity
+  triggers: port a module to another language; create cross language api parity
 ---
 
 # Port a module to another language while preserving its API contract, edge cases, and observable behavior

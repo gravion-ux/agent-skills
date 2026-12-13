@@ -1,9 +1,11 @@
 ---
 name: write-self-documenting-code
 description: Make code self-documenting by replacing misleading comments with intent-revealing structure. Use when the user wants stale comments and unclear code replaced with self-explanatory structure.
-domain: code-quality
-tags: [documentation, readability, comments, code-quality]
-triggers: ["self documenting code", "replace stale code comments", "code clarity without comments"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: documentation, readability, comments, code-quality
+  triggers: self documenting code; replace stale code comments; code clarity without comments
 ---
 
 # Make code self-documenting by replacing misleading comments with intent-revealing structure

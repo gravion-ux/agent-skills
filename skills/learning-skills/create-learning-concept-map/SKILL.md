@@ -1,9 +1,11 @@
 ---
 name: create-learning-concept-map
 description: Create a concept map that shows how a topic's ideas build on each other. Use when the user needs to see the structure and dependencies within a topic.
-domain: learning-skills
-tags: [concepts, mapping, notes]
-triggers: ["learning concept map", "create a learning concept map", "learning concept map for a topic"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: concepts, mapping, notes
+  triggers: learning concept map; create a learning concept map; learning concept map for a topic
 ---
 
 # Create a concept map that shows how a topic's ideas build on each other

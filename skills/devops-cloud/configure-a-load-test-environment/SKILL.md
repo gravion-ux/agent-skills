@@ -1,9 +1,11 @@
 ---
 name: configure-a-load-test-environment
 description: Stand up an isolated environment that can absorb production-scale load safely. Use when the user wants to test a service under production-like load.
-domain: devops-cloud
-tags: [load-testing, environment, isolation]
-triggers: ["configure a load test environment", "set up load testing infrastructure", "isolated load test setup"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: load-testing, environment, isolation
+  triggers: configure a load test environment; set up load testing infrastructure; isolated load test setup
 ---
 
 # Stand up an isolated environment that can absorb production-scale load safely

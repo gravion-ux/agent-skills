@@ -1,9 +1,11 @@
 ---
 name: write-a-video-description-and-metadata
 description: Write a video description and metadata that tell a viewer what they get and where to go next. Use when the user needs the publishing details that sit beside a finished video.
-domain: video-audio
-tags: [metadata, description, publishing]
-triggers: ["write a video description and metadata", "write the publishing details for a video", "describe a video for search"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: metadata, description, publishing
+  triggers: write a video description and metadata; write the publishing details for a video; describe a video for search
 ---
 
 # Write a video description and metadata that tell a viewer what they get and where to go next

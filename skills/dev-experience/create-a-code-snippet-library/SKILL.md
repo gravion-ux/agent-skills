@@ -1,9 +1,11 @@
 ---
 name: create-a-code-snippet-library
 description: Curate a searchable code snippet library with tested examples, ownership, and usage context. Use when the user wants to capture reusable code examples for recurring developer tasks.
-domain: dev-experience
-tags: [code-snippets, knowledge-base, reusable-patterns]
-triggers: ["create a code snippet library", "publish reusable code examples", "build an internal snippet catalog"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: code-snippets, knowledge-base, reusable-patterns
+  triggers: create a code snippet library; publish reusable code examples; build an internal snippet catalog
 ---
 
 # Curate a searchable code snippet library with tested examples, ownership, and usage context

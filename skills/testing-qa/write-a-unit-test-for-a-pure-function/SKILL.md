@@ -1,9 +1,11 @@
 ---
 name: write-a-unit-test-for-a-pure-function
 description: Write a unit test for a pure function that checks one input-output pair per assertion. Use when the user wants a fast unit test for a function with no side effects.
-domain: testing-qa
-tags: [unit-test, pure-function, assertions]
-triggers: ["unit test for a pure function", "test a pure function", "write a unit test with no side effects"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: unit-test, pure-function, assertions
+  triggers: unit test for a pure function; test a pure function; write a unit test with no side effects
 ---
 
 # Write a unit test for a pure function that checks one input-output pair per assertion

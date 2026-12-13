@@ -1,9 +1,11 @@
 ---
 name: write-a-conceptual-explanation
 description: Explain the product's core ideas with a concrete model and minimal jargon. Use when the user needs a conceptual explanation of how a product or subsystem works.
-domain: documentation
-tags: [concepts, explanation, mental-model]
-triggers: ["conceptual explanation", "explain product concepts", "concept guide for a platform"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: concepts, explanation, mental-model
+  triggers: conceptual explanation; explain product concepts; concept guide for a platform
 ---
 
 # Explain the product's core ideas with a concrete model and minimal jargon

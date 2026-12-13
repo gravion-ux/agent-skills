@@ -1,9 +1,11 @@
 ---
 name: detect-data-leakage-in-a-pipeline
 description: Audit a machine learning pipeline and remove features that leak target information. Use when the user suspects target information leaks into a training pipeline.
-domain: ml-model-training
-tags: [data-leakage, pipeline-audit, feature-engineering]
-triggers: ["detect data leakage in pipeline", "find ml data leakage", "audit feature leakage"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: data-leakage, pipeline-audit, feature-engineering
+  triggers: detect data leakage in pipeline; find ml data leakage; audit feature leakage
 ---
 
 # Audit a machine learning pipeline and remove features that leak target information

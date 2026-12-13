@@ -1,9 +1,11 @@
 ---
 name: schedule-study-reminder
 description: Schedule study reminders that match the learner's time and review rhythm. Use when the user wants recurring reminders for study and practice sessions.
-domain: learning-skills
-tags: [reminders, schedule, planning]
-triggers: ["study reminder", "schedule a study reminder", "set a study reminder"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: reminders, schedule, planning
+  triggers: study reminder; schedule a study reminder; set a study reminder
 ---
 
 # Schedule study reminders that match the learner's time and review rhythm

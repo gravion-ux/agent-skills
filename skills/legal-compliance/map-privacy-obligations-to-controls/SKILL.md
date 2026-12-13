@@ -1,9 +1,11 @@
 ---
 name: map-privacy-obligations-to-controls
 description: Map privacy obligations to the specific controls that satisfy them. Use when the user wants to connect a privacy obligation to the technical or organisational control in place.
-domain: legal-compliance
-tags: [privacy, controls, mapping]
-triggers: ["map privacy obligations to controls", "prove we meet a privacy requirement", "privacy control evidence mapping"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: privacy, controls, mapping
+  triggers: map privacy obligations to controls; prove we meet a privacy requirement; privacy control evidence mapping
 ---
 
 # Map privacy obligations to the specific controls that satisfy them

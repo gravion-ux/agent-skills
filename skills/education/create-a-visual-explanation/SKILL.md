@@ -1,9 +1,11 @@
 ---
 name: create-a-visual-explanation
 description: Create a visual explanation that shows the relationship rather than decorating the text. Use when the user wants a diagram, chart or image to make a concept clearer.
-domain: education
-tags: [visual, diagram, explanation]
-triggers: ["create a visual explanation", "diagram to show this concept", "chart that clarifies this process"]
+license: MIT
+metadata:
+  domain: education
+  tags: visual, diagram, explanation
+  triggers: create a visual explanation; diagram to show this concept; chart that clarifies this process
 ---
 
 # Create a visual explanation that shows the relationship rather than decorating the text

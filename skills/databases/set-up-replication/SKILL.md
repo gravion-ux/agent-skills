@@ -1,9 +1,11 @@
 ---
 name: set-up-replication
 description: Set up database replication with explicit consistency, lag, and failover expectations. Use when the user needs to replicate a database to a standby or read replica.
-domain: databases
-tags: [replication, high-availability, database-operations]
-triggers: ["set up database replication", "configure postgres replication", "create a read replica"]
+license: MIT
+metadata:
+  domain: databases
+  tags: replication, high-availability, database-operations
+  triggers: set up database replication; configure postgres replication; create a read replica
 ---
 
 # Set up database replication with explicit consistency, lag, and failover expectations

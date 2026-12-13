@@ -1,9 +1,11 @@
 ---
 name: protect-an-agent-from-indirect-prompt-injection
 description: Protect an agent from indirect prompt injection by treating all retrieved content as untrusted data, separating it from instructions, and gating the actions that injected text tries to trigger. Use when the user runs an agent that reads web pages, emails, documents or tool results in which an attacker could plant instructions.
-domain: ai-agents
-tags: [prompt-injection, indirect-injection, agent-security, untrusted-content]
-triggers: ["protect an agent from prompt injection", "indirect prompt injection defence", "stop web pages instructing my agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: prompt-injection, indirect-injection, agent-security, untrusted-content
+  triggers: protect an agent from prompt injection; indirect prompt injection defence; stop web pages instructing my agent
 ---
 
 # Protect an agent from indirect prompt injection by treating all retrieved content as untrusted data, separating it from instructions, and gating the actions that injected text tries to trigger

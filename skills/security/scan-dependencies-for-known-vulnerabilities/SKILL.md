@@ -1,9 +1,11 @@
 ---
 name: scan-dependencies-for-known-vulnerabilities
 description: Scan project dependencies for known vulnerabilities and produce an evidence-backed fix list. Use when the user wants the repository's third-party dependencies checked for published flaws.
-domain: security
-tags: [dependency-scanning, supply-chain, vulnerability-management]
-triggers: ["scan dependencies for known vulnerabilities", "find vulnerable packages in a lockfile", "audit third-party libraries for security flaws"]
+license: MIT
+metadata:
+  domain: security
+  tags: dependency-scanning, supply-chain, vulnerability-management
+  triggers: scan dependencies for known vulnerabilities; find vulnerable packages in a lockfile; audit third-party libraries for security flaws
 ---
 
 # Scan project dependencies for known vulnerabilities and produce an evidence-backed fix list

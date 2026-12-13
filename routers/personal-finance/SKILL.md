@@ -1,9 +1,11 @@
 ---
 name: router-personal-finance
 description: Route work in the Personal finance domain to the right leaf skill. Use when a task clearly belongs to personal-finance.
-domain: personal-finance
-tags: [router, routing, personal-finance]
-triggers: ["route a personal-finance task", "which personal-finance skill should I use"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: router, routing, personal-finance
+  triggers: route a personal-finance task; which personal-finance skill should I use
 ---
 
 # Personal finance router

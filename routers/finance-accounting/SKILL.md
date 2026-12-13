@@ -1,9 +1,11 @@
 ---
 name: router-finance-accounting
 description: Route work in the Finance and accounting domain to the right leaf skill. Use when a task clearly belongs to finance-accounting.
-domain: finance-accounting
-tags: [router, routing, finance-accounting]
-triggers: ["route a finance-accounting task", "which finance-accounting skill should I use"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: router, routing, finance-accounting
+  triggers: route a finance-accounting task; which finance-accounting skill should I use
 ---
 
 # Finance and accounting router

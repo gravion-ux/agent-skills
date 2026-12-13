@@ -1,9 +1,11 @@
 ---
 name: harden-a-server-baseline
 description: Apply a reviewed server baseline that closes common exposures and verifies each hardening control. Use when the user wants a cloud server aligned with a hardened security baseline.
-domain: devops-cloud
-tags: [hardening, baseline, security, server]
-triggers: ["harden a server baseline", "apply host hardening baseline", "server security baseline check"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: hardening, baseline, security, server
+  triggers: harden a server baseline; apply host hardening baseline; server security baseline check
 ---
 
 # Apply a reviewed server baseline that closes common exposures and verifies each hardening control

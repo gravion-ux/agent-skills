@@ -1,9 +1,11 @@
 ---
 name: document-a-local-setup-step
 description: Document one local setup step with prerequisites, commands, expected output, and recovery guidance. Use when the user needs a reproducible setup instruction in the developer documentation.
-domain: dev-experience
-tags: [setup-documentation, developer-docs, local-setup]
-triggers: ["document a local setup step", "write setup instructions for developers", "add a verified local setup guide step"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: setup-documentation, developer-docs, local-setup
+  triggers: document a local setup step; write setup instructions for developers; add a verified local setup guide step
 ---
 
 # Document one local setup step with prerequisites, commands, expected output, and recovery guidance

@@ -1,9 +1,11 @@
 ---
 name: implement-client-side-routing
 description: Implement client-side routing with predictable URLs, history behavior, and route-level error states. Use when the user wants a web application to navigate between screens without full page reloads.
-domain: web-development
-tags: [client-routing, spa-navigation, route-state]
-triggers: ["client-side web routing", "implement browser route navigation", "add single-page app routing"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: client-routing, spa-navigation, route-state
+  triggers: client-side web routing; implement browser route navigation; add single-page app routing
 ---
 
 # Implement client-side routing with predictable URLs, history behavior, and route-level error states

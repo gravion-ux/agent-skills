@@ -1,9 +1,11 @@
 ---
 name: add-timeouts-and-cancellation
 description: Bound dependency waits with explicit deadlines and propagate cancellation through nested work. Use when the user needs operations to stop reliably at a deadline.
-domain: software-engineering
-tags: [timeouts, cancellation, resource-safety]
-triggers: ["add timeouts and cancellation", "cancel an operation at a deadline"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: timeouts, cancellation, resource-safety
+  triggers: add timeouts and cancellation; cancel an operation at a deadline
 ---
 
 # Bound dependency waits with explicit deadlines and propagate cancellation through nested work

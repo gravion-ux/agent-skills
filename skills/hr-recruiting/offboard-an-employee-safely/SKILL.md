@@ -1,9 +1,11 @@
 ---
 name: offboard-an-employee-safely
 description: Offboard an employee by securing access, recovering property and recording the end cleanly. Use when the user is handling a resignation or a departure.
-domain: hr-recruiting
-tags: [offboarding, security, process]
-triggers: ["offboard an employee safely", "handle a resignation checklist", "revoke access and recover property"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: offboarding, security, process
+  triggers: offboard an employee safely; handle a resignation checklist; revoke access and recover property
 ---
 
 # Offboard an employee by securing access, recovering property and recording the end cleanly

@@ -1,9 +1,11 @@
 ---
 name: track-accruals-and-prepayments
 description: Track accruals and prepayments so each period carries only its own costs and income. Use when the user wants to manage the timing of income and costs across periods.
-domain: finance-accounting
-tags: [accruals, prepayments, timing]
-triggers: ["track accruals and prepayments", "accrue costs into the right period", "manage prepayments in the ledger"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: accruals, prepayments, timing
+  triggers: track accruals and prepayments; accrue costs into the right period; manage prepayments in the ledger
 ---
 
 # Track accruals and prepayments so each period carries only its own costs and income

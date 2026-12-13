@@ -1,9 +1,11 @@
 ---
 name: write-a-usability-test-script
 description: Write a usability test script with neutral tasks, probes, and success criteria. Use when the user needs a consistent script for evaluating a prototype or product flow.
-domain: design-ux
-tags: [usability-test, test-script, research-protocol, task-design]
-triggers: ["usability test script", "write a usability test script", "design usability testing tasks"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: usability-test, test-script, research-protocol, task-design
+  triggers: usability test script; write a usability test script; design usability testing tasks
 ---
 
 # Write a usability test script with neutral tasks, probes, and success criteria

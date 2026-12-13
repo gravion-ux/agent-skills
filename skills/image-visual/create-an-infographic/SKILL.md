@@ -1,9 +1,11 @@
 ---
 name: create-an-infographic
 description: Turn structured information into an infographic with a clear reading order and accurate data. Use when the user needs to communicate facts, steps, or comparisons in a static visual.
-domain: image-visual
-tags: [infographic, data-visualization, information-design]
-triggers: ["create an infographic", "turn facts into a static infographic", "design an informational image graphic"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: infographic, data-visualization, information-design
+  triggers: create an infographic; turn facts into a static infographic; design an informational image graphic
 ---
 
 # Turn structured information into an infographic with a clear reading order and accurate data

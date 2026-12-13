@@ -1,9 +1,11 @@
 ---
 name: apply-regularisation-to-a-model
 description: Reduce overfitting by selecting and validating an appropriate regularization strength. Use when the user needs to reduce a confirmed overfitting gap.
-domain: ml-model-training
-tags: [regularization, model-training, generalization]
-triggers: ["apply regularization to model", "regularize overfit model", "choose l1 l2 or weight decay"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: regularization, model-training, generalization
+  triggers: apply regularization to model; regularize overfit model; choose l1 l2 or weight decay
 ---
 
 # Reduce overfitting by selecting and validating an appropriate regularization strength

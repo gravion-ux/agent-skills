@@ -1,9 +1,11 @@
 ---
 name: design-a-bulk-endpoint
 description: Designs a bulk API operation with item limits, partial results, and safe retries. Use when the user needs clients to submit or update many items in one request.
-domain: api-design
-tags: [bulk-operations, batch-processing, error-handling]
-triggers: ["bulk api endpoint", "design a batch api operation", "accept many api items"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: bulk-operations, batch-processing, error-handling
+  triggers: bulk api endpoint; design a batch api operation; accept many api items
 ---
 
 # Designs a bulk API operation with item limits, partial results, and safe retries

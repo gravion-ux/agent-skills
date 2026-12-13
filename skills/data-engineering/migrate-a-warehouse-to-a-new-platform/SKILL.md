@@ -1,9 +1,11 @@
 ---
 name: migrate-a-warehouse-to-a-new-platform
 description: Move warehouse workloads to a new platform by mapping schemas, validating output and cutting over safely. Use when the user wants an existing warehouse and its workloads moved to another platform.
-domain: data-engineering
-tags: [warehouse-migration, platform-migration, cutover]
-triggers: ["migrate warehouse to new platform", "move warehouse workloads", "warehouse cutover plan"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: warehouse-migration, platform-migration, cutover
+  triggers: migrate warehouse to new platform; move warehouse workloads; warehouse cutover plan
 ---
 
 # Move warehouse workloads to a new platform by mapping schemas, validating output and cutting over safely

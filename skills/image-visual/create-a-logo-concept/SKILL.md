@@ -1,9 +1,11 @@
 ---
 name: create-a-logo-concept
 description: Develop a logo concept with a clear silhouette and a documented rights check. Use when the user needs an original still logo concept for brand exploration.
-domain: image-visual
-tags: [logo-design, brand-mark, concept-development]
-triggers: ["create a still logo concept", "explore image logo directions", "develop a still logo mark"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: logo-design, brand-mark, concept-development
+  triggers: create a still logo concept; explore image logo directions; develop a still logo mark
 ---
 
 # Develop a logo concept with a clear silhouette and a documented rights check

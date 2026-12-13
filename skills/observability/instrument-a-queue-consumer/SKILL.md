@@ -1,9 +1,11 @@
 ---
 name: instrument-a-queue-consumer
 description: Instrument a queue consumer with throughput, lag, retry, and processing-duration signals. Use when the user needs visibility into message consumption and backlog health.
-domain: observability
-tags: [queues, consumer, lag]
-triggers: ["instrument a queue consumer", "monitor queue lag", "consumer throughput metrics"]
+license: MIT
+metadata:
+  domain: observability
+  tags: queues, consumer, lag
+  triggers: instrument a queue consumer; monitor queue lag; consumer throughput metrics
 ---
 
 # Instrument a queue consumer with throughput, lag, retry, and processing-duration signals

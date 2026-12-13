@@ -1,9 +1,11 @@
 ---
 name: follow-up-with-a-warm-lead
 description: Follow up with a warm lead by adding something new rather than repeating the last message. Use when the user has had contact with a prospect and needs to follow up without becoming a nuisance.
-domain: sales-marketing
-tags: [follow-up, lead, email]
-triggers: ["follow up with a warm lead", "chase a prospect without being pushy", "second email to an interested contact"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: follow-up, lead, email
+  triggers: follow up with a warm lead; chase a prospect without being pushy; second email to an interested contact
 ---
 
 # Follow up with a warm lead by adding something new rather than repeating the last message

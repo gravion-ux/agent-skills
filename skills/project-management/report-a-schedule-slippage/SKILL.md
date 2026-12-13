@@ -1,9 +1,11 @@
 ---
 name: report-a-schedule-slippage
 description: Report a schedule slippage with evidence, affected milestones, causes, and a credible recovery plan. Use when the user needs to communicate a delayed project schedule to stakeholders.
-domain: project-management
-tags: [schedule-slippage, variance, recovery]
-triggers: ["report schedule slippage", "project delay report", "communicate a slipped schedule"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: schedule-slippage, variance, recovery
+  triggers: report schedule slippage; project delay report; communicate a slipped schedule
 ---
 
 # Report a schedule slippage with evidence, affected milestones, causes, and a credible recovery plan

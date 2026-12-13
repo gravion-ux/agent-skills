@@ -1,9 +1,11 @@
 ---
 name: manage-feature-flags-across-environments
 description: Control feature flag targeting per environment and audit every exposure change before rollout. Use when the user wants to enable or disable a feature independently in each environment.
-domain: devops-cloud
-tags: [feature-flags, targeting, configuration, audit]
-triggers: ["feature flag environment targeting", "manage feature flags across environments", "toggle flags per environment"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: feature-flags, targeting, configuration, audit
+  triggers: feature flag environment targeting; manage feature flags across environments; toggle flags per environment
 ---
 
 # Control feature flag targeting per environment and audit every exposure change before rollout

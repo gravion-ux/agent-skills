@@ -1,9 +1,11 @@
 ---
 name: write-a-video-script-for-a-short
 description: Write a short-video script with a visual cue and spoken line for every beat. Use when the user needs a script for a short vertical video.
-domain: content-creation
-tags: [video-script, short-form, scriptwriting]
-triggers: ["video script for a short", "write a short video script", "tiktok script draft"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: video-script, short-form, scriptwriting
+  triggers: video script for a short; write a short video script; tiktok script draft
 ---
 
 # Write a short-video script with a visual cue and spoken line for every beat

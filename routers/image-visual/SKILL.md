@@ -1,9 +1,11 @@
 ---
 name: router-image-visual
 description: Route work in the Image and visual creation domain to the right leaf skill. Use when a task clearly belongs to image-visual.
-domain: image-visual
-tags: [router, routing, image-visual]
-triggers: ["route a image-visual task", "which image-visual skill should I use"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: router, routing, image-visual
+  triggers: route a image-visual task; which image-visual skill should I use
 ---
 
 # Image and visual creation router

@@ -1,9 +1,11 @@
 ---
 name: check-compliance-with-a-process
 description: Check a process execution against required controls and document exceptions with owners. Use when the user needs to verify that a process followed its documented controls.
-domain: business-ops
-tags: [compliance-audit, controls, exceptions]
-triggers: ["check process compliance", "audit process execution", "review business process controls"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: compliance-audit, controls, exceptions
+  triggers: check process compliance; audit process execution; review business process controls
 ---
 
 # Check a process execution against required controls and document exceptions with owners

@@ -1,9 +1,11 @@
 ---
 name: fix-a-memory-leak
 description: Trace retained memory to its owning reference and add a regression test for the leak. Use when the user reports steadily growing memory during repeated execution.
-domain: software-engineering
-tags: [memory-leaks, heap-analysis, regression]
-triggers: ["trace a memory leak", "find retained heap memory"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: memory-leaks, heap-analysis, regression
+  triggers: trace a memory leak; find retained heap memory
 ---
 
 # Trace retained memory to its owning reference and add a regression test for the leak

@@ -1,9 +1,11 @@
 ---
 name: choose-a-message-queue
 description: Choose a message queue using delivery, ordering, latency, throughput, and operating constraints. Use when the user needs to select messaging infrastructure for a system workflow.
-domain: architecture-design
-tags: [message-queue, throughput, delivery-semantics]
-triggers: ["message queue selection", "choose a message broker", "compare queue technologies"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: message-queue, throughput, delivery-semantics
+  triggers: message queue selection; choose a message broker; compare queue technologies
 ---
 
 # Choose a message queue using delivery, ordering, latency, throughput, and operating constraints

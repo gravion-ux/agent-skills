@@ -1,9 +1,11 @@
 ---
 name: set-up-a-virtual-network-and-subnets
 description: Build a virtual network with subnets sized for the workloads that will run in them. Use when the user needs to design or create a cloud network and its subnets.
-domain: devops-cloud
-tags: [vpc, subnet, network]
-triggers: ["set up a virtual network", "create cloud subnets", "design a vpc layout"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: vpc, subnet, network
+  triggers: set up a virtual network; create cloud subnets; design a vpc layout
 ---
 
 # Build a virtual network with subnets sized for the workloads that will run in them

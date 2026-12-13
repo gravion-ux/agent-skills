@@ -1,9 +1,11 @@
 ---
 name: add-editor-support-files-to-a-repo
 description: Add editor support files that enforce shared formatting, navigation, and generation settings. Use when the user wants a repository to open consistently in the team's editors.
-domain: dev-experience
-tags: [editor-config, formatting, developer-tooling]
-triggers: ["add editor support files", "configure VS Code for the repo", "share editor settings across developers"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: editor-config, formatting, developer-tooling
+  triggers: add editor support files; configure VS Code for the repo; share editor settings across developers
 ---
 
 # Add editor support files that enforce shared formatting, navigation, and generation settings

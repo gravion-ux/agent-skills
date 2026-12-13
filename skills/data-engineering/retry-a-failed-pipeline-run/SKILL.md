@@ -1,9 +1,11 @@
 ---
 name: retry-a-failed-pipeline-run
 description: Retry a failed pipeline run from the last good point without reprocessing clean work. Use when the user wants to recover a pipeline run that failed partway through.
-domain: data-engineering
-tags: [recovery, retry, failure]
-triggers: ["retry a failed pipeline run", "recover a failed data job", "restart a pipeline from the failed stage"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: recovery, retry, failure
+  triggers: retry a failed pipeline run; recover a failed data job; restart a pipeline from the failed stage
 ---
 
 # Retry a failed pipeline run from the last good point without reprocessing clean work

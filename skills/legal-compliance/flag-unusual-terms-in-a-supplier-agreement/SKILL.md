@@ -1,9 +1,11 @@
 ---
 name: flag-unusual-terms-in-a-supplier-agreement
 description: Flag unusual terms in a supplier agreement by comparing them against the standard position. Use when the user wants to know which terms in a supplier agreement depart from normal.
-domain: legal-compliance
-tags: [suppliers, contracts, risk]
-triggers: ["flag unusual terms in a supplier agreement", "which supplier contract terms are off standard", "spot deviations in a vendor contract"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: suppliers, contracts, risk
+  triggers: flag unusual terms in a supplier agreement; which supplier contract terms are off standard; spot deviations in a vendor contract
 ---
 
 # Flag unusual terms in a supplier agreement by comparing them against the standard position

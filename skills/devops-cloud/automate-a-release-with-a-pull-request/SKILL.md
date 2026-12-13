@@ -1,9 +1,11 @@
 ---
 name: automate-a-release-with-a-pull-request
 description: Open a release pull request that generates changelog entries, artifacts, and promotion checks. Use when the user wants the release preparation steps to run from a reviewed pull request.
-domain: devops-cloud
-tags: [release-automation, pull-request, changelog, release]
-triggers: ["automate a release with a pull request", "release pull request workflow", "generate a changelog release pr"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: release-automation, pull-request, changelog, release
+  triggers: automate a release with a pull request; release pull request workflow; generate a changelog release pr
 ---
 
 # Open a release pull request that generates changelog entries, artifacts, and promotion checks

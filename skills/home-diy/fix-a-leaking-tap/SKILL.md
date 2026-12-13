@@ -1,9 +1,11 @@
 ---
 name: fix-a-leaking-tap
 description: Fix a leaking tap by identifying whether the leak is at the handle or the spout. Use when the user wants to stop a tap that drips or leaks at the handle.
-domain: home-diy
-tags: [plumbing, tap, leak]
-triggers: ["fix a leaking tap", "dripping bathroom tap repair", "stop a tap leaking at the handle"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: plumbing, tap, leak
+  triggers: fix a leaking tap; dripping bathroom tap repair; stop a tap leaking at the handle
 ---
 
 # Fix a leaking tap by identifying whether the leak is at the handle or the spout

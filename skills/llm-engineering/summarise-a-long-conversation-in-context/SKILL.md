@@ -1,9 +1,11 @@
 ---
 name: summarise-a-long-conversation-in-context
 description: Maintain a compact conversation state that preserves decisions, facts, and unresolved requests. Use when the user needs to keep a long chat within the model context limit.
-domain: llm-engineering
-tags: [conversation-summary, context-window, state-management]
-triggers: ["summarise llm conversation context", "llm conversation summary", "compress llm chat history"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: conversation-summary, context-window, state-management
+  triggers: summarise llm conversation context; llm conversation summary; compress llm chat history
 ---
 
 # Maintain a compact conversation state that preserves decisions, facts, and unresolved requests

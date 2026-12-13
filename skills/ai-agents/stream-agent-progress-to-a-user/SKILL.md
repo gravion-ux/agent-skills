@@ -1,9 +1,11 @@
 ---
 name: stream-agent-progress-to-a-user
 description: Stream concise agent progress events that show actions, outcomes, and blockers as they occur. Use when the user wants live visibility into a long-running agent task.
-domain: ai-agents
-tags: [streaming, progress-events, observability]
-triggers: ["stream agent progress", "show live agent status updates", "tail an agent run"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: streaming, progress-events, observability
+  triggers: stream agent progress; show live agent status updates; tail an agent run
 ---
 
 # Stream concise agent progress events that show actions, outcomes, and blockers as they occur

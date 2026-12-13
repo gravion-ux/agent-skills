@@ -1,9 +1,11 @@
 ---
 name: forecast-next-quarter-operating-costs
 description: Forecast next-quarter operating costs with drivers, scenarios, and a variance-based update path. Use when the user needs a forward estimate of business operating costs.
-domain: business-ops
-tags: [cost-forecasting, scenarios, variance-analysis]
-triggers: ["forecast next quarter operating costs", "quarterly operating cost forecast", "model quarterly cost drivers"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: cost-forecasting, scenarios, variance-analysis
+  triggers: forecast next quarter operating costs; quarterly operating cost forecast; model quarterly cost drivers
 ---
 
 # Forecast next-quarter operating costs with drivers, scenarios, and a variance-based update path

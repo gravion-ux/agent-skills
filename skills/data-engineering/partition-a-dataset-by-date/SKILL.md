@@ -1,9 +1,11 @@
 ---
 name: partition-a-dataset-by-date
 description: Split a dataset into date partitions so reads and maintenance stay bounded. Use when the user wants to partition a large table or dataset by date.
-domain: data-engineering
-tags: [partitioning, dates, storage]
-triggers: ["partition a dataset by date", "date partition a table", "add date partitions for pruning"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: partitioning, dates, storage
+  triggers: partition a dataset by date; date partition a table; add date partitions for pruning
 ---
 
 # Split a dataset into date partitions so reads and maintenance stay bounded

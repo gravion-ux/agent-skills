@@ -1,9 +1,11 @@
 ---
 name: set-up-a-database-in-a-local-environment
 description: Set up a local database with pinned versions, repeatable initialization, and safe credentials. Use when the user needs a reproducible database instance for local development.
-domain: databases
-tags: [local-development, database-setup, reproducibility]
-triggers: ["set up database in local environment", "run a local database", "create reproducible local db"]
+license: MIT
+metadata:
+  domain: databases
+  tags: local-development, database-setup, reproducibility
+  triggers: set up database in local environment; run a local database; create reproducible local db
 ---
 
 # Set up a local database with pinned versions, repeatable initialization, and safe credentials

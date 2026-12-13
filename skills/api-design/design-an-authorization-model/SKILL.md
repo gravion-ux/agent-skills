@@ -1,9 +1,11 @@
 ---
 name: design-an-authorization-model
 description: Maps roles and resource permissions to enforceable API authorization decisions. Use when the user needs to control which clients and users may perform API actions.
-domain: api-design
-tags: [authorization, rbac, permissions]
-triggers: ["api authorization model", "design endpoint permissions", "map roles to api actions"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: authorization, rbac, permissions
+  triggers: api authorization model; design endpoint permissions; map roles to api actions
 ---
 
 # Maps roles and resource permissions to enforceable API authorization decisions

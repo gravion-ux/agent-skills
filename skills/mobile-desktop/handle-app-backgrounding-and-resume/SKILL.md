@@ -1,9 +1,11 @@
 ---
 name: handle-app-backgrounding-and-resume
 description: Handle app backgrounding and resume by saving state before suspension and recovering afterward. Use when the user needs an app to remain reliable when backgrounded or resumed.
-domain: mobile-desktop
-tags: [app-lifecycle, backgrounding, state-recovery]
-triggers: ["mobile app backgrounding", "handle app background and resume", "restore state after backgrounding"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: app-lifecycle, backgrounding, state-recovery
+  triggers: mobile app backgrounding; handle app background and resume; restore state after backgrounding
 ---
 
 # Handle app backgrounding and resume by saving state before suspension and recovering afterward

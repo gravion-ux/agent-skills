@@ -1,9 +1,11 @@
 ---
 name: coordinate-parallel-agent-tasks
 description: Coordinate parallel agent tasks by dispatching independent work, merging outputs and resolving conflicting results. Use when the user wants independent agent subtasks to run at the same time.
-domain: ai-agents
-tags: [parallelism, coordination, merging]
-triggers: ["coordinate parallel agent tasks", "run agent subtasks concurrently", "merge parallel agent results"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: parallelism, coordination, merging
+  triggers: coordinate parallel agent tasks; run agent subtasks concurrently; merge parallel agent results
 ---
 
 # Coordinate parallel agent tasks by dispatching independent work, merging outputs and resolving conflicting results

@@ -1,9 +1,11 @@
 ---
 name: write-a-system-design-document
 description: Produce a system design that maps requirements to components, interfaces, data flows, and failure handling. Use when the user needs a reviewed design for a new or substantially changed system.
-domain: architecture-design
-tags: [system-design, requirements, trade-offs]
-triggers: ["system design document", "write a system design document", "architecture design proposal"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: system-design, requirements, trade-offs
+  triggers: system design document; write a system design document; architecture design proposal
 ---
 
 # Produce a system design that maps requirements to components, interfaces, data flows, and failure handling

@@ -1,9 +1,11 @@
 ---
 name: run-a-service-in-kubernetes
 description: Deploy a service to Kubernetes with the right workload kind, probes and resources. Use when the user wants to run a service on a Kubernetes cluster.
-domain: devops-cloud
-tags: [kubernetes, deployment, workload]
-triggers: ["run a service in kubernetes", "deploy to a kubernetes cluster", "kubernetes workload setup"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: kubernetes, deployment, workload
+  triggers: run a service in kubernetes; deploy to a kubernetes cluster; kubernetes workload setup
 ---
 
 # Deploy a service to Kubernetes with the right workload kind, probes and resources

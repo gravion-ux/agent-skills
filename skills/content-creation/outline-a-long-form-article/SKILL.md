@@ -1,9 +1,11 @@
 ---
 name: outline-a-long-form-article
 description: Build a section-by-section outline for a long-form article with a clear through-line. Use when the user wants a long article structured before drafting begins.
-domain: content-creation
-tags: [outline, long-form, structure]
-triggers: ["outline a long-form article", "structure my article", "article outline"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: outline, long-form, structure
+  triggers: outline a long-form article; structure my article; article outline
 ---
 
 # Build a section-by-section outline for a long-form article with a clear through-line

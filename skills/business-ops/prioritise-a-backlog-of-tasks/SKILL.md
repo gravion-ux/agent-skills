@@ -1,9 +1,11 @@
 ---
 name: prioritise-a-backlog-of-tasks
 description: Prioritize a task backlog using urgency, impact, dependencies, and available capacity. Use when the user needs to order a backlog into a defensible next set of work.
-domain: business-ops
-tags: [backlog, prioritization, capacity-planning]
-triggers: ["prioritise task backlog", "order task backlog by impact", "rebalance task backlog"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: backlog, prioritization, capacity-planning
+  triggers: prioritise task backlog; order task backlog by impact; rebalance task backlog
 ---
 
 # Prioritize a task backlog using urgency, impact, dependencies, and available capacity

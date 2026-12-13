@@ -1,9 +1,11 @@
 ---
 name: plan-a-team-restructure
 description: Plan a team restructure around the work that must be done and the people affected. Use when the user needs to change the shape or the roles of a team.
-domain: hr-recruiting
-tags: [restructure, org-design, planning]
-triggers: ["plan a team restructure", "reorganise my team reporting lines", "change the shape of a team safely"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: restructure, org-design, planning
+  triggers: plan a team restructure; reorganise my team reporting lines; change the shape of a team safely
 ---
 
 # Plan a team restructure around the work that must be done and the people affected

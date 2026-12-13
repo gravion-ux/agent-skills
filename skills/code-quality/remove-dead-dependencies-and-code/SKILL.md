@@ -1,9 +1,11 @@
 ---
 name: remove-dead-dependencies-and-code
 description: Remove unreachable modules unused imports and dead branches after proving they are unreferenced. Use when the user wants unreachable or unused code and dependencies deleted safely.
-domain: code-quality
-tags: [dead-code, dependencies, cleanup, code-quality]
-triggers: ["remove dead code", "delete unused imports", "strip dead branches"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: dead-code, dependencies, cleanup, code-quality
+  triggers: remove dead code; delete unused imports; strip dead branches
 ---
 
 # Remove unreachable modules unused imports and dead branches after proving they are unreferenced

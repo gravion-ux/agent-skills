@@ -1,9 +1,11 @@
 ---
 name: define-service-level-indicators
 description: Choose service level indicators that measure user-visible outcomes rather than internal activity. Use when the user needs to define measurable reliability indicators for a service.
-domain: observability
-tags: [sli, reliability, service-level]
-triggers: ["define service level indicators", "select user-visible reliability indicators", "choose service level indicator set"]
+license: MIT
+metadata:
+  domain: observability
+  tags: sli, reliability, service-level
+  triggers: define service level indicators; select user-visible reliability indicators; choose service level indicator set
 ---
 
 # Choose service level indicators that measure user-visible outcomes rather than internal activity

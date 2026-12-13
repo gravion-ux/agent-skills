@@ -1,9 +1,11 @@
 ---
 name: write-a-developer-onboarding-checklist
 description: Assemble a day-one developer checklist with every prerequisite, verification, and first-change milestone. Use when the user is preparing an onboarding checklist for a new engineering hire.
-domain: dev-experience
-tags: [onboarding, checklist, developer-experience]
-triggers: ["developer onboarding checklist", "new developer day-one checklist", "onboard an engineer checklist"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: onboarding, checklist, developer-experience
+  triggers: developer onboarding checklist; new developer day-one checklist; onboard an engineer checklist
 ---
 
 # Assemble a day-one developer checklist with every prerequisite, verification, and first-change milestone

@@ -1,9 +1,11 @@
 ---
 name: add-a-service-worker-for-caching
 description: Add a service worker that caches static assets with a versioned strategy and a safe fallback. Use when the user wants a service worker to cache front-end assets for repeat visits.
-domain: web-development
-tags: [service-worker, caching, offline-first]
-triggers: ["service worker caching", "cache front end assets offline", "add a service worker to the app"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: service-worker, caching, offline-first
+  triggers: service worker caching; cache front end assets offline; add a service worker to the app
 ---
 
 # Add a service worker that caches static assets with a versioned strategy and a safe fallback

@@ -1,9 +1,11 @@
 ---
 name: handle-class-imbalance-in-training
 description: Train a classifier on imbalanced data while protecting minority-class performance. Use when the user needs to train on imbalanced classes without hiding minority errors.
-domain: ml-model-training
-tags: [class-imbalance, classification, resampling]
-triggers: ["handle class imbalance in training", "imbalanced classification training", "balance minority classes"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: class-imbalance, classification, resampling
+  triggers: handle class imbalance in training; imbalanced classification training; balance minority classes
 ---
 
 # Train a classifier on imbalanced data while protecting minority-class performance

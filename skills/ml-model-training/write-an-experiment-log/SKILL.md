@@ -1,9 +1,11 @@
 ---
 name: write-an-experiment-log
 description: Record training experiments with complete metadata, metrics, artefacts, and decisions. Use when the user needs an auditable record of a training experiment.
-domain: ml-model-training
-tags: [experiment-tracking, mlops, reproducibility]
-triggers: ["write experiment log", "record ml experiment", "track training run metadata"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: experiment-tracking, mlops, reproducibility
+  triggers: write experiment log; record ml experiment; track training run metadata
 ---
 
 # Record training experiments with complete metadata, metrics, artefacts, and decisions

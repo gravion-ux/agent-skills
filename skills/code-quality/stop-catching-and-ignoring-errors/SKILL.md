@@ -1,9 +1,11 @@
 ---
 name: stop-catching-and-ignoring-errors
 description: Stop swallowing errors by handling, propagating, or reporting them with explicit intent. Use when the user wants ignored exceptions or blanket error catches removed.
-domain: code-quality
-tags: [error-handling, exceptions, reliability, code-quality]
-triggers: ["stop ignoring errors", "remove empty exception catch", "ignored exception cleanup"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: error-handling, exceptions, reliability, code-quality
+  triggers: stop ignoring errors; remove empty exception catch; ignored exception cleanup
 ---
 
 # Stop swallowing errors by handling, propagating, or reporting them with explicit intent

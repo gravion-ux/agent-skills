@@ -1,9 +1,11 @@
 ---
 name: handle-a-subject-access-request
 description: Handle a subject access request by finding the data, verifying the identity and meeting the deadline. Use when the user has received a request from a person asking for their personal data.
-domain: legal-compliance
-tags: [privacy, request, process]
-triggers: ["handle a subject access request", "respond to a data subject request", "someone asked me for all their personal data"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: privacy, request, process
+  triggers: handle a subject access request; respond to a data subject request; someone asked me for all their personal data
 ---
 
 # Handle a subject access request by finding the data, verifying the identity and meeting the deadline

@@ -1,9 +1,11 @@
 ---
 name: write-a-security-architecture-review
 description: Review a design for security gaps and record each gap with the control that would close it. Use when the user wants a design checked for security before it is built.
-domain: security
-tags: [architecture-review, design, threats]
-triggers: ["write a security architecture review", "review a design for security gaps", "check a system design for security"]
+license: MIT
+metadata:
+  domain: security
+  tags: architecture-review, design, threats
+  triggers: write a security architecture review; review a design for security gaps; check a system design for security
 ---
 
 # Review a design for security gaps and record each gap with the control that would close it

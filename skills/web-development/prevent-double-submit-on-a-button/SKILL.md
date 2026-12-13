@@ -1,9 +1,11 @@
 ---
 name: prevent-double-submit-on-a-button
 description: Prevent double submissions by disabling the control during processing and rejecting repeat events. Use when the user wants a button that cannot be submitted twice while its action runs.
-domain: web-development
-tags: [forms, button, concurrency]
-triggers: ["prevent double submit", "disable a button while submitting", "stop duplicate form submission"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: forms, button, concurrency
+  triggers: prevent double submit; disable a button while submitting; stop duplicate form submission
 ---
 
 # Prevent double submissions by disabling the control during processing and rejecting repeat events

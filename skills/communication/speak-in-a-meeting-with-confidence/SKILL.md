@@ -1,9 +1,11 @@
 ---
 name: speak-in-a-meeting-with-confidence
 description: Speak in a meeting by preparing the point, the evidence and the ask before it starts. Use when the user is nervous about presenting or speaking in a meeting.
-domain: communication
-tags: [meeting, speaking, confidence]
-triggers: ["speak in a meeting with confidence", "how to present to my team", "prepare what to say in a meeting"]
+license: MIT
+metadata:
+  domain: communication
+  tags: meeting, speaking, confidence
+  triggers: speak in a meeting with confidence; how to present to my team; prepare what to say in a meeting
 ---
 
 # Speak in a meeting by preparing the point, the evidence and the ask before it starts

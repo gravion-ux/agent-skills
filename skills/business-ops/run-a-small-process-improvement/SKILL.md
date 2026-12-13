@@ -1,9 +1,11 @@
 ---
 name: run-a-small-process-improvement
 description: Run a small process improvement by baselining a metric, testing a change, and checking results. Use when the user wants to improve one practical process without launching a large redesign.
-domain: business-ops
-tags: [process-improvement, pilot, metric-review]
-triggers: ["run small process improvement", "run a process improvement pilot", "improve one business process"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: process-improvement, pilot, metric-review
+  triggers: run small process improvement; run a process improvement pilot; improve one business process
 ---
 
 # Run a small process improvement by baselining a metric, testing a change, and checking results

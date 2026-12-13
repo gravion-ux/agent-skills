@@ -1,9 +1,11 @@
 ---
 name: design-api-versioning-strategy
 description: Selects an API versioning scheme with explicit compatibility and migration rules. Use when the user needs to evolve an API without silently breaking existing consumers.
-domain: api-design
-tags: [versioning, compatibility, migration]
-triggers: ["api versioning strategy", "choose api versioning", "version an api contract"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: versioning, compatibility, migration
+  triggers: api versioning strategy; choose api versioning; version an api contract
 ---
 
 # Selects an API versioning scheme with explicit compatibility and migration rules

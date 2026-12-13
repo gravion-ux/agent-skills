@@ -1,9 +1,11 @@
 ---
 name: add-internationalisation-to-a-site
 description: Internationalise a website with locale-specific copy, formatting, fallbacks, and right-to-left support. Use when the user wants a website to support more than one language or locale.
-domain: web-development
-tags: [internationalisation, locale-formatting, translation]
-triggers: ["internationalised web interface", "add multiple languages to a website", "format a web app for different locales"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: internationalisation, locale-formatting, translation
+  triggers: internationalised web interface; add multiple languages to a website; format a web app for different locales
 ---
 
 # Internationalise a website with locale-specific copy, formatting, fallbacks, and right-to-left support

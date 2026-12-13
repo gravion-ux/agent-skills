@@ -1,9 +1,11 @@
 ---
 name: design-a-test-data-strategy
 description: Design a test data strategy that defines fixtures, factories, cleanup, and ownership per environment. Use when the user wants a shared approach to creating and maintaining test data.
-domain: testing-qa
-tags: [test-data, fixtures, data-management]
-triggers: ["design a test data strategy", "manage test data across environments", "test data fixtures plan"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-data, fixtures, data-management
+  triggers: design a test data strategy; manage test data across environments; test data fixtures plan
 ---
 
 # Design a test data strategy that defines fixtures, factories, cleanup, and ownership per environment

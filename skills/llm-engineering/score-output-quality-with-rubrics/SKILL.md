@@ -1,9 +1,11 @@
 ---
 name: score-output-quality-with-rubrics
 description: Score generated outputs against explicit rubrics that define quality dimensions and pass thresholds. Use when the user needs a consistent way to grade open-ended LLM outputs.
-domain: llm-engineering
-tags: [rubrics, quality, grading, evaluation]
-triggers: ["score outputs with rubrics", "llm output rubric", "grade generated answers"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: rubrics, quality, grading, evaluation
+  triggers: score outputs with rubrics; llm output rubric; grade generated answers
 ---
 
 # Score generated outputs against explicit rubrics that define quality dimensions and pass thresholds

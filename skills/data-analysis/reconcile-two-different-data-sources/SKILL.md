@@ -1,9 +1,11 @@
 ---
 name: reconcile-two-different-data-sources
 description: Reconcile two data sources by aligning definitions, keys, periods, and unexplained differences. Use when the user needs to reconcile totals or records from two systems.
-domain: data-analysis
-tags: [data-reconciliation, source-comparison, metric-alignment]
-triggers: ["reconcile two data sources", "compare mismatched data sources", "align totals across systems"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: data-reconciliation, source-comparison, metric-alignment
+  triggers: reconcile two data sources; compare mismatched data sources; align totals across systems
 ---
 
 # Reconcile two data sources by aligning definitions, keys, periods, and unexplained differences

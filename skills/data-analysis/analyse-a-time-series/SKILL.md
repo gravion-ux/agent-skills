@@ -1,9 +1,11 @@
 ---
 name: analyse-a-time-series
 description: Analyze a time series with trend, seasonality, structural breaks, and data-quality checks. Use when the user needs to understand patterns in measurements over time.
-domain: data-analysis
-tags: [time-series, seasonality, trend-analysis]
-triggers: ["time series analysis", "analyze trends over time", "detect seasonality in time data"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: time-series, seasonality, trend-analysis
+  triggers: time series analysis; analyze trends over time; detect seasonality in time data
 ---
 
 # Analyze a time series with trend, seasonality, structural breaks, and data-quality checks

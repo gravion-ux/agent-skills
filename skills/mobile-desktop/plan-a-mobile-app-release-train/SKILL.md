@@ -1,9 +1,11 @@
 ---
 name: plan-a-mobile-app-release-train
 description: Plan a mobile app release train with staged rollout gates, freeze windows, and rollback ownership. Use when the user needs to coordinate recurring mobile app releases across teams.
-domain: mobile-desktop
-tags: [release-planning, mobile-release, coordination]
-triggers: ["mobile app release train", "plan recurring app releases", "set mobile rollout gates"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: release-planning, mobile-release, coordination
+  triggers: mobile app release train; plan recurring app releases; set mobile rollout gates
 ---
 
 # Plan a mobile app release train with staged rollout gates, freeze windows, and rollback ownership

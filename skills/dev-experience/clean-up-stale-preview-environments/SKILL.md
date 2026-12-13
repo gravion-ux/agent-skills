@@ -1,9 +1,11 @@
 ---
 name: clean-up-stale-preview-environments
 description: Identify and remove stale preview environments by age, ownership, and last activity thresholds. Use when the user needs to reclaim resources from abandoned pull-request previews.
-domain: dev-experience
-tags: [preview-cleanup, resource-hygiene, preview-environments]
-triggers: ["clean up stale preview environments", "delete abandoned branch previews", "prune old preview deployments"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: preview-cleanup, resource-hygiene, preview-environments
+  triggers: clean up stale preview environments; delete abandoned branch previews; prune old preview deployments
 ---
 
 # Identify and remove stale preview environments by age, ownership, and last activity thresholds

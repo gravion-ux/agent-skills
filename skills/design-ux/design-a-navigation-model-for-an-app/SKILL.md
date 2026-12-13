@@ -1,9 +1,11 @@
 ---
 name: design-a-navigation-model-for-an-app
 description: Design an app navigation model that reveals hierarchy without hiding core tasks. Use when the user needs to structure navigation for a multi-section application.
-domain: design-ux
-tags: [app-navigation, information-architecture, mobile-navigation, wayfinding]
-triggers: ["app navigation model", "design a navigation model for an app", "structure application navigation"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: app-navigation, information-architecture, mobile-navigation, wayfinding
+  triggers: app navigation model; design a navigation model for an app; structure application navigation
 ---
 
 # Design an app navigation model that reveals hierarchy without hiding core tasks

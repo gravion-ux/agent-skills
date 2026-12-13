@@ -1,9 +1,11 @@
 ---
 name: run-a-vendor-selection-check
 description: Run a vendor selection check against requirements, risk, cost, and contract conditions. Use when the user needs to evaluate a vendor against operational and procurement criteria.
-domain: business-ops
-tags: [vendor-selection, procurement, vendor-risk]
-triggers: ["vendor selection check", "evaluate vendor against requirements", "vendor scoring and risk check"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: vendor-selection, procurement, vendor-risk
+  triggers: vendor selection check; evaluate vendor against requirements; vendor scoring and risk check
 ---
 
 # Run a vendor selection check against requirements, risk, cost, and contract conditions

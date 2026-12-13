@@ -1,9 +1,11 @@
 ---
 name: test-the-happy-path-and-the-edges
 description: Pair a happy-path test with boundary and empty-case tests in one focused test class. Use when the user wants one behaviour covered from the normal case to its limits.
-domain: testing-qa
-tags: [boundary-testing, edge-cases, happy-path]
-triggers: ["test the happy path and the edges", "add boundary test cases", "cover empty and invalid input"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: boundary-testing, edge-cases, happy-path
+  triggers: test the happy path and the edges; add boundary test cases; cover empty and invalid input
 ---
 
 # Pair a happy-path test with boundary and empty-case tests in one focused test class

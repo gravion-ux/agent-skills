@@ -1,9 +1,11 @@
 ---
 name: plan-a-webinar
 description: Plan a webinar with a topic, a format and a follow-up that converts attendance. Use when the user wants to run a webinar and needs the plan for it.
-domain: sales-marketing
-tags: [webinar, event, planning]
-triggers: ["plan a webinar", "run of show for an online event", "webinar promotion and follow up plan"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: webinar, event, planning
+  triggers: plan a webinar; run of show for an online event; webinar promotion and follow up plan
 ---
 
 # Plan a webinar with a topic, a format and a follow-up that converts attendance

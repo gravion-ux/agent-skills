@@ -1,9 +1,11 @@
 ---
 name: partition-a-large-table
 description: Partition a large database table to make maintenance and pruning predictable. Use when the user needs to manage a table whose size makes indexes or maintenance costly.
-domain: databases
-tags: [partitioning, large-tables, performance]
-triggers: ["partition a large table", "database table partitioning", "split table into partitions"]
+license: MIT
+metadata:
+  domain: databases
+  tags: partitioning, large-tables, performance
+  triggers: partition a large table; database table partitioning; split table into partitions
 ---
 
 # Partition a large database table to make maintenance and pruning predictable

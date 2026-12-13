@@ -1,9 +1,11 @@
 ---
 name: protect-a-deep-work-block
 description: Shield one uninterrupted deep-work block from meetings, messages and task switching. Use when the user needs to reserve long focus time for cognitively demanding work.
-domain: productivity
-tags: [deep-work, calendar-guard, focus]
-triggers: ["protect a deep work block", "block focus time on my calendar", "reserve uninterrupted work time"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: deep-work, calendar-guard, focus
+  triggers: protect a deep work block; block focus time on my calendar; reserve uninterrupted work time
 ---
 
 # Shield one uninterrupted deep-work block from meetings, messages and task switching

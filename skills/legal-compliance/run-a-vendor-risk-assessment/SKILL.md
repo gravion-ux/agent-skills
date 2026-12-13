@@ -1,9 +1,11 @@
 ---
 name: run-a-vendor-risk-assessment
 description: Run a vendor risk assessment that ranks the supplier by what would hurt if it failed. Use when the user is assessing a new or existing supplier before relying on it.
-domain: legal-compliance
-tags: [vendors, risk, assessment]
-triggers: ["run a vendor risk assessment", "assess a new supplier for risk", "third party risk review checklist"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: vendors, risk, assessment
+  triggers: run a vendor risk assessment; assess a new supplier for risk; third party risk review checklist
 ---
 
 # Run a vendor risk assessment that ranks the supplier by what would hurt if it failed

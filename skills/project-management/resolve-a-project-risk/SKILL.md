@@ -1,9 +1,11 @@
 ---
 name: resolve-a-project-risk
 description: Resolve a project risk by confirming exposure, selecting a response, and verifying mitigation. Use when the user needs to reduce a specific risk that threatens a project outcome.
-domain: project-management
-tags: [risk-response, mitigation, exposure]
-triggers: ["resolve a project risk", "mitigate a delivery risk", "handle a project risk"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: risk-response, mitigation, exposure
+  triggers: resolve a project risk; mitigate a delivery risk; handle a project risk
 ---
 
 # Resolve a project risk by confirming exposure, selecting a response, and verifying mitigation

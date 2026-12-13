@@ -1,9 +1,11 @@
 ---
 name: write-a-postmortem-for-a-defect
 description: Produce a blameless defect postmortem with evidence, contributing factors, owned actions, and follow-up dates. Use when the user wants a production defect analyzed and prevention actions assigned.
-domain: software-engineering
-tags: [postmortem, incident-review, reliability]
-triggers: ["write a defect postmortem", "analyze a production defect blamelessly"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: postmortem, incident-review, reliability
+  triggers: write a defect postmortem; analyze a production defect blamelessly
 ---
 
 # Produce a blameless defect postmortem with evidence, contributing factors, owned actions, and follow-up dates

@@ -1,9 +1,11 @@
 ---
 name: plan-a-week-of-focused-work
 description: Build a focused weekly plan with capacity limits, priority work, and protected time. Use when the user needs to schedule a week's work around priorities and capacity.
-domain: business-ops
-tags: [weekly-planning, focus, scheduling]
-triggers: ["plan a focused work week", "schedule focused work week", "balance weekly priorities and capacity"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: weekly-planning, focus, scheduling
+  triggers: plan a focused work week; schedule focused work week; balance weekly priorities and capacity
 ---
 
 # Build a focused weekly plan with capacity limits, priority work, and protected time

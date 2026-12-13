@@ -1,9 +1,11 @@
 ---
 name: document-a-compliance-evidence-trail
 description: Document a compliance evidence trail so any control can be proved on demand. Use when the user wants to be able to show that a control is actually operating.
-domain: legal-compliance
-tags: [evidence, audit-trail, controls]
-triggers: ["document a compliance evidence trail", "prove a control is working", "where do we keep audit evidence"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: evidence, audit-trail, controls
+  triggers: document a compliance evidence trail; prove a control is working; where do we keep audit evidence
 ---
 
 # Document a compliance evidence trail so any control can be proved on demand

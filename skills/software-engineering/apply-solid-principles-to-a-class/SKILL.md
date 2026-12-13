@@ -1,9 +1,11 @@
 ---
 name: apply-solid-principles-to-a-class
 description: Apply a focused SOLID refactor to a class while preserving its public behavior and callers. Use when the user wants a class redesigned around solid design principles.
-domain: software-engineering
-tags: [solid, object-design, refactoring]
-triggers: ["apply solid to a class", "refactor a class for solid"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: solid, object-design, refactoring
+  triggers: apply solid to a class; refactor a class for solid
 ---
 
 # Apply a focused SOLID refactor to a class while preserving its public behavior and callers

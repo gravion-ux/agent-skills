@@ -1,9 +1,11 @@
 ---
 name: write-a-safe-backfill-script
 description: Write a resumable backfill script with batching, checks, and rollback controls. Use when the user needs to populate a new database column or table from existing rows.
-domain: databases
-tags: [backfill, data-migration, reliability]
-triggers: ["write a safe backfill script", "resumable database backfill", "backfill rows in batches"]
+license: MIT
+metadata:
+  domain: databases
+  tags: backfill, data-migration, reliability
+  triggers: write a safe backfill script; resumable database backfill; backfill rows in batches
 ---
 
 # Write a resumable backfill script with batching, checks, and rollback controls

@@ -1,9 +1,11 @@
 ---
 name: manage-secrets-in-a-cloud-account
 description: Store, rotate and scope cloud secrets so no long-lived credential sits in code. Use when the user needs to manage secrets, keys or credentials inside a cloud account.
-domain: devops-cloud
-tags: [secrets, rotation, cloud-security]
-triggers: ["manage cloud secrets", "rotate a cloud credential", "store secrets in the cloud"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: secrets, rotation, cloud-security
+  triggers: manage cloud secrets; rotate a cloud credential; store secrets in the cloud
 ---
 
 # Store, rotate and scope cloud secrets so no long-lived credential sits in code

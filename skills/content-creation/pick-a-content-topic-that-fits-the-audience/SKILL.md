@@ -1,9 +1,11 @@
 ---
 name: pick-a-content-topic-that-fits-the-audience
 description: Choose one content topic that matches the audience's interests, gaps and level of expertise. Use when the user needs to decide what to publish next for a defined audience.
-domain: content-creation
-tags: [topic-selection, audience-research, editorial]
-triggers: ["content topic for my audience", "choose a topic to write about", "pick a content topic"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: topic-selection, audience-research, editorial
+  triggers: content topic for my audience; choose a topic to write about; pick a content topic
 ---
 
 # Choose one content topic that matches the audience's interests, gaps and level of expertise

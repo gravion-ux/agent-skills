@@ -1,9 +1,11 @@
 ---
 name: automate-a-repetitive-admin-task
 description: Turn a repeated administrative chore into a rule the agent runs on a schedule. Use when the user repeats the same administrative chore and wants it handled automatically.
-domain: productivity
-tags: [automation, admin, scheduling]
-triggers: ["automate a repetitive admin task", "set up a recurring admin automation", "run this chore automatically"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: automation, admin, scheduling
+  triggers: automate a repetitive admin task; set up a recurring admin automation; run this chore automatically
 ---
 
 # Turn a repeated administrative chore into a rule the agent runs on a schedule

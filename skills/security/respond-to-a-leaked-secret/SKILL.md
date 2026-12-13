@@ -1,9 +1,11 @@
 ---
 name: respond-to-a-leaked-secret
 description: Contain and recover from a leaked secret without disclosing the credential itself. Use when the user reports a credential exposed in code, logs, chat, or a public repository.
-domain: security
-tags: [secret-exposure, credential-revocation, incident-response]
-triggers: ["respond to a leaked secret", "contain an exposed credential", "handle a secret found in a repository"]
+license: MIT
+metadata:
+  domain: security
+  tags: secret-exposure, credential-revocation, incident-response
+  triggers: respond to a leaked secret; contain an exposed credential; handle a secret found in a repository
 ---
 
 # Contain and recover from a leaked secret without disclosing the credential itself

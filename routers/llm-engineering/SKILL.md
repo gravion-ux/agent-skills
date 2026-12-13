@@ -1,9 +1,11 @@
 ---
 name: router-llm-engineering
 description: Route work in the LLM application engineering domain to the right leaf skill. Use when a task clearly belongs to llm-engineering.
-domain: llm-engineering
-tags: [router, routing, llm-engineering]
-triggers: ["route a llm-engineering task", "which llm-engineering skill should I use"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: router, routing, llm-engineering
+  triggers: route a llm-engineering task; which llm-engineering skill should I use
 ---
 
 # LLM application engineering router

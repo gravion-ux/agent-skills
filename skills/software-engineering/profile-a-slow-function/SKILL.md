@@ -1,9 +1,11 @@
 ---
 name: profile-a-slow-function
 description: Identify the dominant runtime cost in a slow function and validate a focused optimization with benchmarks. Use when the user wants to find why a repository function is slow.
-domain: software-engineering
-tags: [profiling, performance, benchmarks]
-triggers: ["profile a slow function", "cpu profile a hot function"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: profiling, performance, benchmarks
+  triggers: profile a slow function; cpu profile a hot function
 ---
 
 # Identify the dominant runtime cost in a slow function and validate a focused optimization with benchmarks

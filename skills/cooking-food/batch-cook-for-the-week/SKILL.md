@@ -1,9 +1,11 @@
 ---
 name: batch-cook-for-the-week
 description: Batch-cook a week of meals that reheat well and still taste worth eating. Use when the user wants to prepare several meals at once for the coming week.
-domain: cooking-food
-tags: [batch-cooking, meal-prep, weekly]
-triggers: ["batch cook for the week", "cook several meals on Sunday", "meal prep containers for the week"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: batch-cooking, meal-prep, weekly
+  triggers: batch cook for the week; cook several meals on Sunday; meal prep containers for the week
 ---
 
 # Batch-cook a week of meals that reheat well and still taste worth eating

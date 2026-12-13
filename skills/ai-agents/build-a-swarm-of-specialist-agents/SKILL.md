@@ -1,9 +1,11 @@
 ---
 name: build-a-swarm-of-specialist-agents
 description: Design a swarm that routes each subtask to the specialist agent best equipped to complete it. Use when the user needs several narrow agents to divide a larger objective.
-domain: ai-agents
-tags: [multi-agent, routing, orchestration]
-triggers: ["swarm of specialist agents", "build a specialist agent swarm", "route subtasks across agents"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: multi-agent, routing, orchestration
+  triggers: swarm of specialist agents; build a specialist agent swarm; route subtasks across agents
 ---
 
 # Design a swarm that routes each subtask to the specialist agent best equipped to complete it

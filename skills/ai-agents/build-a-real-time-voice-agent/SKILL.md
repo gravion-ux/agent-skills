@@ -1,9 +1,11 @@
 ---
 name: build-a-real-time-voice-agent
 description: Build a low-latency voice agent loop with voice activity detection, streaming speech-to-text, an agent turn and interruptible text-to-speech, budgeted and measured end to end. Use when the user wants an agent that listens and answers by voice in real time with natural turn-taking.
-domain: ai-agents
-tags: [voice-agent, speech-to-text, vosk, latency]
-triggers: ["build a real time voice agent", "low latency voice loop for an agent", "streaming speech recognition with vosk"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: voice-agent, speech-to-text, vosk, latency
+  triggers: build a real time voice agent; low latency voice loop for an agent; streaming speech recognition with vosk
 ---
 
 # Build a low-latency voice agent loop with voice activity detection, streaming speech-to-text, an agent turn and interruptible text-to-speech, budgeted and measured end to end

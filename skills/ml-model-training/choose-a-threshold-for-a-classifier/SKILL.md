@@ -1,9 +1,11 @@
 ---
 name: choose-a-threshold-for-a-classifier
 description: Choose a classifier threshold that satisfies the operating constraint. Use when the user needs to set a classifier operating threshold.
-domain: ml-model-training
-tags: [threshold-tuning, classification, decision-threshold]
-triggers: ["choose threshold for classifier", "classifier decision threshold", "tune classification threshold"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: threshold-tuning, classification, decision-threshold
+  triggers: choose threshold for classifier; classifier decision threshold; tune classification threshold
 ---
 
 # Choose a classifier threshold that satisfies the operating constraint

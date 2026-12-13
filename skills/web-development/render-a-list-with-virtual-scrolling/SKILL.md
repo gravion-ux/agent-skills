@@ -1,9 +1,11 @@
 ---
 name: render-a-list-with-virtual-scrolling
 description: Render a long browser list with virtual scrolling so only visible rows consume DOM work. Use when the user needs a large in-browser list to remain responsive.
-domain: web-development
-tags: [virtual-scrolling, list-performance, browser-rendering]
-triggers: ["virtualized web list", "render a long browser list with windowing", "add virtual scrolling to a web list"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: virtual-scrolling, list-performance, browser-rendering
+  triggers: virtualized web list; render a long browser list with windowing; add virtual scrolling to a web list
 ---
 
 # Render a long browser list with virtual scrolling so only visible rows consume DOM work

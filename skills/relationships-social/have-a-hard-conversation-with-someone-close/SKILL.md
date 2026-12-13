@@ -1,9 +1,11 @@
 ---
 name: have-a-hard-conversation-with-someone-close
 description: Prepare for a hard conversation with someone close so it ends in clarity rather than damage. Use when the user must raise something difficult with a friend, partner or family member.
-domain: relationships-social
-tags: [conversation, conflict, preparation]
-triggers: ["hard conversation with someone close", "prepare for a difficult talk with a friend", "how to raise a serious issue without a fight"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: conversation, conflict, preparation
+  triggers: hard conversation with someone close; prepare for a difficult talk with a friend; how to raise a serious issue without a fight
 ---
 
 # Prepare for a hard conversation with someone close so it ends in clarity rather than damage

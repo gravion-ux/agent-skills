@@ -1,9 +1,11 @@
 ---
 name: trace-a-production-stack-trace
 description: Trace a production stack trace to the originating code path using versioned evidence. Use when the user has a production stack trace that needs a code-level cause.
-domain: software-engineering
-tags: [stack-trace, production-debugging, root-cause]
-triggers: ["trace production stack trace", "map crash frames to code", "diagnose deployed exception path"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: stack-trace, production-debugging, root-cause
+  triggers: trace production stack trace; map crash frames to code; diagnose deployed exception path
 ---
 
 # Trace a production stack trace to the originating code path using versioned evidence

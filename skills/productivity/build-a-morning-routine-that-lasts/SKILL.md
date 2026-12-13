@@ -1,9 +1,11 @@
 ---
 name: build-a-morning-routine-that-lasts
 description: Design a short morning routine with fixed triggers, low friction and a weekly review. Use when the user wants a morning routine that survives a normal busy week.
-domain: productivity
-tags: [morning-routine, habit, consistency]
-triggers: ["morning routine that lasts", "build a sustainable morning routine", "stick to a morning routine"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: morning-routine, habit, consistency
+  triggers: morning routine that lasts; build a sustainable morning routine; stick to a morning routine
 ---
 
 # Design a short morning routine with fixed triggers, low friction and a weekly review

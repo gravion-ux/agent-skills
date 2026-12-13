@@ -1,9 +1,11 @@
 ---
 name: plan-a-dinner-party-menu
 description: Plan a dinner party menu that flows from starter to dessert and fits the kitchen's capacity. Use when the user wants to host a dinner and needs a menu that works as a whole.
-domain: cooking-food
-tags: [dinner-party, menu, hosting]
-triggers: ["plan a dinner party menu", "menu for hosting friends at home", "dinner party menu that I can make ahead"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: dinner-party, menu, hosting
+  triggers: plan a dinner party menu; menu for hosting friends at home; dinner party menu that I can make ahead
 ---
 
 # Plan a dinner party menu that flows from starter to dessert and fits the kitchen's capacity

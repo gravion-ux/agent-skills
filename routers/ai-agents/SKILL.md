@@ -1,9 +1,11 @@
 ---
 name: router-ai-agents
 description: Route work in the AI agents and autonomous systems domain to the right leaf skill. Use when a task clearly belongs to ai-agents.
-domain: ai-agents
-tags: [router, routing, ai-agents]
-triggers: ["route a ai-agents task", "which ai-agents skill should I use"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: router, routing, ai-agents
+  triggers: route a ai-agents task; which ai-agents skill should I use
 ---
 
 # AI agents and autonomous systems router

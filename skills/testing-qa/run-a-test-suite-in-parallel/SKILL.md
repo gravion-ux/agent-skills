@@ -1,9 +1,11 @@
 ---
 name: run-a-test-suite-in-parallel
 description: Run a test suite in parallel with isolated workers and record the per-worker duration. Use when the user wants a slow serial suite to finish faster in CI.
-domain: testing-qa
-tags: [parallel-testing, ci-runtime, test-runner]
-triggers: ["run a test suite in parallel", "parallelize the test suite", "speed up ci with test workers"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: parallel-testing, ci-runtime, test-runner
+  triggers: run a test suite in parallel; parallelize the test suite; speed up ci with test workers
 ---
 
 # Run a test suite in parallel with isolated workers and record the per-worker duration

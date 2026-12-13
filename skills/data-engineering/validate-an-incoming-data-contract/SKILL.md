@@ -1,9 +1,11 @@
 ---
 name: validate-an-incoming-data-contract
 description: Validate an incoming dataset against its declared contract before it is loaded. Use when the user wants to check that incoming data matches an agreed contract.
-domain: data-engineering
-tags: [contract, validation, schema]
-triggers: ["validate an incoming data contract", "check incoming data against schema", "enforce a data contract on ingest"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: contract, validation, schema
+  triggers: validate an incoming data contract; check incoming data against schema; enforce a data contract on ingest
 ---
 
 # Validate an incoming dataset against its declared contract before it is loaded

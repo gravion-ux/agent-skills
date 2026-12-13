@@ -1,9 +1,11 @@
 ---
 name: review-content-performance
 description: Review published content against traffic, engagement and conversion goals. Use when the user wants to assess how published content performed.
-domain: content-creation
-tags: [analytics, performance-review, content-metrics]
-triggers: ["review content performance", "how did my blog posts perform", "content performance report"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: analytics, performance-review, content-metrics
+  triggers: review content performance; how did my blog posts perform; content performance report
 ---
 
 # Review published content against traffic, engagement and conversion goals

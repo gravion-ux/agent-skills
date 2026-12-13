@@ -1,9 +1,11 @@
 ---
 name: write-an-api-design-document
 description: Write an API design document that covers the contract, the errors and the versioning. Use when the user needs to document the design of an interface before it is built.
-domain: technical-writing
-tags: [api, design, contract]
-triggers: ["write an api design document", "document an interface before it is built", "api contract design write up"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: api, design, contract
+  triggers: write an api design document; document an interface before it is built; api contract design write up
 ---
 
 # Write an API design document that covers the contract, the errors and the versioning

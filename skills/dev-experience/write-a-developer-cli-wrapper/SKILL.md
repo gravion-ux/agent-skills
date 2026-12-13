@@ -1,9 +1,11 @@
 ---
 name: write-a-developer-cli-wrapper
 description: Wrap a developer CLI with safe defaults, readable output, and commands that match the repository workflow. Use when the user wants a repository-specific command-line tool that simplifies a developer workflow.
-domain: dev-experience
-tags: [cli-wrapper, developer-cli, command-line]
-triggers: ["write a developer CLI wrapper", "build a repo-specific command wrapper", "add safe CLI subcommands"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: cli-wrapper, developer-cli, command-line
+  triggers: write a developer CLI wrapper; build a repo-specific command wrapper; add safe CLI subcommands
 ---
 
 # Wrap a developer CLI with safe defaults, readable output, and commands that match the repository workflow

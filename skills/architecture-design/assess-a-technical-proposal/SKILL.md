@@ -1,9 +1,11 @@
 ---
 name: assess-a-technical-proposal
 description: Assess a technical proposal for feasibility, risk, operability, and alignment with constraints. Use when the user needs a critical architecture review of a proposed technical change.
-domain: architecture-design
-tags: [proposal-review, feasibility, risk-analysis]
-triggers: ["assess a technical proposal", "review an architecture proposal", "evaluate a system design proposal"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: proposal-review, feasibility, risk-analysis
+  triggers: assess a technical proposal; review an architecture proposal; evaluate a system design proposal
 ---
 
 # Assess a technical proposal for feasibility, risk, operability, and alignment with constraints

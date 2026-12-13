@@ -1,9 +1,11 @@
 ---
 name: write-a-changelog
 description: Record product changes by version, date, and user impact in a consistent format. Use when the user needs a changelog that tracks releases and explains what changed.
-domain: documentation
-tags: [changelog, release-history, versioning]
-triggers: ["software changelog", "write a changelog", "version changelog entries"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: changelog, release-history, versioning
+  triggers: software changelog; write a changelog; version changelog entries
 ---
 
 # Record product changes by version, date, and user impact in a consistent format

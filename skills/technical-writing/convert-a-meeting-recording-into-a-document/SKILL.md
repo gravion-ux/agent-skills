@@ -1,9 +1,11 @@
 ---
 name: convert-a-meeting-recording-into-a-document
 description: Convert a meeting recording into a document that records the decisions and the actions. Use when the user has a recording or transcript and wants a usable written record.
-domain: technical-writing
-tags: [transcript, minutes, conversion]
-triggers: ["convert a meeting recording into a document", "write the minutes from a recording", "turn this transcript into notes"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: transcript, minutes, conversion
+  triggers: convert a meeting recording into a document; write the minutes from a recording; turn this transcript into notes
 ---
 
 # Convert a meeting recording into a document that records the decisions and the actions

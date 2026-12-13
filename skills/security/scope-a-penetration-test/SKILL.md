@@ -1,9 +1,11 @@
 ---
 name: scope-a-penetration-test
 description: Scope a penetration test by defining the targets, the rules of engagement and the emergency contacts. Use when the user needs to authorise an external security test against named systems.
-domain: security
-tags: [pentest, scope, authorisation]
-triggers: ["scope a penetration test", "write rules of engagement for a security test", "define the bounds of an external pen test"]
+license: MIT
+metadata:
+  domain: security
+  tags: pentest, scope, authorisation
+  triggers: scope a penetration test; write rules of engagement for a security test; define the bounds of an external pen test
 ---
 
 # Scope a penetration test by defining the targets, the rules of engagement and the emergency contacts

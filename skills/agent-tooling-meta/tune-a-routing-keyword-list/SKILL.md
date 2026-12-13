@@ -1,9 +1,11 @@
 ---
 name: tune-a-routing-keyword-list
 description: Tune a routing keyword list by testing each term against the requests it should catch. Use when the user wants to improve the words a router matches on.
-domain: agent-tooling-meta
-tags: [keywords, tuning, routing]
-triggers: ["tune a routing keyword list", "improve the terms my router matches on", "keywords for skill selection"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: keywords, tuning, routing
+  triggers: tune a routing keyword list; improve the terms my router matches on; keywords for skill selection
 ---
 
 # Tune a routing keyword list by testing each term against the requests it should catch

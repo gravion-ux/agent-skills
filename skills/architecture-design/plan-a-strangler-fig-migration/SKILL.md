@@ -1,9 +1,11 @@
 ---
 name: plan-a-strangler-fig-migration
 description: Plan a strangler-fig migration that routes traffic incrementally and preserves a tested rollback path. Use when the user needs to replace a legacy capability without a risky cutover.
-domain: architecture-design
-tags: [strangler-fig, migration, traffic-routing]
-triggers: ["strangler fig migration", "plan an incremental migration", "route traffic from a legacy system"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: strangler-fig, migration, traffic-routing
+  triggers: strangler fig migration; plan an incremental migration; route traffic from a legacy system
 ---
 
 # Plan a strangler-fig migration that routes traffic incrementally and preserves a tested rollback path

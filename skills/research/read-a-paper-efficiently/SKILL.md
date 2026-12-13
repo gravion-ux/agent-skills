@@ -1,9 +1,11 @@
 ---
 name: read-a-paper-efficiently
 description: Read a research paper efficiently by extracting its design, evidence, and limits. Use when the user needs the core content and evidential limits of an academic paper.
-domain: research
-tags: [paper-reading, research-design, evidence-extraction]
-triggers: ["read a research paper", "efficient academic paper reading"]
+license: MIT
+metadata:
+  domain: research
+  tags: paper-reading, research-design, evidence-extraction
+  triggers: read a research paper; efficient academic paper reading
 ---
 
 # Read a research paper efficiently by extracting its design, evidence, and limits

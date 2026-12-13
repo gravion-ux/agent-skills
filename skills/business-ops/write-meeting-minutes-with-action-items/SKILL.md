@@ -1,9 +1,11 @@
 ---
 name: write-meeting-minutes-with-action-items
 description: Write meeting minutes that capture decisions, owners, deadlines, and open questions. Use when the user needs accurate minutes and accountable follow-up from a meeting.
-domain: business-ops
-tags: [meeting-minutes, action-items, decision-records]
-triggers: ["meeting minutes with action items", "write meeting minutes with actions", "meeting decision minutes"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: meeting-minutes, action-items, decision-records
+  triggers: meeting minutes with action items; write meeting minutes with actions; meeting decision minutes
 ---
 
 # Write meeting minutes that capture decisions, owners, deadlines, and open questions

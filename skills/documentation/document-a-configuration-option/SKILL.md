@@ -1,9 +1,11 @@
 ---
 name: document-a-configuration-option
 description: Define one configuration option with its type, default, behavior, and safe examples. Use when the user needs a configuration option documented for adoption and support.
-domain: documentation
-tags: [configuration, options, reference]
-triggers: ["configuration option reference", "document a configuration option", "configuration setting docs"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: configuration, options, reference
+  triggers: configuration option reference; document a configuration option; configuration setting docs
 ---
 
 # Define one configuration option with its type, default, behavior, and safe examples

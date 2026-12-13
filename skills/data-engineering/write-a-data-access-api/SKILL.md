@@ -1,9 +1,11 @@
 ---
 name: write-a-data-access-api
 description: Write a data access API that serves documented datasets with pagination, authentication and clear errors. Use when the user wants an application to read curated warehouse data through a stable endpoint.
-domain: data-engineering
-tags: [data-api, rest-api, access-control]
-triggers: ["data access api", "serve warehouse data endpoint", "build api for curated data"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: data-api, rest-api, access-control
+  triggers: data access api; serve warehouse data endpoint; build api for curated data
 ---
 
 # Write a data access API that serves documented datasets with pagination, authentication and clear errors

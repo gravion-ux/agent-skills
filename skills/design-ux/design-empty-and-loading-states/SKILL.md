@@ -1,9 +1,11 @@
 ---
 name: design-empty-and-loading-states
 description: Design empty and loading states that explain what will appear and keep users oriented. Use when the user needs to define what a screen shows before, during, or without content.
-domain: design-ux
-tags: [empty-states, loading-states, feedback, content-states]
-triggers: ["empty and loading states", "design empty states", "design loading states"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: empty-states, loading-states, feedback, content-states
+  triggers: empty and loading states; design empty states; design loading states
 ---
 
 # Design empty and loading states that explain what will appear and keep users oriented

@@ -1,9 +1,11 @@
 ---
 name: split-a-monolith-into-modules
 description: Split a monolithic module along real responsibilities while preserving behavior through incremental module boundaries. Use when the user wants a large module divided into maintainable parts.
-domain: software-engineering
-tags: [refactoring, modularization, architecture]
-triggers: ["split a monolith into modules", "extract cohesive code modules"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: refactoring, modularization, architecture
+  triggers: split a monolith into modules; extract cohesive code modules
 ---
 
 # Split a monolithic module along real responsibilities while preserving behavior through incremental module boundaries

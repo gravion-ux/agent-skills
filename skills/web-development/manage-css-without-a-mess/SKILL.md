@@ -1,9 +1,11 @@
 ---
 name: manage-css-without-a-mess
 description: Restructure scattered CSS into predictable layers, tokens, and modules without changing page behaviour. Use when the user wants an untidy frontend stylesheet to become easier to maintain.
-domain: web-development
-tags: [css-architecture, stylesheet-refactor, frontend-maintenance]
-triggers: ["css architecture cleanup", "organize messy css stylesheets", "refactor a css codebase without duplication"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: css-architecture, stylesheet-refactor, frontend-maintenance
+  triggers: css architecture cleanup; organize messy css stylesheets; refactor a css codebase without duplication
 ---
 
 # Restructure scattered CSS into predictable layers, tokens, and modules without changing page behaviour

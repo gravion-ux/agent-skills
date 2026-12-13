@@ -1,9 +1,11 @@
 ---
 name: pin-a-build-to-reproducible-output
 description: Pin toolchain and dependency inputs so two clean builds produce the same release artefact. Use when the user needs software builds to be reproducible across machines.
-domain: software-engineering
-tags: [reproducible-builds, dependency-pinning, artifacts]
-triggers: ["build reproducible software output", "pin a reproducible build"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: reproducible-builds, dependency-pinning, artifacts
+  triggers: build reproducible software output; pin a reproducible build
 ---
 
 # Pin toolchain and dependency inputs so two clean builds produce the same release artefact

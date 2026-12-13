@@ -1,9 +1,11 @@
 ---
 name: calculate-a-cohort-retention-rate
 description: Calculate cohort retention with explicit dates, denominators, and consistent return windows. Use when the user needs to measure retention across dated cohorts.
-domain: data-analysis
-tags: [cohort-analysis, retention-rate, date-cohorts]
-triggers: ["cohort retention rate", "calculate cohort retention", "measure return by signup cohort"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: cohort-analysis, retention-rate, date-cohorts
+  triggers: cohort retention rate; calculate cohort retention; measure return by signup cohort
 ---
 
 # Calculate cohort retention with explicit dates, denominators, and consistent return windows

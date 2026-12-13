@@ -1,9 +1,11 @@
 ---
 name: give-actionable-feedback-on-writing
 description: Give writing feedback that names what to change and shows how, rather than only judging it. Use when the user wants to return feedback on a piece of writing.
-domain: education
-tags: [writing, feedback, revision]
-triggers: ["actionable feedback on writing", "mark this essay for my student", "feedback on a piece of writing"]
+license: MIT
+metadata:
+  domain: education
+  tags: writing, feedback, revision
+  triggers: actionable feedback on writing; mark this essay for my student; feedback on a piece of writing
 ---
 
 # Give writing feedback that names what to change and shows how, rather than only judging it

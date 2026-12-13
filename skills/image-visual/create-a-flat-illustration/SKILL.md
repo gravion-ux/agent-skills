@@ -1,9 +1,11 @@
 ---
 name: create-a-flat-illustration
 description: Create a flat illustration with clear shapes, restrained color, and consistent spacing. Use when the user wants a simple vector-style illustration for digital or print use.
-domain: image-visual
-tags: [flat-illustration, vector-art, visual-style]
-triggers: ["create a flat illustration", "make a simple vector-style illustration", "design flat artwork"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: flat-illustration, vector-art, visual-style
+  triggers: create a flat illustration; make a simple vector-style illustration; design flat artwork
 ---
 
 # Create a flat illustration with clear shapes, restrained color, and consistent spacing

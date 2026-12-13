@@ -1,9 +1,11 @@
 ---
 name: read-a-packet-capture
 description: Read a packet capture to find handshake failures, retransmissions, and dropped traffic. Use when the user has a capture file and needs connection behaviour explained from packet evidence.
-domain: networking
-tags: [packet-capture, tcp, diagnostics, traffic-analysis]
-triggers: ["read a packet capture", "analyse this pcap file", "inspect captured network packets"]
+license: MIT
+metadata:
+  domain: networking
+  tags: packet-capture, tcp, diagnostics, traffic-analysis
+  triggers: read a packet capture; analyse this pcap file; inspect captured network packets
 ---
 
 # Read a packet capture to find handshake failures, retransmissions, and dropped traffic

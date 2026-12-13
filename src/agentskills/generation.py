@@ -77,14 +77,16 @@ def build_skill(entry: SkillSpec, profile: DomainProfile, siblings: Sequence[str
 def render_frontmatter(skill: Skill) -> str:
     """Render the YAML-subset frontmatter block for one skill."""
     tags = ", ".join(skill.tags)
-    triggers = ", ".join(f'"{trigger}"' for trigger in skill.triggers)
+    triggers = "; ".join(skill.triggers)
     return (
         "---\n"
         f"name: {skill.name}\n"
         f"description: {skill.description}\n"
-        f"domain: {skill.domain}\n"
-        f"tags: [{tags}]\n"
-        f"triggers: [{triggers}]\n"
+        "license: MIT\n"
+        "metadata:\n"
+        f"  domain: {skill.domain}\n"
+        f"  tags: {tags}\n"
+        f"  triggers: {triggers}\n"
         "---\n"
     )
 
@@ -124,10 +126,12 @@ def render_router_markdown(domain: str, skills: Sequence[Skill], profile: Domain
         f"description: Route work in the {profile.title} domain to the right leaf "
         f"skill. Use when a task clearly belongs to {domain}."
     )
-    lines.append(f"domain: {domain}")
-    lines.append(f"tags: [router, routing, {domain}]")
+    lines.append("license: MIT")
+    lines.append("metadata:")
+    lines.append(f"  domain: {domain}")
+    lines.append(f"  tags: router, routing, {domain}")
     lines.append(
-        f'triggers: ["route a {domain} task", "which {domain} skill should I use"]'
+        f"  triggers: route a {domain} task; which {domain} skill should I use"
     )
     lines.append("---")
     lines.append("")

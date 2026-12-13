@@ -1,9 +1,11 @@
 ---
 name: build-a-brief-for-a-sales-call
 description: Build a brief for a sales call so the team walks in knowing the account and the goal. Use when the user wants a shared brief before a call with a prospect.
-domain: sales-marketing
-tags: [brief, call, preparation]
-triggers: ["build a brief for a sales call", "prep sheet for a prospect meeting", "share context before a client call"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: brief, call, preparation
+  triggers: build a brief for a sales call; prep sheet for a prospect meeting; share context before a client call
 ---
 
 # Build a brief for a sales call so the team walks in knowing the account and the goal

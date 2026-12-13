@@ -1,9 +1,11 @@
 ---
 name: configure-cors-safely
 description: Configure CORS with an explicit origin allowlist and safe credential handling. Use when the user needs browser cross-origin requests controlled on an API service.
-domain: security
-tags: [cors, cross-origin, browser-security]
-triggers: ["configure cors safely", "restrict api cross-origin requests", "allowlist browser origins for an api"]
+license: MIT
+metadata:
+  domain: security
+  tags: cors, cross-origin, browser-security
+  triggers: configure cors safely; restrict api cross-origin requests; allowlist browser origins for an api
 ---
 
 # Configure CORS with an explicit origin allowlist and safe credential handling

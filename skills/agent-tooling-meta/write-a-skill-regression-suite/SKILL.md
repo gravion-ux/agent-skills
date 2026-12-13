@@ -1,9 +1,11 @@
 ---
 name: write-a-skill-regression-suite
 description: Write a regression suite that locks in the behaviour a catalogue must not lose. Use when the user wants tests that protect the routing and output of the current catalogue.
-domain: agent-tooling-meta
-tags: [regression, tests, stability]
-triggers: ["write a skill regression suite", "tests that protect my catalogue routing", "lock in current skill behaviour"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: regression, tests, stability
+  triggers: write a skill regression suite; tests that protect my catalogue routing; lock in current skill behaviour
 ---
 
 # Write a regression suite that locks in the behaviour a catalogue must not lose

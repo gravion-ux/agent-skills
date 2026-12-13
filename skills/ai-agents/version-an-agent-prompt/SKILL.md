@@ -1,9 +1,11 @@
 ---
 name: version-an-agent-prompt
 description: Version an agent prompt with immutable releases, evaluation evidence, and a controlled active pointer. Use when the user needs prompt changes tracked, tested, and safely promoted.
-domain: ai-agents
-tags: [prompt-versioning, release-management, evaluation]
-triggers: ["version an agent prompt", "track prompt releases for agents", "promote a versioned agent prompt"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: prompt-versioning, release-management, evaluation
+  triggers: version an agent prompt; track prompt releases for agents; promote a versioned agent prompt
 ---
 
 # Version an agent prompt with immutable releases, evaluation evidence, and a controlled active pointer

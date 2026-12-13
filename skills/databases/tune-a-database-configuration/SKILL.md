@@ -1,9 +1,11 @@
 ---
 name: tune-a-database-configuration
 description: Tune a database setting against measured workload evidence and preserve a rollback path. Use when the user wants to change database configuration to improve performance or reliability.
-domain: databases
-tags: [configuration, database-tuning, performance]
-triggers: ["tune database configuration", "database setting tuning", "adjust database config"]
+license: MIT
+metadata:
+  domain: databases
+  tags: configuration, database-tuning, performance
+  triggers: tune database configuration; database setting tuning; adjust database config
 ---
 
 # Tune a database setting against measured workload evidence and preserve a rollback path

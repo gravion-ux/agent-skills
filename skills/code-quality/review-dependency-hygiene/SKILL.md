@@ -1,9 +1,11 @@
 ---
 name: review-dependency-hygiene
 description: Review dependencies for unused packages duplicates vulnerabilities and unnecessary runtime weight. Use when the user wants a project dependencies audited for hygiene and maintenance cost.
-domain: code-quality
-tags: [dependencies, supply-chain, maintenance, code-quality]
-triggers: ["dependency hygiene review", "audit project dependencies", "unused package cleanup"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: dependencies, supply-chain, maintenance, code-quality
+  triggers: dependency hygiene review; audit project dependencies; unused package cleanup
 ---
 
 # Review dependencies for unused packages duplicates vulnerabilities and unnecessary runtime weight

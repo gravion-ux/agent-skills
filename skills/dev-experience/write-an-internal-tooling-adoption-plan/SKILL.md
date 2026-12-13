@@ -1,9 +1,11 @@
 ---
 name: write-an-internal-tooling-adoption-plan
 description: Plan internal tooling adoption with target users, migration steps, enablement, and measurable outcomes. Use when the user wants teams to adopt a new internal developer tool successfully.
-domain: dev-experience
-tags: [adoption-plan, internal-tooling, developer-enablement]
-triggers: ["write an internal tooling adoption plan", "roll out a new dev tool", "plan developer tooling adoption"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: adoption-plan, internal-tooling, developer-enablement
+  triggers: write an internal tooling adoption plan; roll out a new dev tool; plan developer tooling adoption
 ---
 
 # Plan internal tooling adoption with target users, migration steps, enablement, and measurable outcomes

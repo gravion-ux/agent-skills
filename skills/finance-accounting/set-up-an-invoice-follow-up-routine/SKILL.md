@@ -1,9 +1,11 @@
 ---
 name: set-up-an-invoice-follow-up-routine
 description: Set up an invoice follow-up routine that chases overdue invoices on a predictable schedule. Use when the user wants to collect overdue invoices without chasing each one by hand.
-domain: finance-accounting
-tags: [invoicing, collections, automation]
-triggers: ["invoice follow up routine", "chase overdue invoices on a schedule", "automatic payment reminders for invoices"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: invoicing, collections, automation
+  triggers: invoice follow up routine; chase overdue invoices on a schedule; automatic payment reminders for invoices
 ---
 
 # Set up an invoice follow-up routine that chases overdue invoices on a predictable schedule

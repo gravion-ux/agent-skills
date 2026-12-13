@@ -1,9 +1,11 @@
 ---
 name: implement-data-retention-controls
 description: Apply retention rules so each data class is deleted on schedule and kept no longer. Use when the user wants records deleted automatically once the retention period ends.
-domain: security
-tags: [retention, deletion, policy]
-triggers: ["implement data retention controls", "delete records on schedule automatically", "set a legal hold on retention rules"]
+license: MIT
+metadata:
+  domain: security
+  tags: retention, deletion, policy
+  triggers: implement data retention controls; delete records on schedule automatically; set a legal hold on retention rules
 ---
 
 # Apply retention rules so each data class is deleted on schedule and kept no longer

@@ -1,9 +1,11 @@
 ---
 name: prepare-a-pull-request-for-review
 description: Prepare a pull request for review with a scoped diff, verified checks, rationale, and rollback note. Use when the user wants a completed repository change made ready for reviewer approval.
-domain: software-engineering
-tags: [pull-request, review, release-readiness]
-triggers: ["prepare pull request for review", "make code change review ready", "package diff for reviewer approval"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: pull-request, review, release-readiness
+  triggers: prepare pull request for review; make code change review ready; package diff for reviewer approval
 ---
 
 # Prepare a pull request for review with a scoped diff, verified checks, rationale, and rollback note

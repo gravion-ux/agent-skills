@@ -1,9 +1,11 @@
 ---
 name: remove-dead-code-safely
 description: Remove unreachable or obsolete code after proving no runtime, build, or consumer dependency remains. Use when the user wants unused code removed without deleting active behavior or user data.
-domain: software-engineering
-tags: [dead-code, static-analysis, safe-removal]
-triggers: ["remove dead code safely", "delete unused source paths", "prune unreachable code"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: dead-code, static-analysis, safe-removal
+  triggers: remove dead code safely; delete unused source paths; prune unreachable code
 ---
 
 # Remove unreachable or obsolete code after proving no runtime, build, or consumer dependency remains

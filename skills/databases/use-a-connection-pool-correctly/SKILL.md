@@ -1,9 +1,11 @@
 ---
 name: use-a-connection-pool-correctly
 description: Size and operate a database connection pool without exhausting or leaking connections. Use when the user needs to tune or fix a connection pool under changing workload.
-domain: databases
-tags: [connection-pool, reliability, performance]
-triggers: ["use a connection pool correctly", "tune database connection pool", "fix connection pool exhaustion"]
+license: MIT
+metadata:
+  domain: databases
+  tags: connection-pool, reliability, performance
+  triggers: use a connection pool correctly; tune database connection pool; fix connection pool exhaustion
 ---
 
 # Size and operate a database connection pool without exhausting or leaking connections

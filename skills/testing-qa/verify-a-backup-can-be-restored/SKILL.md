@@ -1,9 +1,11 @@
 ---
 name: verify-a-backup-can-be-restored
 description: Verify a backup by restoring it into a disposable environment and comparing row counts and checksums. Use when the user wants proof that a stored backup is actually restorable.
-domain: testing-qa
-tags: [backup-restore, disaster-recovery, data-integrity]
-triggers: ["verify a backup can be restored", "test restore from a backup", "backup restore drill"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: backup-restore, disaster-recovery, data-integrity
+  triggers: verify a backup can be restored; test restore from a backup; backup restore drill
 ---
 
 # Verify a backup by restoring it into a disposable environment and comparing row counts and checksums

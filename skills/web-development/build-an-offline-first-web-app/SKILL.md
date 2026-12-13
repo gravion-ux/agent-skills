@@ -1,9 +1,11 @@
 ---
 name: build-an-offline-first-web-app
 description: Build an offline-first web app that stores a working dataset locally and reconciles later. Use when the user wants a web app that remains usable without a network connection.
-domain: web-development
-tags: [offline-first, local-storage, sync]
-triggers: ["offline first web app", "app that works without internet", "cache data for offline use"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: offline-first, local-storage, sync
+  triggers: offline first web app; app that works without internet; cache data for offline use
 ---
 
 # Build an offline-first web app that stores a working dataset locally and reconciles later

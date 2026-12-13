@@ -1,9 +1,11 @@
 ---
 name: run-a-sprint-review
 description: Run a sprint review using delivered increments, acceptance evidence, stakeholder feedback, and next priorities. Use when the user needs to demonstrate sprint outcomes and gather stakeholder feedback.
-domain: project-management
-tags: [sprint-review, stakeholder-feedback, increment]
-triggers: ["run a sprint review", "sprint demonstration review", "review sprint deliverables"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: sprint-review, stakeholder-feedback, increment
+  triggers: run a sprint review; sprint demonstration review; review sprint deliverables
 ---
 
 # Run a sprint review using delivered increments, acceptance evidence, stakeholder feedback, and next priorities

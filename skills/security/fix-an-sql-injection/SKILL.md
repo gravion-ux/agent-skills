@@ -1,9 +1,11 @@
 ---
 name: fix-an-sql-injection
 description: Close an SQL injection path with parameterised queries and a regression proof. Use when the user has identified a SQL injection in an application query.
-domain: security
-tags: [sql-injection, parameterised-queries, regression-testing]
-triggers: ["fix an sql injection", "repair a vulnerable sql query", "parameterise an injectable sql statement"]
+license: MIT
+metadata:
+  domain: security
+  tags: sql-injection, parameterised-queries, regression-testing
+  triggers: fix an sql injection; repair a vulnerable sql query; parameterise an injectable sql statement
 ---
 
 # Close an SQL injection path with parameterised queries and a regression proof

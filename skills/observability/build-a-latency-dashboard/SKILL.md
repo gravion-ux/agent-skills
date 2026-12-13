@@ -1,9 +1,11 @@
 ---
 name: build-a-latency-dashboard
 description: Build a latency dashboard that shows percentile distributions by route, version, and dependency. Use when the user needs a shared view of request latency across a service.
-domain: observability
-tags: [dashboard, latency, percentiles]
-triggers: ["build a latency dashboard", "p95 latency dashboard", "percentile latency dashboard"]
+license: MIT
+metadata:
+  domain: observability
+  tags: dashboard, latency, percentiles
+  triggers: build a latency dashboard; p95 latency dashboard; percentile latency dashboard
 ---
 
 # Build a latency dashboard that shows percentile distributions by route, version, and dependency

@@ -1,9 +1,11 @@
 ---
 name: compare-credit-cards-on-cost
 description: Compare credit cards on the real cost of borrowing rather than on the headline rate. Use when the user wants to choose between credit cards based on what they will actually pay.
-domain: personal-finance
-tags: [credit-card, comparison, cost]
-triggers: ["compare credit cards on cost", "which credit card is cheapest for me", "credit card annual fee versus interest"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: credit-card, comparison, cost
+  triggers: compare credit cards on cost; which credit card is cheapest for me; credit card annual fee versus interest
 ---
 
 # Compare credit cards on the real cost of borrowing rather than on the headline rate

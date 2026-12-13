@@ -1,9 +1,11 @@
 ---
 name: design-an-error-response-format
 description: Defines a consistent machine-readable error envelope for API failures. Use when the user needs clients to handle API failures predictably.
-domain: api-design
-tags: [errors, error-codes, api-contracts]
-triggers: ["api error response format", "standardize api errors", "design a stable error envelope"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: errors, error-codes, api-contracts
+  triggers: api error response format; standardize api errors; design a stable error envelope
 ---
 
 # Defines a consistent machine-readable error envelope for API failures

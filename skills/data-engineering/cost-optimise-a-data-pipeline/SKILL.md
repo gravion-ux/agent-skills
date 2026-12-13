@@ -1,9 +1,11 @@
 ---
 name: cost-optimise-a-data-pipeline
 description: Reduce the cost of a data pipeline by finding the stages that consume the most resources. Use when the user wants to lower the compute or storage cost of a data pipeline.
-domain: data-engineering
-tags: [cost, optimisation, performance]
-triggers: ["cost optimise a data pipeline", "reduce the cost of an etl job", "cut warehouse spend on a pipeline"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: cost, optimisation, performance
+  triggers: cost optimise a data pipeline; reduce the cost of an etl job; cut warehouse spend on a pipeline
 ---
 
 # Reduce the cost of a data pipeline by finding the stages that consume the most resources

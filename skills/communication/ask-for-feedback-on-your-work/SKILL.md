@@ -1,9 +1,11 @@
 ---
 name: ask-for-feedback-on-your-work
 description: Ask for feedback on your own work by naming what you want judged and when you need it. Use when the user wants useful feedback on something they have produced.
-domain: communication
-tags: [feedback, request, review]
-triggers: ["ask for feedback on my work", "how do I request a code review with focus", "request specific feedback from a reviewer"]
+license: MIT
+metadata:
+  domain: communication
+  tags: feedback, request, review
+  triggers: ask for feedback on my work; how do I request a code review with focus; request specific feedback from a reviewer
 ---
 
 # Ask for feedback on your own work by naming what you want judged and when you need it

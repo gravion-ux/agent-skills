@@ -1,9 +1,11 @@
 ---
 name: audit-cloud-permissions
 description: Audit cloud iam grants for excessive roles, unused credentials, and public exposure across accounts. Use when the user wants to review cloud access permissions for privilege and exposure risks.
-domain: devops-cloud
-tags: [iam, permissions, least-privilege, audit]
-triggers: ["audit cloud permissions", "iam grant review for cloud accounts", "unused cloud role assignments"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: iam, permissions, least-privilege, audit
+  triggers: audit cloud permissions; iam grant review for cloud accounts; unused cloud role assignments
 ---
 
 # Audit cloud iam grants for excessive roles, unused credentials, and public exposure across accounts

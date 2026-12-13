@@ -1,9 +1,11 @@
 ---
 name: choose-embeddings-for-a-corpus
 description: Compare embedding models on representative corpus queries before selecting one for retrieval. Use when the user needs to choose an embedding model for a document collection.
-domain: llm-engineering
-tags: [embeddings, semantic-search, corpus]
-triggers: ["choose llm embeddings", "llm embedding model comparison", "embeddings for an llm corpus"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: embeddings, semantic-search, corpus
+  triggers: choose llm embeddings; llm embedding model comparison; embeddings for an llm corpus
 ---
 
 # Compare embedding models on representative corpus queries before selecting one for retrieval

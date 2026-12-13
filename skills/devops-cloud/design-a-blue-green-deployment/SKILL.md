@@ -1,9 +1,11 @@
 ---
 name: design-a-blue-green-deployment
 description: Plan a blue-green release that keeps a known-good environment running until cutover. Use when the user wants to release infrastructure or application changes with a blue-green strategy.
-domain: devops-cloud
-tags: [blue-green, release, cutover]
-triggers: ["design a blue green deployment", "blue green release plan", "plan a blue green cutover"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: blue-green, release, cutover
+  triggers: design a blue green deployment; blue green release plan; plan a blue green cutover
 ---
 
 # Plan a blue-green release that keeps a known-good environment running until cutover

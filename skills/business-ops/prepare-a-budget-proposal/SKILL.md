@@ -1,9 +1,11 @@
 ---
 name: prepare-a-budget-proposal
 description: Prepare a budget proposal with assumptions, costs, options, controls, and approval needs. Use when the user needs to request funding or an allocation change for a business period.
-domain: business-ops
-tags: [budget-proposal, funding, scenario-planning]
-triggers: ["prepare budget proposal", "request operating budget", "present business funding request"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: budget-proposal, funding, scenario-planning
+  triggers: prepare budget proposal; request operating budget; present business funding request
 ---
 
 # Prepare a budget proposal with assumptions, costs, options, controls, and approval needs

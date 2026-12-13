@@ -1,9 +1,11 @@
 ---
 name: split-data-for-training-and-evaluation
 description: Create leakage-safe train, validation, and test partitions with reproducible split rules. Use when the user needs reproducible train, validation, and held-out partitions.
-domain: ml-model-training
-tags: [data-splitting, validation-split, leakage-prevention]
-triggers: ["split training and evaluation data", "create leakage safe data split", "make train validation test split"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: data-splitting, validation-split, leakage-prevention
+  triggers: split training and evaluation data; create leakage safe data split; make train validation test split
 ---
 
 # Create leakage-safe train, validation, and test partitions with reproducible split rules

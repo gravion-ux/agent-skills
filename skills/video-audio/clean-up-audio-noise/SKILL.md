@@ -1,9 +1,11 @@
 ---
 name: clean-up-audio-noise
 description: Clean up audio noise by removing hum, hiss and rumble while keeping the voice natural. Use when the user wants a noisy recording to sound usable.
-domain: video-audio
-tags: [audio, cleanup, noise]
-triggers: ["clean up audio noise", "remove hiss and hum from a recording", "reduce background noise in a track"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: audio, cleanup, noise
+  triggers: clean up audio noise; remove hiss and hum from a recording; reduce background noise in a track
 ---
 
 # Clean up audio noise by removing hum, hiss and rumble while keeping the voice natural

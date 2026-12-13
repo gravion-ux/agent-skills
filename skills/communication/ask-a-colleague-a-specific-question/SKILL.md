@@ -1,9 +1,11 @@
 ---
 name: ask-a-colleague-a-specific-question
 description: Ask a colleague a question that can be answered directly instead of prompting a negotiation. Use when the user needs information from someone else and the ask is not yet clear.
-domain: communication
-tags: [question, asking, colleague]
-triggers: ["ask a colleague a specific question", "how do I ask for information without being vague", "write a question to a teammate"]
+license: MIT
+metadata:
+  domain: communication
+  tags: question, asking, colleague
+  triggers: ask a colleague a specific question; how do I ask for information without being vague; write a question to a teammate
 ---
 
 # Ask a colleague a question that can be answered directly instead of prompting a negotiation

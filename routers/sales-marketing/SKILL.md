@@ -1,9 +1,11 @@
 ---
 name: router-sales-marketing
 description: Route work in the Sales and marketing domain to the right leaf skill. Use when a task clearly belongs to sales-marketing.
-domain: sales-marketing
-tags: [router, routing, sales-marketing]
-triggers: ["route a sales-marketing task", "which sales-marketing skill should I use"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: router, routing, sales-marketing
+  triggers: route a sales-marketing task; which sales-marketing skill should I use
 ---
 
 # Sales and marketing router

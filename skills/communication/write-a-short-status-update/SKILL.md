@@ -1,9 +1,11 @@
 ---
 name: write-a-short-status-update
 description: Write a status update that reports progress, blockers and the next step without padding. Use when the user needs to report where a piece of work has got to.
-domain: communication
-tags: [status, update, reporting]
-triggers: ["short status update", "where are we on this work", "weekly progress note for my team"]
+license: MIT
+metadata:
+  domain: communication
+  tags: status, update, reporting
+  triggers: short status update; where are we on this work; weekly progress note for my team
 ---
 
 # Write a status update that reports progress, blockers and the next step without padding

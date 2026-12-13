@@ -1,9 +1,11 @@
 ---
 name: verify-software-supply-chain-integrity
 description: Verify that a build's source, dependencies and artefacts match what was reviewed. Use when the user wants evidence that a released artefact came from the expected source.
-domain: security
-tags: [supply-chain, provenance, integrity]
-triggers: ["verify software supply chain integrity", "confirm an artefact came from the expected source", "check build provenance end to end"]
+license: MIT
+metadata:
+  domain: security
+  tags: supply-chain, provenance, integrity
+  triggers: verify software supply chain integrity; confirm an artefact came from the expected source; check build provenance end to end
 ---
 
 # Verify that a build's source, dependencies and artefacts match what was reviewed

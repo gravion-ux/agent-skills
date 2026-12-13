@@ -1,9 +1,11 @@
 ---
 name: build-learning-feedback-loop
 description: Build a feedback loop that turns practice results into the next study action. Use when the user wants a repeatable cycle for improving between practice sessions.
-domain: learning-skills
-tags: [feedback, iteration, practice]
-triggers: ["learning feedback loop", "build a learning feedback loop", "set up a learning feedback loop"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: feedback, iteration, practice
+  triggers: learning feedback loop; build a learning feedback loop; set up a learning feedback loop
 ---
 
 # Build a feedback loop that turns practice results into the next study action

@@ -1,9 +1,11 @@
 ---
 name: design-a-file-upload-and-processing-flow
 description: Design a secure file upload and processing flow with bounded storage and observable outcomes. Use when the user needs users or systems to upload files that are then validated and processed.
-domain: architecture-design
-tags: [file-upload, file-security, async-processing]
-triggers: ["file upload architecture", "design upload processing flow", "secure file ingestion design"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: file-upload, file-security, async-processing
+  triggers: file upload architecture; design upload processing flow; secure file ingestion design
 ---
 
 # Design a secure file upload and processing flow with bounded storage and observable outcomes

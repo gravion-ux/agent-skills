@@ -1,9 +1,11 @@
 ---
 name: add-dark-mode-to-a-site
 description: Apply a site-wide dark theme with system preference support, consistent tokens, and readable contrast. Use when the user wants an existing website to support a dark appearance.
-domain: web-development
-tags: [dark-theme, color-tokens, site-theming]
-triggers: ["system dark mode for a website", "apply dark theme tokens across a site", "support prefers-color-scheme on a website"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: dark-theme, color-tokens, site-theming
+  triggers: system dark mode for a website; apply dark theme tokens across a site; support prefers-color-scheme on a website
 ---
 
 # Apply a site-wide dark theme with system preference support, consistent tokens, and readable contrast

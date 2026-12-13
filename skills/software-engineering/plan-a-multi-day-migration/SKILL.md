@@ -1,9 +1,11 @@
 ---
 name: plan-a-multi-day-migration
 description: Plan a multi-day code migration with staged commits, compatibility checkpoints, and rollback gates. Use when the user wants a risky repository migration divided across several days.
-domain: software-engineering
-tags: [migration, staged-rollout, rollback]
-triggers: ["plan multi day code migration", "stage repository migration over days", "schedule incremental code migration"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: migration, staged-rollout, rollback
+  triggers: plan multi day code migration; stage repository migration over days; schedule incremental code migration
 ---
 
 # Plan a multi-day code migration with staged commits, compatibility checkpoints, and rollback gates

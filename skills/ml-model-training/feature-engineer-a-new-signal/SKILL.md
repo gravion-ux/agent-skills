@@ -1,9 +1,11 @@
 ---
 name: feature-engineer-a-new-signal
 description: Design a predictive feature that is available at inference time and adds measurable value. Use when the user needs a new feature that improves prediction without leakage.
-domain: ml-model-training
-tags: [feature-engineering, signal-design, leakage-prevention]
-triggers: ["feature engineer new signal", "engineer predictive feature", "add a leakage safe ml feature"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: feature-engineering, signal-design, leakage-prevention
+  triggers: feature engineer new signal; engineer predictive feature; add a leakage safe ml feature
 ---
 
 # Design a predictive feature that is available at inference time and adds measurable value

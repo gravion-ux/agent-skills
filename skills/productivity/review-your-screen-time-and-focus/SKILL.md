@@ -1,9 +1,11 @@
 ---
 name: review-your-screen-time-and-focus
 description: Read screen-time data, find the heaviest distraction and set one reduction rule. Use when the user has looked at device usage data and wants to find what broke focus.
-domain: productivity
-tags: [screen-time, focus-review, habit-review]
-triggers: ["review my screen time", "check screen time and focus", "reduce phone screen time"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: screen-time, focus-review, habit-review
+  triggers: review my screen time; check screen time and focus; reduce phone screen time
 ---
 
 # Read screen-time data, find the heaviest distraction and set one reduction rule

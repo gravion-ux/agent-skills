@@ -1,9 +1,11 @@
 ---
 name: reduce-food-waste-in-a-kitchen
 description: Reduce food waste in a kitchen by planning purchases around what is already there. Use when the user wants to cut the food waste in their household kitchen.
-domain: cooking-food
-tags: [food-waste, planning, household]
-triggers: ["reduce food waste in my kitchen", "use up what I already have before shopping", "stop throwing food away"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: food-waste, planning, household
+  triggers: reduce food waste in my kitchen; use up what I already have before shopping; stop throwing food away
 ---
 
 # Reduce food waste in a kitchen by planning purchases around what is already there

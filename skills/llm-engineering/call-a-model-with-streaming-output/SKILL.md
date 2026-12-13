@@ -1,9 +1,11 @@
 ---
 name: call-a-model-with-streaming-output
 description: Stream model output over the transport protocol and measure the first-token and total latency. Use when the user wants incremental model output in an application interface.
-domain: llm-engineering
-tags: [streaming, sse, latency]
-triggers: ["stream llm output", "llm streaming api", "llm server sent events output"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: streaming, sse, latency
+  triggers: stream llm output; llm streaming api; llm server sent events output
 ---
 
 # Stream model output over the transport protocol and measure the first-token and total latency

@@ -1,9 +1,11 @@
 ---
 name: replace-a-flag-argument-with-two-functions
 description: Replace a boolean flag with two named functions so each call path states its intent. Use when the user wants a boolean argument removed because it controls unrelated behavior.
-domain: code-quality
-tags: [api-design, boolean-flags, refactoring, code-quality]
-triggers: ["remove boolean flag argument", "split flag argument functions", "boolean parameter refactor"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: api-design, boolean-flags, refactoring, code-quality
+  triggers: remove boolean flag argument; split flag argument functions; boolean parameter refactor
 ---
 
 # Replace a boolean flag with two named functions so each call path states its intent

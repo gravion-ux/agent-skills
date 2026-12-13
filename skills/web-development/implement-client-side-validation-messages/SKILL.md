@@ -1,9 +1,11 @@
 ---
 name: implement-client-side-validation-messages
 description: Implement client-side validation messages that are specific, announced, and cleared on correction. Use when the user wants form fields to show validation feedback before submission.
-domain: web-development
-tags: [validation, forms, accessibility]
-triggers: ["client side validation messages", "show validation errors on fields", "accessible form validation"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: validation, forms, accessibility
+  triggers: client side validation messages; show validation errors on fields; accessible form validation
 ---
 
 # Implement client-side validation messages that are specific, announced, and cleared on correction

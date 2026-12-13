@@ -1,9 +1,11 @@
 ---
 name: write-an-idempotent-background-job
 description: Make a background job safe to retry by recording a durable idempotency key for each requested effect. Use when the user wants a background job to tolerate duplicate delivery safely.
-domain: software-engineering
-tags: [idempotency, background-jobs, event-processing]
-triggers: ["make a background job idempotent", "handle duplicate background delivery"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: idempotency, background-jobs, event-processing
+  triggers: make a background job idempotent; handle duplicate background delivery
 ---
 
 # Make a background job safe to retry by recording a durable idempotency key for each requested effect

@@ -1,9 +1,11 @@
 ---
 name: verify-a-webhook-signature
 description: Verify webhook signatures against the raw payload before trusting any callback. Use when the user needs an inbound webhook endpoint to authenticate sender messages.
-domain: security
-tags: [webhooks, signature-verification, replay-protection]
-triggers: ["verify a webhook signature", "authenticate inbound webhook calls", "validate webhook hmac signatures"]
+license: MIT
+metadata:
+  domain: security
+  tags: webhooks, signature-verification, replay-protection
+  triggers: verify a webhook signature; authenticate inbound webhook calls; validate webhook hmac signatures
 ---
 
 # Verify webhook signatures against the raw payload before trusting any callback

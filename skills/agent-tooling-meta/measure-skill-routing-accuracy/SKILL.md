@@ -1,9 +1,11 @@
 ---
 name: measure-skill-routing-accuracy
 description: Measure routing accuracy by checking the selected skill against the labelled correct answer. Use when the user wants to know how often the router picks the right skill.
-domain: agent-tooling-meta
-tags: [routing, metrics, accuracy]
-triggers: ["measure skill routing accuracy", "how often does the router pick correctly", "routing precision and recall check"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: routing, metrics, accuracy
+  triggers: measure skill routing accuracy; how often does the router pick correctly; routing precision and recall check
 ---
 
 # Measure routing accuracy by checking the selected skill against the labelled correct answer

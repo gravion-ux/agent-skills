@@ -1,9 +1,11 @@
 ---
 name: review-a-monthly-finance-routine
 description: Run a short monthly finance routine that keeps the budget and the accounts honest. Use when the user wants a repeatable monthly check on their money.
-domain: personal-finance
-tags: [review, routine, monthly]
-triggers: ["monthly finance routine", "review my money once a month", "monthly money check-in checklist"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: review, routine, monthly
+  triggers: monthly finance routine; review my money once a month; monthly money check-in checklist
 ---
 
 # Run a short monthly finance routine that keeps the budget and the accounts honest

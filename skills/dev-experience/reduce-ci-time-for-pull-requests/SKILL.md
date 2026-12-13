@@ -1,9 +1,11 @@
 ---
 name: reduce-ci-time-for-pull-requests
 description: Reduce pull-request CI time by profiling slow jobs and removing unnecessary work. Use when the user wants pull-request checks to complete faster without losing coverage.
-domain: dev-experience
-tags: [ci-duration, pull-request-ci, ci-optimization]
-triggers: ["reduce CI time for pull requests", "speed up pull request checks", "make PR CI finish faster"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: ci-duration, pull-request-ci, ci-optimization
+  triggers: reduce CI time for pull requests; speed up pull request checks; make PR CI finish faster
 ---
 
 # Reduce pull-request CI time by profiling slow jobs and removing unnecessary work

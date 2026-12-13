@@ -1,9 +1,11 @@
 ---
 name: make-a-pizza-dough
 description: Make pizza dough that is mixed, rested and shaped so it stretches without tearing. Use when the user wants to make pizza dough from scratch for a home oven.
-domain: cooking-food
-tags: [pizza, dough, baking]
-triggers: ["make pizza dough from scratch", "homemade pizza dough recipe", "pizza dough that stretches properly"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: pizza, dough, baking
+  triggers: make pizza dough from scratch; homemade pizza dough recipe; pizza dough that stretches properly
 ---
 
 # Make pizza dough that is mixed, rested and shaped so it stretches without tearing

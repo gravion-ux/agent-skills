@@ -1,9 +1,11 @@
 ---
 name: choose-a-database-isolation-level
 description: Choose a database isolation level that balances consistency with concurrent write throughput. Use when the user needs to select transaction isolation for a correctness-critical workload.
-domain: databases
-tags: [transactions, isolation-level, concurrency]
-triggers: ["choose database isolation level", "select sql transaction isolation", "balance consistency and concurrency"]
+license: MIT
+metadata:
+  domain: databases
+  tags: transactions, isolation-level, concurrency
+  triggers: choose database isolation level; select sql transaction isolation; balance consistency and concurrency
 ---
 
 # Choose a database isolation level that balances consistency with concurrent write throughput

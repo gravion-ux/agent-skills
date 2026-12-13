@@ -1,9 +1,11 @@
 ---
 name: edit-a-podcast-episode
 description: Edit a podcast episode by tightening the conversation, removing dead air and levelling both voices. Use when the user has a raw podcast recording that needs to become an episode.
-domain: video-audio
-tags: [podcast, editing, audio]
-triggers: ["edit a podcast episode", "cut a raw podcast recording", "finish a recorded podcast interview"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: podcast, editing, audio
+  triggers: edit a podcast episode; cut a raw podcast recording; finish a recorded podcast interview
 ---
 
 # Edit a podcast episode by tightening the conversation, removing dead air and levelling both voices

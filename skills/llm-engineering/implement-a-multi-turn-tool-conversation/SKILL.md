@@ -1,9 +1,11 @@
 ---
 name: implement-a-multi-turn-tool-conversation
 description: Implement a multi-turn conversation that carries tool results back into the model context. Use when the user wants an LLM chat flow to use results from earlier tool calls.
-domain: llm-engineering
-tags: [conversation, tool-calls, context, agents]
-triggers: ["multi turn tool conversation", "continue llm conversation after tool call", "carry tool results across turns"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: conversation, tool-calls, context, agents
+  triggers: multi turn tool conversation; continue llm conversation after tool call; carry tool results across turns
 ---
 
 # Implement a multi-turn conversation that carries tool results back into the model context

@@ -1,9 +1,11 @@
 ---
 name: diagnose-underfitting
 description: Diagnose underfitting from training performance, error patterns, and model capacity. Use when the user sees a model underperform both the baseline and its training data.
-domain: ml-model-training
-tags: [underfitting, model-diagnosis, model-capacity]
-triggers: ["diagnose model underfitting", "underfitting diagnosis", "improve weak model fit"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: underfitting, model-diagnosis, model-capacity
+  triggers: diagnose model underfitting; underfitting diagnosis; improve weak model fit
 ---
 
 # Diagnose underfitting from training performance, error patterns, and model capacity

@@ -1,9 +1,11 @@
 ---
 name: sign-an-artifact-for-provenance
 description: Sign a build artifact so consumers can verify its origin and integrity. Use when the user wants a released artefact protected against tampering and substitution.
-domain: security
-tags: [artifact-signing, provenance, supply-chain]
-triggers: ["sign an artifact for provenance", "attest the origin of a build artefact", "create verifiable software release signatures"]
+license: MIT
+metadata:
+  domain: security
+  tags: artifact-signing, provenance, supply-chain
+  triggers: sign an artifact for provenance; attest the origin of a build artefact; create verifiable software release signatures
 ---
 
 # Sign a build artifact so consumers can verify its origin and integrity

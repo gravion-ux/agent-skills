@@ -1,9 +1,11 @@
 ---
 name: select-a-baseline-model
 description: Choose and record a simple baseline that provides a credible reference score. Use when the user needs a credible reference model before complex experiments.
-domain: ml-model-training
-tags: [baseline-model, model-selection, metrics]
-triggers: ["select baseline model", "choose baseline classifier or regressor", "baseline model for ml"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: baseline-model, model-selection, metrics
+  triggers: select baseline model; choose baseline classifier or regressor; baseline model for ml
 ---
 
 # Choose and record a simple baseline that provides a credible reference score

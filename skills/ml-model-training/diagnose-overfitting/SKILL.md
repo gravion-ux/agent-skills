@@ -1,9 +1,11 @@
 ---
 name: diagnose-overfitting
 description: Diagnose overfitting from metric gaps, learning curves, and model complexity. Use when the user sees training performance exceed evaluation performance.
-domain: ml-model-training
-tags: [overfitting, model-diagnosis, generalization]
-triggers: ["diagnose model overfitting", "overfitting diagnosis", "close train validation gap"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: overfitting, model-diagnosis, generalization
+  triggers: diagnose model overfitting; overfitting diagnosis; close train validation gap
 ---
 
 # Diagnose overfitting from metric gaps, learning curves, and model complexity

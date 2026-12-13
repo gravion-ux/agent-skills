@@ -1,9 +1,11 @@
 ---
 name: plan-an-on-call-dashboard
 description: Plan an on-call dashboard with service health, active incidents, and recent deploy signals. Use when the user needs to prepare the primary dashboard used during on-call shifts.
-domain: observability
-tags: [on-call, dashboard, incident-response]
-triggers: ["plan an on call dashboard", "on call service health view", "primary responder dashboard"]
+license: MIT
+metadata:
+  domain: observability
+  tags: on-call, dashboard, incident-response
+  triggers: plan an on call dashboard; on call service health view; primary responder dashboard
 ---
 
 # Plan an on-call dashboard with service health, active incidents, and recent deploy signals

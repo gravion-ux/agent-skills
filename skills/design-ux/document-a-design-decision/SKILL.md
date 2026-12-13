@@ -1,9 +1,11 @@
 ---
 name: document-a-design-decision
 description: Document a design decision with its context, alternatives, trade-offs, and consequences. Use when the user needs a durable record of why a product design choice was made.
-domain: design-ux
-tags: [design-decision, documentation, rationale, ux-decisions]
-triggers: ["design decision record", "document a design decision", "record a ux design rationale"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: design-decision, documentation, rationale, ux-decisions
+  triggers: design decision record; document a design decision; record a ux design rationale
 ---
 
 # Document a design decision with its context, alternatives, trade-offs, and consequences

@@ -1,9 +1,11 @@
 ---
 name: write-a-sql-query-with-a-clear-plan
 description: Write a SQL query from a clear execution plan, data model, and expected result shape. Use when the user needs a database query written for a stated result and access pattern.
-domain: databases
-tags: [sql, query-planning, relational]
-triggers: ["write a SQL query", "SQL query plan", "build a database query"]
+license: MIT
+metadata:
+  domain: databases
+  tags: sql, query-planning, relational
+  triggers: write a SQL query; SQL query plan; build a database query
 ---
 
 # Write a SQL query from a clear execution plan, data model, and expected result shape

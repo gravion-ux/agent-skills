@@ -1,9 +1,11 @@
 ---
 name: rate-limit-an-api-endpoint
 description: Sets endpoint quotas, client identification, and retry behavior for API traffic. Use when the user needs to protect an endpoint from excessive or abusive requests.
-domain: api-design
-tags: [rate-limiting, quotas, throttling]
-triggers: ["rate limit an api endpoint", "set api request quotas", "design endpoint throttling"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: rate-limiting, quotas, throttling
+  triggers: rate limit an api endpoint; set api request quotas; design endpoint throttling
 ---
 
 # Sets endpoint quotas, client identification, and retry behavior for API traffic

@@ -1,9 +1,11 @@
 ---
 name: explain-a-profit-and-loss-statement
 description: Explain a profit and loss statement by tracing each material movement to its cause. Use when the user needs to understand what drove the profit or loss in a period.
-domain: finance-accounting
-tags: [profit-and-loss, analysis, variance]
-triggers: ["explain a profit and loss statement", "what drove this quarter's profit", "understand my p and l movement"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: profit-and-loss, analysis, variance
+  triggers: explain a profit and loss statement; what drove this quarter's profit; understand my p and l movement
 ---
 
 # Explain a profit and loss statement by tracing each material movement to its cause

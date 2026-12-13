@@ -1,9 +1,11 @@
 ---
 name: close-a-project-and-capture-lessons
 description: Close a project with acceptance evidence, outcome assessment, handover, and reusable lessons learned. Use when the user needs to close a completed project and preserve its final records.
-domain: project-management
-tags: [project-closure, lessons-learned, acceptance]
-triggers: ["close a project and capture lessons", "project closure checklist", "finish and document a project"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: project-closure, lessons-learned, acceptance
+  triggers: close a project and capture lessons; project closure checklist; finish and document a project
 ---
 
 # Close a project with acceptance evidence, outcome assessment, handover, and reusable lessons learned

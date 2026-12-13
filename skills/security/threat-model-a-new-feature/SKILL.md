@@ -1,9 +1,11 @@
 ---
 name: threat-model-a-new-feature
 description: Produce an evidence-based threat model for a new feature before release. Use when the user wants a new feature assessed for threats before implementation.
-domain: security
-tags: [threat-modeling, risk-assessment, design-review]
-triggers: ["threat model a new feature", "feature threat model", "identify security threats for a feature"]
+license: MIT
+metadata:
+  domain: security
+  tags: threat-modeling, risk-assessment, design-review
+  triggers: threat model a new feature; feature threat model; identify security threats for a feature
 ---
 
 # Produce an evidence-based threat model for a new feature before release

@@ -1,9 +1,11 @@
 ---
 name: prioritise-design-feedback-by-impact
 description: Prioritize design feedback by user impact, evidence strength, reach, and confidence. Use when the user needs to decide which design feedback to address first.
-domain: design-ux
-tags: [feedback-prioritization, impact, ux-decisions, prioritization]
-triggers: ["design feedback prioritization", "prioritize design feedback", "rank ux feedback by impact"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: feedback-prioritization, impact, ux-decisions, prioritization
+  triggers: design feedback prioritization; prioritize design feedback; rank ux feedback by impact
 ---
 
 # Prioritize design feedback by user impact, evidence strength, reach, and confidence

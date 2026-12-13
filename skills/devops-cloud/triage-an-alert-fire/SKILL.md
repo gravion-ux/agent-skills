@@ -1,9 +1,11 @@
 ---
 name: triage-an-alert-fire
 description: Separate urgent alerts from noise, identify the common trigger, and route each response to an owner. Use when the user receives a burst of monitoring alerts and must decide what needs action.
-domain: devops-cloud
-tags: [alert-triage, incident-triage, monitoring, on-call]
-triggers: ["triage an alert fire", "group and route monitoring alerts", "alert storm triage"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: alert-triage, incident-triage, monitoring, on-call
+  triggers: triage an alert fire; group and route monitoring alerts; alert storm triage
 ---
 
 # Separate urgent alerts from noise, identify the common trigger, and route each response to an owner

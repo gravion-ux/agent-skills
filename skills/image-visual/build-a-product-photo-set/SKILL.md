@@ -1,9 +1,11 @@
 ---
 name: build-a-product-photo-set
 description: Create a coordinated product photo set with consistent framing, lighting, and background treatment. Use when the user needs several still views of one product for a listing or campaign.
-domain: image-visual
-tags: [product-photography, product-set, campaign-images]
-triggers: ["build a product photo set", "create coordinated product views", "produce a multi-angle product photo set"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: product-photography, product-set, campaign-images
+  triggers: build a product photo set; create coordinated product views; produce a multi-angle product photo set
 ---
 
 # Create a coordinated product photo set with consistent framing, lighting, and background treatment

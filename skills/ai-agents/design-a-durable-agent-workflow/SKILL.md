@@ -1,9 +1,11 @@
 ---
 name: design-a-durable-agent-workflow
 description: Design an agent workflow whose durable steps can be retried, resumed, and audited safely. Use when the user needs a multi-step agent workflow that must survive transient failures.
-domain: ai-agents
-tags: [workflows, durability, idempotency]
-triggers: ["durable agent workflow", "build a retry-safe agent workflow", "persist agent workflow steps"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: workflows, durability, idempotency
+  triggers: durable agent workflow; build a retry-safe agent workflow; persist agent workflow steps
 ---
 
 # Design an agent workflow whose durable steps can be retried, resumed, and audited safely

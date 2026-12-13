@@ -1,9 +1,11 @@
 ---
 name: triage-a-dependency-confusion-risk
 description: Triage a dependency-confusion risk by inventorying internal package names, checking whether they resolve on public registries, and closing the namespace gaps that let an attacker publish a malicious namesake. Use when the user suspects their build pulls internal packages whose names could be claimed or shadowed on a public package registry.
-domain: security
-tags: [dependency-confusion, supply-chain, package-registry, build-security]
-triggers: ["dependency confusion risk", "internal package name on a public registry", "could someone shadow our private packages"]
+license: MIT
+metadata:
+  domain: security
+  tags: dependency-confusion, supply-chain, package-registry, build-security
+  triggers: dependency confusion risk; internal package name on a public registry; could someone shadow our private packages
 ---
 
 # Triage a dependency-confusion risk by inventorying internal package names, checking whether they resolve on public registries, and closing the namespace gaps that let an attacker publish a malicious namesake

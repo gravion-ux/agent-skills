@@ -1,9 +1,11 @@
 ---
 name: scaffold-a-support-for-a-struggling-learner
 description: Support a struggling learner by reducing the gap one step at a time instead of taking over. Use when the user wants to help a learner who keeps getting stuck on a task.
-domain: education
-tags: [support, scaffolding, learner]
-triggers: ["scaffold support for a struggling learner", "help a student who cannot get started", "support without doing the work for them"]
+license: MIT
+metadata:
+  domain: education
+  tags: support, scaffolding, learner
+  triggers: scaffold support for a struggling learner; help a student who cannot get started; support without doing the work for them
 ---
 
 # Support a struggling learner by reducing the gap one step at a time instead of taking over

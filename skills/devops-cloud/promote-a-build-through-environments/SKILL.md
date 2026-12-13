@@ -1,9 +1,11 @@
 ---
 name: promote-a-build-through-environments
 description: Advance one immutable build artifact from development to production through approval gates. Use when the user wants to move the same tested build through successive release environments.
-domain: devops-cloud
-tags: [promotion, build-artifact, release, approval]
-triggers: ["promote a build through environments", "build promotion from staging to production", "promote an immutable build"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: promotion, build-artifact, release, approval
+  triggers: promote a build through environments; build promotion from staging to production; promote an immutable build
 ---
 
 # Advance one immutable build artifact from development to production through approval gates

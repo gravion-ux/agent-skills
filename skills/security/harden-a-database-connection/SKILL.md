@@ -1,9 +1,11 @@
 ---
 name: harden-a-database-connection
 description: Harden a database connection by requiring TLS, restricting the source and rotating the credential. Use when the user wants to protect the path between an application and its database.
-domain: security
-tags: [database, tls, credentials]
-triggers: ["harden a database connection", "require tls to the database server", "restrict database access to app hosts"]
+license: MIT
+metadata:
+  domain: security
+  tags: database, tls, credentials
+  triggers: harden a database connection; require tls to the database server; restrict database access to app hosts
 ---
 
 # Harden a database connection by requiring TLS, restricting the source and rotating the credential

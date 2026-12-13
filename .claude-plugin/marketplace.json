@@ -1,0 +1,33 @@
+{
+  "name": "gravion-agent-skills",
+  "owner": {
+    "name": "Priyanshu Kumar Thakur",
+    "url": "https://github.com/gravion-ux"
+  },
+  "metadata": {
+    "description": "1,224 agent skills across 42 domains with deterministic BM25 routing; flagship security and bug bounty pack.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills-security",
+      "source": "./",
+      "description": "Flagship security and bug bounty skills: hunt, verify, dedupe and report vulnerabilities, scope penetration tests, fix classic web flaws.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Priyanshu Kumar Thakur"
+      },
+      "homepage": "https://github.com/gravion-ux/agent-skills",
+      "license": "MIT",
+      "keywords": [
+        "security",
+        "bug-bounty",
+        "penetration-testing",
+        "agent-skills"
+      ],
+      "skills": [
+        "./skills/security"
+      ]
+    }
+  ]
+}

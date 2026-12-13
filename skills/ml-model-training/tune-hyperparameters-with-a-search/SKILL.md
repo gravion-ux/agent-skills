@@ -1,9 +1,11 @@
 ---
 name: tune-hyperparameters-with-a-search
 description: Search a bounded hyperparameter space and select the best reproducible configuration. Use when the user needs to search model hyperparameters within a compute budget.
-domain: ml-model-training
-tags: [hyperparameter-tuning, model-search, validation]
-triggers: ["tune hyperparameters with search", "hyperparameter search for ml", "run grid or random search"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: hyperparameter-tuning, model-search, validation
+  triggers: tune hyperparameters with search; hyperparameter search for ml; run grid or random search
 ---
 
 # Search a bounded hyperparameter space and select the best reproducible configuration

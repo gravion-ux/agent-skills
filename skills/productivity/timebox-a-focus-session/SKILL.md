@@ -1,9 +1,11 @@
 ---
 name: timebox-a-focus-session
 description: Run one focused work session with a fixed timer, a single task and a clear finish. Use when the user wants to concentrate on one task for a set period of time.
-domain: productivity
-tags: [focus-session, time-boxing, concentration]
-triggers: ["timebox a focus session", "run a focus timer", "one task focus block"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: focus-session, time-boxing, concentration
+  triggers: timebox a focus session; run a focus timer; one task focus block
 ---
 
 # Run one focused work session with a fixed timer, a single task and a clear finish

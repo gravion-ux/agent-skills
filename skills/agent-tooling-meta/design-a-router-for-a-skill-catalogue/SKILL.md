@@ -1,9 +1,11 @@
 ---
 name: design-a-router-for-a-skill-catalogue
 description: Design a router that narrows a large catalogue to a small candidate set without hiding options. Use when the user wants to build the selection layer over a large set of skills.
-domain: agent-tooling-meta
-tags: [router, design, routing]
-triggers: ["design a router for a skill catalogue", "build the selection layer over many skills", "how to group skills for selection"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: router, design, routing
+  triggers: design a router for a skill catalogue; build the selection layer over many skills; how to group skills for selection
 ---
 
 # Design a router that narrows a large catalogue to a small candidate set without hiding options

@@ -1,9 +1,11 @@
 ---
 name: migrate-a-desktop-app-to-an-electron-shell
 description: Migrate a desktop application into an Electron shell with secure boundaries and packaged output. Use when the user needs to move a desktop application into an Electron shell.
-domain: mobile-desktop
-tags: [electron-migration, desktop-shell, ipc-security]
-triggers: ["Electron shell migration", "migrate a desktop app to Electron", "secure an Electron desktop wrapper"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: electron-migration, desktop-shell, ipc-security
+  triggers: Electron shell migration; migrate a desktop app to Electron; secure an Electron desktop wrapper
 ---
 
 # Migrate a desktop application into an Electron shell with secure boundaries and packaged output

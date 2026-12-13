@@ -1,9 +1,11 @@
 ---
 name: make-a-blocking-call-non-blocking
 description: Move a blocking dependency behind an asynchronous boundary while preserving results, errors, and cancellation. Use when the user needs a blocking operation removed from an event loop or latency path.
-domain: software-engineering
-tags: [async, blocking-io, event-loop]
-triggers: ["make a blocking call async", "move blocking io off the event loop"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: async, blocking-io, event-loop
+  triggers: make a blocking call async; move blocking io off the event loop
 ---
 
 # Move a blocking dependency behind an asynchronous boundary while preserving results, errors, and cancellation

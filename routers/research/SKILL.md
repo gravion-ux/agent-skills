@@ -1,9 +1,11 @@
 ---
 name: router-research
 description: Route work in the Research and investigation domain to the right leaf skill. Use when a task clearly belongs to research.
-domain: research
-tags: [router, routing, research]
-triggers: ["route a research task", "which research skill should I use"]
+license: MIT
+metadata:
+  domain: research
+  tags: router, routing, research
+  triggers: route a research task; which research skill should I use
 ---
 
 # Research and investigation router

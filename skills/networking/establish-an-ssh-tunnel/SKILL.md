@@ -1,9 +1,11 @@
 ---
 name: establish-an-ssh-tunnel
 description: Create a bounded SSH tunnel and confirm which hosts and ports it exposes. Use when the user needs a temporary encrypted path to reach a service on a remote network.
-domain: networking
-tags: [ssh, tunneling, remote-access, port-forwarding]
-triggers: ["establish an ssh tunnel", "set up an ssh port forward", "tunnel through the jump host to this service"]
+license: MIT
+metadata:
+  domain: networking
+  tags: ssh, tunneling, remote-access, port-forwarding
+  triggers: establish an ssh tunnel; set up an ssh port forward; tunnel through the jump host to this service
 ---
 
 # Create a bounded SSH tunnel and confirm which hosts and ports it exposes

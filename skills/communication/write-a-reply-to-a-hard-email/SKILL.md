@@ -1,9 +1,11 @@
 ---
 name: write-a-reply-to-a-hard-email
 description: Reply to a difficult email by staying factual, addressing every point and not escalating. Use when the user has received an email that is blunt, accusatory or hostile.
-domain: communication
-tags: [reply, difficult, email]
-triggers: ["reply to a hard email", "respond to a blunt or critical message", "answer an aggressive email calmly"]
+license: MIT
+metadata:
+  domain: communication
+  tags: reply, difficult, email
+  triggers: reply to a hard email; respond to a blunt or critical message; answer an aggressive email calmly
 ---
 
 # Reply to a difficult email by staying factual, addressing every point and not escalating

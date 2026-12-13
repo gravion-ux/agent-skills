@@ -1,9 +1,11 @@
 ---
 name: router-networking
 description: Route work in the Networking and connectivity domain to the right leaf skill. Use when a task clearly belongs to networking.
-domain: networking
-tags: [router, routing, networking]
-triggers: ["route a networking task", "which networking skill should I use"]
+license: MIT
+metadata:
+  domain: networking
+  tags: router, routing, networking
+  triggers: route a networking task; which networking skill should I use
 ---
 
 # Networking and connectivity router

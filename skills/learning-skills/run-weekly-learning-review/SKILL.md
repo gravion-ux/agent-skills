@@ -1,9 +1,11 @@
 ---
 name: run-weekly-learning-review
 description: Run a weekly learning review that adjusts the next plan from measured progress. Use when the user wants to review the past week and choose what to study next.
-domain: learning-skills
-tags: [review, planning, progress]
-triggers: ["weekly learning review", "run a weekly learning review", "weekly learning review for my goals"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: review, planning, progress
+  triggers: weekly learning review; run a weekly learning review; weekly learning review for my goals
 ---
 
 # Run a weekly learning review that adjusts the next plan from measured progress

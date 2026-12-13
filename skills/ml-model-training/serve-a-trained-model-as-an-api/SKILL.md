@@ -1,9 +1,11 @@
 ---
 name: serve-a-trained-model-as-an-api
 description: Package a trained model behind a secure, tested, versioned prediction API. Use when the user needs to expose a trained model through a production API.
-domain: ml-model-training
-tags: [model-serving, api-deployment, model-monitoring]
-triggers: ["serve trained model as api", "deploy model prediction api", "package ml model endpoint"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: model-serving, api-deployment, model-monitoring
+  triggers: serve trained model as api; deploy model prediction api; package ml model endpoint
 ---
 
 # Package a trained model behind a secure, tested, versioned prediction API

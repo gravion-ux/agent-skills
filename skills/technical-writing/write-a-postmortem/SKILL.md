@@ -1,9 +1,11 @@
 ---
 name: write-a-postmortem
 description: Write a postmortem that explains what happened and what changes, without assigning blame. Use when the user wants to document an incident so the same failure is less likely to repeat.
-domain: technical-writing
-tags: [postmortem, incident, review]
-triggers: ["write a postmortem", "write a blameless incident review", "document what went wrong in our outage"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: postmortem, incident, review
+  triggers: write a postmortem; write a blameless incident review; document what went wrong in our outage
 ---
 
 # Write a postmortem that explains what happened and what changes, without assigning blame

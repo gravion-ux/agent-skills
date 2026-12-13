@@ -1,9 +1,11 @@
 ---
 name: design-a-short-term-memory-buffer
 description: Design a bounded short-term buffer that keeps recent turns without letting stale context crowd out the task. Use when the user is tuning how many recent messages an agent keeps in context.
-domain: ai-agents
-tags: [context-window, buffer, conversation]
-triggers: ["short-term memory buffer", "limit an agent's context window", "trim recent agent messages"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: context-window, buffer, conversation
+  triggers: short-term memory buffer; limit an agent's context window; trim recent agent messages
 ---
 
 # Design a bounded short-term buffer that keeps recent turns without letting stale context crowd out the task

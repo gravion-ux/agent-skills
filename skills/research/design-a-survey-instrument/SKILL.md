@@ -1,9 +1,11 @@
 ---
 name: design-a-survey-instrument
 description: Design a survey instrument that measures each construct without leading questions. Use when the user needs a valid and analysable questionnaire for a research study.
-domain: research
-tags: [survey-design, questionnaire, measurement]
-triggers: ["research survey instrument", "design a survey instrument"]
+license: MIT
+metadata:
+  domain: research
+  tags: survey-design, questionnaire, measurement
+  triggers: research survey instrument; design a survey instrument
 ---
 
 # Design a survey instrument that measures each construct without leading questions

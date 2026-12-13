@@ -1,9 +1,11 @@
 ---
 name: give-an-agent-a-budget-of-tokens
 description: Give an agent a token budget split across steps so it finishes within a declared spend limit. Use when the user wants to control the token cost of an autonomous agent run.
-domain: ai-agents
-tags: [token-budget, cost-control, limits]
-triggers: ["agent token budget", "limit tokens for an AI agent", "cap the spend of an agent run"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: token-budget, cost-control, limits
+  triggers: agent token budget; limit tokens for an AI agent; cap the spend of an agent run
 ---
 
 # Give an agent a token budget split across steps so it finishes within a declared spend limit

@@ -1,9 +1,11 @@
 ---
 name: offboard-an-employee-securely
 description: Remove a departing employee's access while preserving the records needed for review. Use when the user needs to revoke every access path for someone who is leaving.
-domain: security
-tags: [offboarding, revocation, access]
-triggers: ["offboard an employee securely", "revoke access for a departing employee", "remove a leaver from every system"]
+license: MIT
+metadata:
+  domain: security
+  tags: offboarding, revocation, access
+  triggers: offboard an employee securely; revoke access for a departing employee; remove a leaver from every system
 ---
 
 # Remove a departing employee's access while preserving the records needed for review

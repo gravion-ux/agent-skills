@@ -1,9 +1,11 @@
 ---
 name: create-a-thumbnail-for-a-video
 description: Create a thumbnail that reads at a small size and makes the subject of the video obvious. Use when the user needs a still image that represents a video in a list.
-domain: video-audio
-tags: [thumbnail, design, publishing]
-triggers: ["create a thumbnail for a video", "make a video thumbnail that reads small", "design a still for a video listing"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: thumbnail, design, publishing
+  triggers: create a thumbnail for a video; make a video thumbnail that reads small; design a still for a video listing
 ---
 
 # Create a thumbnail that reads at a small size and makes the subject of the video obvious

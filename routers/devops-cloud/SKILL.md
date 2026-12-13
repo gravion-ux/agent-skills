@@ -1,9 +1,11 @@
 ---
 name: router-devops-cloud
 description: Route work in the DevOps and cloud infrastructure domain to the right leaf skill. Use when a task clearly belongs to devops-cloud.
-domain: devops-cloud
-tags: [router, routing, devops-cloud]
-triggers: ["route a devops-cloud task", "which devops-cloud skill should I use"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: router, routing, devops-cloud
+  triggers: route a devops-cloud task; which devops-cloud skill should I use
 ---
 
 # DevOps and cloud infrastructure router

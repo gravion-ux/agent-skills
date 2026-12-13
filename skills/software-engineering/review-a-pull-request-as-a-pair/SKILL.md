@@ -1,9 +1,11 @@
 ---
 name: review-a-pull-request-as-a-pair
 description: Review a pull request as a pair by finding defects, proving them, and separating blockers from suggestions. Use when the user wants a two-person review of a proposed repository change.
-domain: software-engineering
-tags: [code-review, pair-review, defect-analysis]
-triggers: ["review pull request as pair", "pair review code changes", "find and prove review defects"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: code-review, pair-review, defect-analysis
+  triggers: review pull request as pair; pair review code changes; find and prove review defects
 ---
 
 # Review a pull request as a pair by finding defects, proving them, and separating blockers from suggestions

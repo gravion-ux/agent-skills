@@ -1,9 +1,11 @@
 ---
 name: build-a-subtitle-file-for-a-video
 description: Build a subtitle file with correct timings, a clean cue format and a match to the final edit. Use when the user needs a caption file that matches a finished edit.
-domain: video-audio
-tags: [subtitle, srt, timing]
-triggers: ["build a subtitle file for a video", "export a caption file for a video", "make an srt from a finished edit"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: subtitle, srt, timing
+  triggers: build a subtitle file for a video; export a caption file for a video; make an srt from a finished edit
 ---
 
 # Build a subtitle file with correct timings, a clean cue format and a match to the final edit

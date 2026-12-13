@@ -1,9 +1,11 @@
 ---
 name: mix-audio-levels-for-speech-and-music
 description: Mix speech and music so the voice stays in front and the music never masks a word. Use when the user wants dialogue and a music bed balanced in one mix.
-domain: video-audio
-tags: [mixing, levels, audio]
-triggers: ["mix audio levels for speech and music", "balance voice against a music bed", "duck the music under the narration"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: mixing, levels, audio
+  triggers: mix audio levels for speech and music; balance voice against a music bed; duck the music under the narration
 ---
 
 # Mix speech and music so the voice stays in front and the music never masks a word

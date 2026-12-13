@@ -1,9 +1,11 @@
 ---
 name: keep-a-single-task-list
 description: Consolidate scattered task lists into one ordered list with one home per item. Use when the user has tasks spread across several lists and apps and cannot find them.
-domain: productivity
-tags: [single-list, consolidation, task-list]
-triggers: ["keep a single task list", "merge all my todo lists", "one list for every task"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: single-list, consolidation, task-list
+  triggers: keep a single task list; merge all my todo lists; one list for every task
 ---
 
 # Consolidate scattered task lists into one ordered list with one home per item

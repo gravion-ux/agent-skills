@@ -1,9 +1,11 @@
 ---
 name: build-a-structured-interview-plan
 description: Build a structured interview plan where each question probes a stated criterion. Use when the user wants to design the interviews for a hiring stage.
-domain: hr-recruiting
-tags: [interview, structure, planning]
-triggers: ["build a structured interview plan", "interview questions for this role", "design a consistent hiring interview"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: interview, structure, planning
+  triggers: build a structured interview plan; interview questions for this role; design a consistent hiring interview
 ---
 
 # Build a structured interview plan where each question probes a stated criterion

@@ -1,9 +1,11 @@
 ---
 name: write-a-skill-usage-guide
 description: Write a usage guide that shows a user how to get the right result from a skill. Use when the user wants a guide explaining how to use a skill they have built.
-domain: agent-tooling-meta
-tags: [guide, documentation, usage]
-triggers: ["write a skill usage guide", "explain to users how to use my skill", "guide for calling a skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: guide, documentation, usage
+  triggers: write a skill usage guide; explain to users how to use my skill; guide for calling a skill
 ---
 
 # Write a usage guide that shows a user how to get the right result from a skill

@@ -1,9 +1,11 @@
 ---
 name: cook-a-sourdough-loaf
 description: Bake a sourdough loaf with a fermentation that is judged by the dough rather than the clock. Use when the user wants to bake an open-crumb sourdough loaf at home.
-domain: cooking-food
-tags: [bread, sourdough, baking]
-triggers: ["bake a sourdough loaf", "sourdough bread step by step", "make an open crumb sourdough at home"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: bread, sourdough, baking
+  triggers: bake a sourdough loaf; sourdough bread step by step; make an open crumb sourdough at home
 ---
 
 # Bake a sourdough loaf with a fermentation that is judged by the dough rather than the clock

@@ -1,9 +1,11 @@
 ---
 name: migrate-a-pipeline-to-a-new-engine
 description: Move a pipeline to a new execution engine while keeping output, schedule and failure semantics intact. Use when the user wants an existing batch job ported to a different processing engine.
-domain: data-engineering
-tags: [pipeline-migration, job-porting, orchestration]
-triggers: ["migrate pipeline to new engine", "port batch job to new engine", "replace pipeline runtime"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: pipeline-migration, job-porting, orchestration
+  triggers: migrate pipeline to new engine; port batch job to new engine; replace pipeline runtime
 ---
 
 # Move a pipeline to a new execution engine while keeping output, schedule and failure semantics intact

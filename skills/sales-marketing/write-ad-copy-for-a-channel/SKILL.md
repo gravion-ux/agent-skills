@@ -1,9 +1,11 @@
 ---
 name: write-ad-copy-for-a-channel
 description: Write ad copy that fits the channel's format and spends its first line on the hook. Use when the user wants copy for a specific advertising channel.
-domain: sales-marketing
-tags: [ad-copy, channel, copywriting]
-triggers: ["write ad copy for a channel", "ad text for our paid social campaign", "short advert copy that fits the format"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: ad-copy, channel, copywriting
+  triggers: write ad copy for a channel; ad text for our paid social campaign; short advert copy that fits the format
 ---
 
 # Write ad copy that fits the channel's format and spends its first line on the hook

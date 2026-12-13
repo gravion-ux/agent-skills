@@ -1,9 +1,11 @@
 ---
 name: implement-a-feature-from-a-ticket
 description: Implement a ticket end to end with a focused change, regression test, rationale, and rollback note. Use when the user wants a repository change delivered from an agreed ticket.
-domain: software-engineering
-tags: [feature-implementation, ticket-work, testing]
-triggers: ["implement feature from ticket", "build ticket in codebase", "deliver repository ticket"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: feature-implementation, ticket-work, testing
+  triggers: implement feature from ticket; build ticket in codebase; deliver repository ticket
 ---
 
 # Implement a ticket end to end with a focused change, regression test, rationale, and rollback note

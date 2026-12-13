@@ -1,9 +1,11 @@
 ---
 name: roll-back-a-bad-deployment
 description: Restore the last known-good version quickly and prove the service is healthy again. Use when the user needs to roll back a deployment that broke the service.
-domain: devops-cloud
-tags: [rollback, incident, recovery]
-triggers: ["roll back a bad deployment", "undo a release that broke production", "deployment rollback"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: rollback, incident, recovery
+  triggers: roll back a bad deployment; undo a release that broke production; deployment rollback
 ---
 
 # Restore the last known-good version quickly and prove the service is healthy again

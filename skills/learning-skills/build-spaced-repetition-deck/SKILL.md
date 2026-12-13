@@ -1,9 +1,11 @@
 ---
 name: build-spaced-repetition-deck
 description: Build a spaced-repetition deck with atomic cards and review intervals. Use when the user wants an agent to turn study notes into reviewable flashcards.
-domain: learning-skills
-tags: [flashcards, repetition, automation]
-triggers: ["flashcard deck", "build a flashcard deck", "spaced repetition flashcard deck"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: flashcards, repetition, automation
+  triggers: flashcard deck; build a flashcard deck; spaced repetition flashcard deck
 ---
 
 # Build a spaced-repetition deck with atomic cards and review intervals

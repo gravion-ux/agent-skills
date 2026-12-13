@@ -1,9 +1,11 @@
 ---
 name: plan-a-consumption-based-cost-model
 description: Estimate pipeline and storage cost per consumer using measured queries, scan volume and retention. Use when the user wants to attribute data platform spend to teams and workloads.
-domain: data-engineering
-tags: [cost-optimization, finops, cloud-costs]
-triggers: ["consumption based cost model", "estimate pipeline cloud cost", "attribute warehouse spend"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: cost-optimization, finops, cloud-costs
+  triggers: consumption based cost model; estimate pipeline cloud cost; attribute warehouse spend
 ---
 
 # Estimate pipeline and storage cost per consumer using measured queries, scan volume and retention

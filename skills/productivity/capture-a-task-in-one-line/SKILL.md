@@ -1,9 +1,11 @@
 ---
 name: capture-a-task-in-one-line
 description: Capture a task as one actionable line with an owner, outcome and trigger. Use when the user wants to offload a loose thought or request into a usable task list.
-domain: productivity
-tags: [task-capture, inbox, clarity]
-triggers: ["capture a task", "add this to my task list", "write a task in one line"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: task-capture, inbox, clarity
+  triggers: capture a task; add this to my task list; write a task in one line
 ---
 
 # Capture a task as one actionable line with an owner, outcome and trigger

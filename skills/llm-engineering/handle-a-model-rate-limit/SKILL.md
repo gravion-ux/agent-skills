@@ -1,9 +1,11 @@
 ---
 name: handle-a-model-rate-limit
 description: Absorb provider rate limits with retry timing, request controls, and observable backpressure. Use when the user needs a model integration to survive provider throttling.
-domain: llm-engineering
-tags: [rate-limit, backoff, resilience]
-triggers: ["handle llm rate limits", "llm retry after backoff", "llm rate limit resilience"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: rate-limit, backoff, resilience
+  triggers: handle llm rate limits; llm retry after backoff; llm rate limit resilience
 ---
 
 # Absorb provider rate limits with retry timing, request controls, and observable backpressure

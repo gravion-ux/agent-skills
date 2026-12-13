@@ -1,9 +1,11 @@
 ---
 name: write-a-technical-proposal
 description: Write a technical proposal that states the problem, the options and the recommendation. Use when the user wants to propose a technical course of action for approval.
-domain: technical-writing
-tags: [proposal, decision, technical]
-triggers: ["write a technical proposal", "propose a technical approach for approval", "engineering proposal document"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: proposal, decision, technical
+  triggers: write a technical proposal; propose a technical approach for approval; engineering proposal document
 ---
 
 # Write a technical proposal that states the problem, the options and the recommendation

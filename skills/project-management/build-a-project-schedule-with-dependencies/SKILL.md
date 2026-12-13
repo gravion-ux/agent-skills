@@ -1,9 +1,11 @@
 ---
 name: build-a-project-schedule-with-dependencies
 description: Build a dependency-aware schedule that exposes sequencing constraints, blockers, and milestone dates. Use when the user needs to sequence project tasks and expose external dependencies.
-domain: project-management
-tags: [schedule, dependencies, critical-path]
-triggers: ["dependency project schedule", "build a project schedule with dependencies", "sequence tasks with blockers"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: schedule, dependencies, critical-path
+  triggers: dependency project schedule; build a project schedule with dependencies; sequence tasks with blockers
 ---
 
 # Build a dependency-aware schedule that exposes sequencing constraints, blockers, and milestone dates

@@ -1,9 +1,11 @@
 ---
 name: write-a-thank-you-note-that-matters
 description: Write a thank-you that names the specific contribution rather than the good intention. Use when the user wants to thank a colleague in writing and have it land.
-domain: communication
-tags: [thanks, colleague, writing]
-triggers: ["write a thank you note that matters", "thank a colleague properly at work", "appreciation message for a colleague"]
+license: MIT
+metadata:
+  domain: communication
+  tags: thanks, colleague, writing
+  triggers: write a thank you note that matters; thank a colleague properly at work; appreciation message for a colleague
 ---
 
 # Write a thank-you that names the specific contribution rather than the good intention

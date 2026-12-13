@@ -1,9 +1,11 @@
 ---
 name: build-a-test-harness-for-multiple-environments
 description: Build a test harness that runs the same suite across local, CI, and staging environments. Use when the user wants one test suite to run unchanged in several environments.
-domain: testing-qa
-tags: [test-harness, environment-config, portability]
-triggers: ["test harness for multiple environments", "run the same test suite in several environments", "parameterise tests by environment"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-harness, environment-config, portability
+  triggers: test harness for multiple environments; run the same test suite in several environments; parameterise tests by environment
 ---
 
 # Build a test harness that runs the same suite across local, CI, and staging environments

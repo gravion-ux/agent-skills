@@ -1,9 +1,11 @@
 ---
 name: batch-generate-a-variant-set
 description: Batch-generate a controlled variant set and log the parameters for every resulting asset. Use when the user needs many reproducible still-image variants from a defined prompt and grid.
-domain: image-visual
-tags: [batch-generation, variant-testing, image-pipeline]
-triggers: ["batch generate an image variant set", "generate many prompt variants automatically", "run a controlled image variation batch"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: batch-generation, variant-testing, image-pipeline
+  triggers: batch generate an image variant set; generate many prompt variants automatically; run a controlled image variation batch
 ---
 
 # Batch-generate a controlled variant set and log the parameters for every resulting asset

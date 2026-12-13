@@ -1,9 +1,11 @@
 ---
 name: handle-a-missed-connection
 description: Handle a missed connection by rebooking quickly and protecting the rest of the journey. Use when the user has missed a flight, train or connecting transport.
-domain: travel-lifestyle
-tags: [disruption, rebooking, travel]
-triggers: ["handle a missed connection", "missed my flight what do I do now", "missed a train connection rebook"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: disruption, rebooking, travel
+  triggers: handle a missed connection; missed my flight what do I do now; missed a train connection rebook
 ---
 
 # Handle a missed connection by rebooking quickly and protecting the rest of the journey

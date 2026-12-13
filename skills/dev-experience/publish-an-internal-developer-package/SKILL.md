@@ -1,9 +1,11 @@
 ---
 name: publish-an-internal-developer-package
 description: Publish an internal package with discoverable metadata, versioning, and a reliable developer install path. Use when the user wants to distribute a reusable package to developers inside the organization.
-domain: dev-experience
-tags: [internal-package, package-publishing, developer-tooling]
-triggers: ["publish an internal developer package", "distribute a package to internal devs", "release a private team package"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: internal-package, package-publishing, developer-tooling
+  triggers: publish an internal developer package; distribute a package to internal devs; release a private team package
 ---
 
 # Publish an internal package with discoverable metadata, versioning, and a reliable developer install path

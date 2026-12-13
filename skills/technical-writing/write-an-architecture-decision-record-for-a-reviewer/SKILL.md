@@ -1,9 +1,11 @@
 ---
 name: write-an-architecture-decision-record-for-a-reviewer
 description: Write an ADR that captures the decision, its context and its consequences for good. Use when the user wants to record a significant technical decision.
-domain: technical-writing
-tags: [adr, decision, architecture]
-triggers: ["write an architecture decision record", "record why we chose this approach", "adr for a technical decision"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: adr, decision, architecture
+  triggers: write an architecture decision record; record why we chose this approach; adr for a technical decision
 ---
 
 # Write an ADR that captures the decision, its context and its consequences for good

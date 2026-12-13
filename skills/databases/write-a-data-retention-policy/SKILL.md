@@ -1,9 +1,11 @@
 ---
 name: write-a-data-retention-policy
 description: Write a database retention policy with legal, operational, and deletion safeguards. Use when the user needs to define how long database data must be kept and removed.
-domain: databases
-tags: [retention-policy, data-governance, deletion]
-triggers: ["write a data retention policy", "database retention schedule", "define data deletion policy"]
+license: MIT
+metadata:
+  domain: databases
+  tags: retention-policy, data-governance, deletion
+  triggers: write a data retention policy; database retention schedule; define data deletion policy
 ---
 
 # Write a database retention policy with legal, operational, and deletion safeguards

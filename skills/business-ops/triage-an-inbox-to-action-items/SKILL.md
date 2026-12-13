@@ -1,9 +1,11 @@
 ---
 name: triage-an-inbox-to-action-items
 description: Triage an inbox into owned, prioritized actions without losing the source context. Use when the user needs to convert a busy inbox into a clear action list.
-domain: business-ops
-tags: [inbox-triage, request-routing, task-capture]
-triggers: ["triage inbox action items", "turn inbox into action items", "route urgent inbox requests"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: inbox-triage, request-routing, task-capture
+  triggers: triage inbox action items; turn inbox into action items; route urgent inbox requests
 ---
 
 # Triage an inbox into owned, prioritized actions without losing the source context

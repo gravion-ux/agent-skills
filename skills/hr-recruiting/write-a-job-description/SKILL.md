@@ -1,9 +1,11 @@
 ---
 name: write-a-job-description
 description: Write a job description that states the outcomes, the work and the requirements clearly. Use when the user wants to open a role and needs a job description to publish.
-domain: hr-recruiting
-tags: [job-description, hiring, writing]
-triggers: ["write a job description", "job posting for a role I am hiring", "advert text for an open position"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: job-description, hiring, writing
+  triggers: write a job description; job posting for a role I am hiring; advert text for an open position
 ---
 
 # Write a job description that states the outcomes, the work and the requirements clearly

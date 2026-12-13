@@ -1,9 +1,11 @@
 ---
 name: design-an-agent-with-a-single-purpose
 description: Design an agent with one measurable purpose, a bounded toolset and an explicit stop condition. Use when the user wants to scope a new autonomous agent around one clear job.
-domain: ai-agents
-tags: [agent-design, scoping, autonomy]
-triggers: ["single-purpose agent", "design an agent for one job", "scope an autonomous agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: agent-design, scoping, autonomy
+  triggers: single-purpose agent; design an agent for one job; scope an autonomous agent
 ---
 
 # Design an agent with one measurable purpose, a bounded toolset and an explicit stop condition

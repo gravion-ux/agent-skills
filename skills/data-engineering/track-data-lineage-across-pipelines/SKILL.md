@@ -1,9 +1,11 @@
 ---
 name: track-data-lineage-across-pipelines
 description: Track where every column came from across the pipelines that transform it. Use when the user wants to know where a field in the warehouse originally came from.
-domain: data-engineering
-tags: [lineage, metadata, provenance]
-triggers: ["track data lineage across pipelines", "column level data lineage", "trace a field back to its source"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: lineage, metadata, provenance
+  triggers: track data lineage across pipelines; column level data lineage; trace a field back to its source
 ---
 
 # Track where every column came from across the pipelines that transform it

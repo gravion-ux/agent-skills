@@ -1,9 +1,11 @@
 ---
 name: adapt-a-lesson-for-remote-learning
 description: Adapt a lesson for remote delivery by changing the interaction, not just the setting. Use when the user has to teach an existing lesson plan to learners who are not in the room.
-domain: education
-tags: [remote, adaptation, lesson-plan]
-triggers: ["adapt a lesson for remote learning", "teach this plan online instead", "convert an in person lesson to remote"]
+license: MIT
+metadata:
+  domain: education
+  tags: remote, adaptation, lesson-plan
+  triggers: adapt a lesson for remote learning; teach this plan online instead; convert an in person lesson to remote
 ---
 
 # Adapt a lesson for remote delivery by changing the interaction, not just the setting

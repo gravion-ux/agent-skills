@@ -1,9 +1,11 @@
 ---
 name: write-a-lesson-plan
 description: Write a lesson plan with the objective, the activity timings and the materials listed. Use when the user needs to prepare a single session for a class or a group.
-domain: education
-tags: [lesson-plan, session, preparation]
-triggers: ["write a lesson plan", "prepare tomorrow's class session", "structure a single teaching session"]
+license: MIT
+metadata:
+  domain: education
+  tags: lesson-plan, session, preparation
+  triggers: write a lesson plan; prepare tomorrow's class session; structure a single teaching session
 ---
 
 # Write a lesson plan with the objective, the activity timings and the materials listed

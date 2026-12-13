@@ -1,9 +1,11 @@
 ---
 name: write-a-service-level-objective
 description: Write a measurable service level objective with a target, window, and accountable owner. Use when the user needs to set a reliability target for a service or API.
-domain: observability
-tags: [slo, reliability, error-budget]
-triggers: ["write a service level objective", "set an slo target", "service reliability objective"]
+license: MIT
+metadata:
+  domain: observability
+  tags: slo, reliability, error-budget
+  triggers: write a service level objective; set an slo target; service reliability objective
 ---
 
 # Write a measurable service level objective with a target, window, and accountable owner

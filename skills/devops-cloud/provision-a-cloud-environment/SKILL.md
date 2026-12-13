@@ -1,9 +1,11 @@
 ---
 name: provision-a-cloud-environment
 description: Provision a new cloud environment with the accounts, networks and guardrails it needs. Use when the user needs a new isolated environment created in a cloud account.
-domain: devops-cloud
-tags: [cloud-provisioning, environments, guardrails]
-triggers: ["provision a cloud environment", "set up a new cloud account", "create a cloud environment"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: cloud-provisioning, environments, guardrails
+  triggers: provision a cloud environment; set up a new cloud account; create a cloud environment
 ---
 
 # Provision a new cloud environment with the accounts, networks and guardrails it needs

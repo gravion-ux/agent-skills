@@ -1,9 +1,11 @@
 ---
 name: hunt-verify-and-report-a-bug-bounty-finding
 description: Run a complete bug bounty hunt on an authorised target — scope first, then testing from low to high severity, safe verification, duplicate checking, a replayable proof of concept and a submission-ready report, stopping whenever a step cannot be proven. Use when the user wants to hunt a bug bounty target end to end — finding, verifying, deduping and reporting real vulnerabilities without ever submitting an unproven claim.
-domain: security
-tags: [bug-bounty, end-to-end-hunt, verification, proof-of-concept]
-triggers: ["hunt a bug bounty target end to end", "find verify and report a bug bounty bug", "complete bug bounty hunt with poc and report"]
+license: MIT
+metadata:
+  domain: security
+  tags: bug-bounty, end-to-end-hunt, verification, proof-of-concept
+  triggers: hunt a bug bounty target end to end; find verify and report a bug bounty bug; complete bug bounty hunt with poc and report
 ---
 
 # Run a complete bug bounty hunt on an authorised target — scope first, then testing from low to high severity, safe verification, duplicate checking, a replayable proof of concept and a submission-ready report, stopping whenever a step cannot be proven

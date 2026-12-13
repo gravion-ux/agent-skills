@@ -1,9 +1,11 @@
 ---
 name: design-an-ai-companion-pet
 description: Design an AI companion pet for an agent or app, covering its personality core, mood and reaction system, appearance descriptor, bond progression and integration hooks. Use when the user wants a virtual pet or companion character that reacts, bonds and grows alongside an agent's work.
-domain: ai-agents
-tags: [companion, pet, character-design, personality]
-triggers: ["design an ai companion pet", "create a virtual pet for my agent", "ai pet with moods and reactions"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: companion, pet, character-design, personality
+  triggers: design an ai companion pet; create a virtual pet for my agent; ai pet with moods and reactions
 ---
 
 # Design an AI companion pet for an agent or app, covering its personality core, mood and reaction system, appearance descriptor, bond progression and integration hooks

@@ -1,9 +1,11 @@
 ---
 name: manage-cost-with-a-scheduled-scale-down
 description: Schedule off-hours scaling down and restore capacity at opening time with explicit cost limits. Use when the user wants predictable infrastructure savings without risking service availability.
-domain: devops-cloud
-tags: [cost-optimization, scheduling, auto-scaling, capacity]
-triggers: ["schedule a cloud scale down", "off hours capacity cost saving", "automated scale up schedule"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: cost-optimization, scheduling, auto-scaling, capacity
+  triggers: schedule a cloud scale down; off hours capacity cost saving; automated scale up schedule
 ---
 
 # Schedule off-hours scaling down and restore capacity at opening time with explicit cost limits

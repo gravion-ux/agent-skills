@@ -1,9 +1,11 @@
 ---
 name: use-property-based-testing-for-edge-cases
 description: Use property-based tests to explore edge cases and shrink any counterexample into a concrete regression. Use when the user wants broader edge-case coverage than example-only tests.
-domain: software-engineering
-tags: [property-testing, edge-cases, generators]
-triggers: ["property test edge cases", "generate and shrink counterexamples"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: property-testing, edge-cases, generators
+  triggers: property test edge cases; generate and shrink counterexamples
 ---
 
 # Use property-based tests to explore edge cases and shrink any counterexample into a concrete regression

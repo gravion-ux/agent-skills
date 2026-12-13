@@ -1,9 +1,11 @@
 ---
 name: prepare-a-training-attestation-list
 description: Prepare a training attestation list that tracks who completed what and who still owes it. Use when the user needs to run a compliance training and track the acknowledgements.
-domain: legal-compliance
-tags: [training, attestation, tracking]
-triggers: ["prepare a training attestation list", "track who completed compliance training", "policy acknowledgement records"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: training, attestation, tracking
+  triggers: prepare a training attestation list; track who completed compliance training; policy acknowledgement records
 ---
 
 # Prepare a training attestation list that tracks who completed what and who still owes it

@@ -1,9 +1,11 @@
 ---
 name: manage-a-classroom-routine
 description: Manage a classroom routine with a short signal that works the first time it is used. Use when the user wants a routine that keeps a class moving without constant correction.
-domain: education
-tags: [routine, classroom, management]
-triggers: ["manage a classroom routine", "how do I get my class to settle quickly", "attention signal for a lesson"]
+license: MIT
+metadata:
+  domain: education
+  tags: routine, classroom, management
+  triggers: manage a classroom routine; how do I get my class to settle quickly; attention signal for a lesson
 ---
 
 # Manage a classroom routine with a short signal that works the first time it is used

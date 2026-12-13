@@ -1,9 +1,11 @@
 ---
 name: design-a-supervisor-agent
 description: Design a supervisor that decomposes work, delegates it, and verifies each returned result. Use when the user needs one agent to coordinate and validate several worker agents.
-domain: ai-agents
-tags: [supervision, delegation, verification]
-triggers: ["supervisor agent design", "supervise worker agents", "coordinate agents with a supervisor"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: supervision, delegation, verification
+  triggers: supervisor agent design; supervise worker agents; coordinate agents with a supervisor
 ---
 
 # Design a supervisor that decomposes work, delegates it, and verifies each returned result

@@ -1,9 +1,11 @@
 ---
 name: manage-a-service-on-a-managed-cloud-platform
 description: Operate a service on a managed platform using its supported configuration surface. Use when the user wants to run a service on a managed cloud application platform.
-domain: devops-cloud
-tags: [managed-platform, paas, deployment]
-triggers: ["manage a service on a managed platform", "run a service on a cloud app platform", "paas deployment"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: managed-platform, paas, deployment
+  triggers: manage a service on a managed platform; run a service on a cloud app platform; paas deployment
 ---
 
 # Operate a service on a managed platform using its supported configuration surface

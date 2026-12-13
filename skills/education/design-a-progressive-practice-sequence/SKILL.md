@@ -1,9 +1,11 @@
 ---
 name: design-a-progressive-practice-sequence
 description: Design a practice sequence that moves from supported to independent in small steps. Use when the user wants an ordered set of practice tasks that builds a skill.
-domain: education
-tags: [progression, practice, sequence]
-triggers: ["design a progressive practice sequence", "build up from easy to independent tasks", "scaffolded practice order"]
+license: MIT
+metadata:
+  domain: education
+  tags: progression, practice, sequence
+  triggers: design a progressive practice sequence; build up from easy to independent tasks; scaffolded practice order
 ---
 
 # Design a practice sequence that moves from supported to independent in small steps

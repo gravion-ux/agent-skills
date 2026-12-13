@@ -1,9 +1,11 @@
 ---
 name: router-home-diy
 description: Route work in the Home maintenance and DIY domain to the right leaf skill. Use when a task clearly belongs to home-diy.
-domain: home-diy
-tags: [router, routing, home-diy]
-triggers: ["route a home-diy task", "which home-diy skill should I use"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: router, routing, home-diy
+  triggers: route a home-diy task; which home-diy skill should I use
 ---
 
 # Home maintenance and DIY router

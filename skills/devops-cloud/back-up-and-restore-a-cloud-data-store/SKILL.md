@@ -1,9 +1,11 @@
 ---
 name: back-up-and-restore-a-cloud-data-store
 description: Back up a managed cloud data store and restore it into an isolated instance with verified data. Use when the user wants a protected backup and a proven restore for a managed cloud datastore.
-domain: devops-cloud
-tags: [backup, restore, database, data-protection]
-triggers: ["cloud datastore backup and restore", "restore a managed database snapshot", "validate a database backup"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: backup, restore, database, data-protection
+  triggers: cloud datastore backup and restore; restore a managed database snapshot; validate a database backup
 ---
 
 # Back up a managed cloud data store and restore it into an isolated instance with verified data

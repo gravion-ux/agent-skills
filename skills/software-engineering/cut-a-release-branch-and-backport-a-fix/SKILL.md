@@ -1,9 +1,11 @@
 ---
 name: cut-a-release-branch-and-backport-a-fix
 description: Cut a supported release branch and backport a verified fix without introducing unrelated changes. Use when the user needs a fix backported to a maintained release line.
-domain: software-engineering
-tags: [release-branches, backports, versioning]
-triggers: ["cut a release branch and backport", "backport a fix to a release line"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: release-branches, backports, versioning
+  triggers: cut a release branch and backport; backport a fix to a release line
 ---
 
 # Cut a supported release branch and backport a verified fix without introducing unrelated changes

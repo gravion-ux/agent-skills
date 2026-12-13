@@ -1,9 +1,11 @@
 ---
 name: coordinate-two-teams-on-one-delivery
 description: Coordinate two teams on one delivery through a shared interface, explicit handoffs, and joint verification. Use when the user needs two teams to deliver one coordinated outcome without ownership gaps.
-domain: project-management
-tags: [cross-team, handoff, integration]
-triggers: ["coordinate two teams on one delivery", "joint delivery coordination", "align two teams on a delivery"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: cross-team, handoff, integration
+  triggers: coordinate two teams on one delivery; joint delivery coordination; align two teams on a delivery
 ---
 
 # Coordinate two teams on one delivery through a shared interface, explicit handoffs, and joint verification

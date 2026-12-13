@@ -1,9 +1,11 @@
 ---
 name: write-a-regression-test-for-prompt-changes
 description: Create a repeatable regression gate that compares prompt versions on fixed quality, cost, and latency checks. Use when the user wants to prevent a prompt change from degrading production behavior.
-domain: llm-engineering
-tags: [prompt-regression, evaluation, release-gate]
-triggers: ["llm prompt regression test", "regression test an llm prompt", "llm prompt release gate"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: prompt-regression, evaluation, release-gate
+  triggers: llm prompt regression test; regression test an llm prompt; llm prompt release gate
 ---
 
 # Create a repeatable regression gate that compares prompt versions on fixed quality, cost, and latency checks

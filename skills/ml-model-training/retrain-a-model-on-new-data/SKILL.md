@@ -1,9 +1,11 @@
 ---
 name: retrain-a-model-on-new-data
 description: Retrain a production model on fresh data and promote it only after acceptance checks. Use when the user needs to refresh a deployed model with newly collected data.
-domain: ml-model-training
-tags: [model-retraining, production-ml, deployment]
-triggers: ["retrain model on new data", "schedule model retraining", "refresh production model"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: model-retraining, production-ml, deployment
+  triggers: retrain model on new data; schedule model retraining; refresh production model
 ---
 
 # Retrain a production model on fresh data and promote it only after acceptance checks

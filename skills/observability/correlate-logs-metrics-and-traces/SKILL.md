@@ -1,9 +1,11 @@
 ---
 name: correlate-logs-metrics-and-traces
 description: Correlate logs, metrics, and traces into one incident timeline for a failing request. Use when the user needs to connect multiple telemetry types for one incident.
-domain: observability
-tags: [correlation, tracing, incident-analysis]
-triggers: ["correlate logs metrics and traces", "join telemetry for an incident", "match a trace to logs and metrics"]
+license: MIT
+metadata:
+  domain: observability
+  tags: correlation, tracing, incident-analysis
+  triggers: correlate logs metrics and traces; join telemetry for an incident; match a trace to logs and metrics
 ---
 
 # Correlate logs, metrics, and traces into one incident timeline for a failing request

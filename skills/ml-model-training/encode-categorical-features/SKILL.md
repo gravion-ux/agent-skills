@@ -1,9 +1,11 @@
 ---
 name: encode-categorical-features
 description: Convert categorical fields into model-ready representations while preserving unknown-category behavior. Use when the user needs to turn categorical fields into model-ready features.
-domain: ml-model-training
-tags: [categorical-encoding, feature-engineering, data-preparation]
-triggers: ["encode categorical features", "categorical feature encoding", "handle unknown categories in ml"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: categorical-encoding, feature-engineering, data-preparation
+  triggers: encode categorical features; categorical feature encoding; handle unknown categories in ml
 ---
 
 # Convert categorical fields into model-ready representations while preserving unknown-category behavior

@@ -1,9 +1,11 @@
 ---
 name: render-a-table-with-sorting-and-pagination
 description: Render a data table with sortable columns, paginated rows, and clear empty and loading states. Use when the user wants a results table that sorts and pages through row data.
-domain: web-development
-tags: [data-table, sorting, pagination]
-triggers: ["sortable paginated table", "table with sorting and pagination", "add pagination to a data table"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: data-table, sorting, pagination
+  triggers: sortable paginated table; table with sorting and pagination; add pagination to a data table
 ---
 
 # Render a data table with sortable columns, paginated rows, and clear empty and loading states

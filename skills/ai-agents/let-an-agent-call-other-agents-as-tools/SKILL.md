@@ -1,9 +1,11 @@
 ---
 name: let-an-agent-call-other-agents-as-tools
 description: Expose specialist agents as typed tools that another agent can invoke under controlled permissions. Use when the user wants an agent to delegate work through callable subagent tools.
-domain: ai-agents
-tags: [subagents, tool-calling, delegation]
-triggers: ["call other agents as tools", "invoke subagents from an agent", "expose agents as callable tools"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: subagents, tool-calling, delegation
+  triggers: call other agents as tools; invoke subagents from an agent; expose agents as callable tools
 ---
 
 # Expose specialist agents as typed tools that another agent can invoke under controlled permissions

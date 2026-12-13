@@ -1,9 +1,11 @@
 ---
 name: replace-magic-numbers-with-named-constants
 description: Replace unexplained numeric literals with named constants that reveal their domain meaning. Use when the user wants unexplained numeric literals replaced with readable named constants.
-domain: code-quality
-tags: [constants, readability, maintainability, code-quality]
-triggers: ["replace magic numbers", "named numeric constants", "extract numeric literals"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: constants, readability, maintainability, code-quality
+  triggers: replace magic numbers; named numeric constants; extract numeric literals
 ---
 
 # Replace unexplained numeric literals with named constants that reveal their domain meaning

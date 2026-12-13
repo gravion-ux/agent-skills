@@ -1,9 +1,11 @@
 ---
 name: run-a-project-status-review
 description: Run a project status review grounded in delivered work, current dependencies, and next decisions. Use when the user needs to assess project health and coordinate decisions across contributors.
-domain: project-management
-tags: [status-review, project-health, blockers]
-triggers: ["project status review", "run a project status meeting", "review project health"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: status-review, project-health, blockers
+  triggers: project status review; run a project status meeting; review project health
 ---
 
 # Run a project status review grounded in delivered work, current dependencies, and next decisions

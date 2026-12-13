@@ -1,9 +1,11 @@
 ---
 name: build-a-pivot-table-for-a-question
 description: Build a pivot table that answers a specific question with clear rows, measures, and filters. Use when the user needs a pivot table organised around a specific analytical question.
-domain: data-analysis
-tags: [pivot-table, aggregation, tabulation]
-triggers: ["pivot table for a question", "build pivot table", "summarize data in pivot rows"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: pivot-table, aggregation, tabulation
+  triggers: pivot table for a question; build pivot table; summarize data in pivot rows
 ---
 
 # Build a pivot table that answers a specific question with clear rows, measures, and filters

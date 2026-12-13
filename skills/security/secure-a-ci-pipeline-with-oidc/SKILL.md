@@ -1,9 +1,11 @@
 ---
 name: secure-a-ci-pipeline-with-oidc
 description: Replace a long-lived pipeline credential with a short-lived OIDC federation token. Use when the user wants the build system to reach cloud resources without a stored access key.
-domain: security
-tags: [oidc, ci, identity]
-triggers: ["secure a ci pipeline with oidc", "use workload identity federation in ci", "remove static cloud keys from a pipeline"]
+license: MIT
+metadata:
+  domain: security
+  tags: oidc, ci, identity
+  triggers: secure a ci pipeline with oidc; use workload identity federation in ci; remove static cloud keys from a pipeline
 ---
 
 # Replace a long-lived pipeline credential with a short-lived OIDC federation token

@@ -1,9 +1,11 @@
 ---
 name: write-a-reusable-skill
 description: Write a reusable skill that captures one repeated task with clear inputs and outputs. Use when the user wants to turn a repeated manual task into a skill other agents can run.
-domain: agent-tooling-meta
-tags: [skill, authoring, reuse]
-triggers: ["write a reusable skill", "turn this repeated task into a skill", "capture this workflow as a skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: skill, authoring, reuse
+  triggers: write a reusable skill; turn this repeated task into a skill; capture this workflow as a skill
 ---
 
 # Write a reusable skill that captures one repeated task with clear inputs and outputs

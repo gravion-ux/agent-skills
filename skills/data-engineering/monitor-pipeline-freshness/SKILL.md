@@ -1,9 +1,11 @@
 ---
 name: monitor-pipeline-freshness
 description: Monitor pipeline freshness so stale output is detected before anyone depends on it. Use when the user wants to know whether a pipeline is producing fresh data on time.
-domain: data-engineering
-tags: [freshness, monitoring, sla]
-triggers: ["monitor pipeline freshness", "detect stale warehouse data", "track how old the latest data is"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: freshness, monitoring, sla
+  triggers: monitor pipeline freshness; detect stale warehouse data; track how old the latest data is
 ---
 
 # Monitor pipeline freshness so stale output is detected before anyone depends on it

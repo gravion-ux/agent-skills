@@ -1,9 +1,11 @@
 ---
 name: structure-a-long-document
 description: Structure a long document so the reader can find the part they need without reading it all. Use when the user has a lot of material and needs it organised into a usable document.
-domain: technical-writing
-tags: [structure, organisation, long-form]
-triggers: ["structure a long document", "organise all this material", "table of contents and section order"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: structure, organisation, long-form
+  triggers: structure a long document; organise all this material; table of contents and section order
 ---
 
 # Structure a long document so the reader can find the part they need without reading it all

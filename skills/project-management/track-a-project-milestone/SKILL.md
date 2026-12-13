@@ -1,9 +1,11 @@
 ---
 name: track-a-project-milestone
 description: Track a project milestone against committed deliverables, blockers, and recovery actions. Use when the user needs to assess whether a specific project milestone is on track.
-domain: project-management
-tags: [milestone, tracking, delivery-evidence]
-triggers: ["track a project milestone", "check milestone delivery status", "milestone progress review"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: milestone, tracking, delivery-evidence
+  triggers: track a project milestone; check milestone delivery status; milestone progress review
 ---
 
 # Track a project milestone against committed deliverables, blockers, and recovery actions

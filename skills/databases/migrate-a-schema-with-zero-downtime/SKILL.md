@@ -1,9 +1,11 @@
 ---
 name: migrate-a-schema-with-zero-downtime
 description: Migrate a database schema without downtime using expand, backfill, and contract phases. Use when the user needs to change a live table while applications remain available.
-domain: databases
-tags: [schema-migration, zero-downtime, deployment]
-triggers: ["migrate schema with zero downtime", "zero downtime database migration", "expand backfill contract migration"]
+license: MIT
+metadata:
+  domain: databases
+  tags: schema-migration, zero-downtime, deployment
+  triggers: migrate schema with zero downtime; zero downtime database migration; expand backfill contract migration
 ---
 
 # Migrate a database schema without downtime using expand, backfill, and contract phases

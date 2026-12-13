@@ -1,9 +1,11 @@
 ---
 name: manage-encryption-keys
 description: Manage encryption keys with controlled rotation, separation of duties, and recoverability. Use when the user needs an encryption key lifecycle designed for production use.
-domain: security
-tags: [key-management, encryption, cryptography]
-triggers: ["manage encryption keys", "rotate a data encryption key safely", "design a production key lifecycle"]
+license: MIT
+metadata:
+  domain: security
+  tags: key-management, encryption, cryptography
+  triggers: manage encryption keys; rotate a data encryption key safely; design a production key lifecycle
 ---
 
 # Manage encryption keys with controlled rotation, separation of duties, and recoverability

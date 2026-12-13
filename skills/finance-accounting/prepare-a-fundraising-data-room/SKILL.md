@@ -1,9 +1,11 @@
 ---
 name: prepare-a-fundraising-data-room
 description: Prepare a fundraising data room with an index, clean figures and the source records behind them. Use when the user is preparing documents for investors, lenders or due diligence.
-domain: finance-accounting
-tags: [data-room, due-diligence, preparation]
-triggers: ["prepare a fundraising data room", "due diligence document index", "investor data room setup"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: data-room, due-diligence, preparation
+  triggers: prepare a fundraising data room; due diligence document index; investor data room setup
 ---
 
 # Prepare a fundraising data room with an index, clean figures and the source records behind them

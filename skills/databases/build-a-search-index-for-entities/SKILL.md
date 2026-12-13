@@ -1,9 +1,11 @@
 ---
 name: build-a-search-index-for-entities
 description: Build a searchable entity index with deliberate tokenization, ranking, and freshness rules. Use when the user needs fast text search over application entities.
-domain: databases
-tags: [search-index, text-search, relevance]
-triggers: ["build a search index for entities", "index entities for search", "create an entity search index"]
+license: MIT
+metadata:
+  domain: databases
+  tags: search-index, text-search, relevance
+  triggers: build a search index for entities; index entities for search; create an entity search index
 ---
 
 # Build a searchable entity index with deliberate tokenization, ranking, and freshness rules

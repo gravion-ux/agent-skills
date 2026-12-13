@@ -1,9 +1,11 @@
 ---
 name: set-up-a-service-mesh-sidecar
 description: Deploy a service-mesh sidecar with scoped traffic policy and verified service discovery. Use when the user needs a workload connected to a service mesh for routing, telemetry, or policy.
-domain: networking
-tags: [service-mesh, sidecar, traffic-policy, deployment]
-triggers: ["set up a service mesh sidecar", "inject the sidecar proxy into this workload", "add this service to our service mesh"]
+license: MIT
+metadata:
+  domain: networking
+  tags: service-mesh, sidecar, traffic-policy, deployment
+  triggers: set up a service mesh sidecar; inject the sidecar proxy into this workload; add this service to our service mesh
 ---
 
 # Deploy a service-mesh sidecar with scoped traffic policy and verified service discovery

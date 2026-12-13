@@ -1,9 +1,11 @@
 ---
 name: sync-offline-changes-when-reconnecting
 description: Synchronize queued offline changes after reconnection using conflict rules and retry limits. Use when the user needs queued device changes to synchronize after connectivity returns.
-domain: mobile-desktop
-tags: [offline-sync, conflict-resolution, reconnection]
-triggers: ["offline change sync", "sync device changes after reconnecting", "resolve offline sync conflicts"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: offline-sync, conflict-resolution, reconnection
+  triggers: offline change sync; sync device changes after reconnecting; resolve offline sync conflicts
 ---
 
 # Synchronize queued offline changes after reconnection using conflict rules and retry limits

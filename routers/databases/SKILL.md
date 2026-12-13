@@ -1,9 +1,11 @@
 ---
 name: router-databases
 description: Route work in the Databases domain to the right leaf skill. Use when a task clearly belongs to databases.
-domain: databases
-tags: [router, routing, databases]
-triggers: ["route a databases task", "which databases skill should I use"]
+license: MIT
+metadata:
+  domain: databases
+  tags: router, routing, databases
+  triggers: route a databases task; which databases skill should I use
 ---
 
 # Databases router

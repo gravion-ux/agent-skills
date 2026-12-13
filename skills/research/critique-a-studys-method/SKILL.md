@@ -1,9 +1,11 @@
 ---
 name: critique-a-studys-method
 description: Critique a study's method by testing fit, validity, and causal inference. Use when the user needs an evidence-based appraisal of a research study's methodology.
-domain: research
-tags: [method-critique, study-validity, causal-inference]
-triggers: ["critique a study method", "evaluate a study's research method"]
+license: MIT
+metadata:
+  domain: research
+  tags: method-critique, study-validity, causal-inference
+  triggers: critique a study method; evaluate a study's research method
 ---
 
 # Critique a study's method by testing fit, validity, and causal inference

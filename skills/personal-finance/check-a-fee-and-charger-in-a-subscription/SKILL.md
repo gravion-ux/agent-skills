@@ -1,9 +1,11 @@
 ---
 name: check-a-fee-and-charger-in-a-subscription
 description: Check a subscription for hidden fees, price rises and charges that no longer apply. Use when the user wants to audit a subscription before deciding to keep it.
-domain: personal-finance
-tags: [subscription, fees, audit]
-triggers: ["check a subscription for hidden fees", "audit my subscription charges", "has this subscription price gone up"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: subscription, fees, audit
+  triggers: check a subscription for hidden fees; audit my subscription charges; has this subscription price gone up
 ---
 
 # Check a subscription for hidden fees, price rises and charges that no longer apply

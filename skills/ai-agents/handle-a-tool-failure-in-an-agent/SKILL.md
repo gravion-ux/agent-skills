@@ -1,9 +1,11 @@
 ---
 name: handle-a-tool-failure-in-an-agent
 description: Handle an agent tool failure by classifying the error, retrying only safe causes and preserving the trace. Use when the user needs an agent to respond correctly when one of its tools fails.
-domain: ai-agents
-tags: [error-handling, tool-failure, resilience]
-triggers: ["handle a tool failure in an agent", "recover from a failed agent tool", "agent tool error handling"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: error-handling, tool-failure, resilience
+  triggers: handle a tool failure in an agent; recover from a failed agent tool; agent tool error handling
 ---
 
 # Handle an agent tool failure by classifying the error, retrying only safe causes and preserving the trace

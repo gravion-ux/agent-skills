@@ -1,9 +1,11 @@
 ---
 name: write-a-comparison-table-of-options
 description: Compare options in a table using shared criteria, evidence, and explicit trade-offs. Use when the user wants readers to compare product plans, tools, methods, or configuration choices.
-domain: documentation
-tags: [comparison, options, decision-support]
-triggers: ["product comparison table", "compare product options in a table", "options comparison matrix"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: comparison, options, decision-support
+  triggers: product comparison table; compare product options in a table; options comparison matrix
 ---
 
 # Compare options in a table using shared criteria, evidence, and explicit trade-offs

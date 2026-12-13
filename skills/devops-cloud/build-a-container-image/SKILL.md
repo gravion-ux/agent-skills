@@ -1,9 +1,11 @@
 ---
 name: build-a-container-image
 description: Build a reproducible container image that runs the same in every environment. Use when the user wants to package a service as a container image for deployment.
-domain: devops-cloud
-tags: [container, image-build, reproducibility]
-triggers: ["build a container image", "package the service as a container", "container image build"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: container, image-build, reproducibility
+  triggers: build a container image; package the service as a container; container image build
 ---
 
 # Build a reproducible container image that runs the same in every environment

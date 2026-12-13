@@ -1,9 +1,11 @@
 ---
 name: write-an-offer-letter
 description: Write an offer letter that states the terms plainly and protects both sides. Use when the user has agreed a package and needs to put the offer in writing.
-domain: hr-recruiting
-tags: [offer-letter, contracts, hiring]
-triggers: ["write an offer letter", "put the job offer in writing", "formal offer document for a new hire"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: offer-letter, contracts, hiring
+  triggers: write an offer letter; put the job offer in writing; formal offer document for a new hire
 ---
 
 # Write an offer letter that states the terms plainly and protects both sides

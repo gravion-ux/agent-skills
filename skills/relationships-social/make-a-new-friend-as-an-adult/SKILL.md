@@ -1,9 +1,11 @@
 ---
 name: make-a-new-friend-as-an-adult
 description: Make a new friend as an adult through repeated low-pressure contact. Use when the user wants to build a new friendship and is unsure how to start as an adult.
-domain: relationships-social
-tags: [friendship, networking, confidence]
-triggers: ["make a new friend as an adult", "how to meet people as an adult", "start a new friendship later in life"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: friendship, networking, confidence
+  triggers: make a new friend as an adult; how to meet people as an adult; start a new friendship later in life
 ---
 
 # Make a new friend as an adult through repeated low-pressure contact

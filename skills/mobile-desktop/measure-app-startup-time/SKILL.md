@@ -1,9 +1,11 @@
 ---
 name: measure-app-startup-time
 description: Measure app startup timing from process launch to the first usable interactive screen. Use when the user needs to diagnose slow startup on a mobile or desktop app.
-domain: mobile-desktop
-tags: [startup-performance, profiling, launch-time]
-triggers: ["app startup time", "measure mobile app launch", "profile desktop startup delay"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: startup-performance, profiling, launch-time
+  triggers: app startup time; measure mobile app launch; profile desktop startup delay
 ---
 
 # Measure app startup timing from process launch to the first usable interactive screen

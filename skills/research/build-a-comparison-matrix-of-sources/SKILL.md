@@ -1,9 +1,11 @@
 ---
 name: build-a-comparison-matrix-of-sources
 description: Build a comparison matrix that contrasts sources on aligned dimensions and evidence quality. Use when the user needs to compare several research sources under consistent criteria.
-domain: research
-tags: [comparison-matrix, source-analysis, evidence-quality]
-triggers: ["source comparison matrix", "compare research sources in a matrix"]
+license: MIT
+metadata:
+  domain: research
+  tags: comparison-matrix, source-analysis, evidence-quality
+  triggers: source comparison matrix; compare research sources in a matrix
 ---
 
 # Build a comparison matrix that contrasts sources on aligned dimensions and evidence quality

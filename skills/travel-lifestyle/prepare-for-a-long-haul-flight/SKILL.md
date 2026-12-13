@@ -1,9 +1,11 @@
 ---
 name: prepare-for-a-long-haul-flight
 description: Prepare for a long-haul flight so the journey is manageable rather than punishing. Use when the user has a flight of several hours or more ahead of them.
-domain: travel-lifestyle
-tags: [long-haul, flight, comfort]
-triggers: ["prepare for a long haul flight", "how to survive a many hour flight", "long flight comfort and jet lag plan"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: long-haul, flight, comfort
+  triggers: prepare for a long haul flight; how to survive a many hour flight; long flight comfort and jet lag plan
 ---
 
 # Prepare for a long-haul flight so the journey is manageable rather than punishing

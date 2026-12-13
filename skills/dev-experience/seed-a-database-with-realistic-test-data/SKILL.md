@@ -1,9 +1,11 @@
 ---
 name: seed-a-database-with-realistic-test-data
 description: Seed a disposable database with realistic, deterministic fixtures that exercise common application paths. Use when the user needs repeatable test data for local development or automated checks.
-domain: dev-experience
-tags: [test-data, database-seeding, fixtures]
-triggers: ["seed database with realistic test data", "create deterministic database fixtures", "load realistic local test data"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: test-data, database-seeding, fixtures
+  triggers: seed database with realistic test data; create deterministic database fixtures; load realistic local test data
 ---
 
 # Seed a disposable database with realistic, deterministic fixtures that exercise common application paths

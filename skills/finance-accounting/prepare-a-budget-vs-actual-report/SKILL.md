@@ -1,9 +1,11 @@
 ---
 name: prepare-a-budget-vs-actual-report
 description: Prepare a budget versus actual report that highlights the variances worth acting on. Use when the user wants a report comparing the budget with the actual results.
-domain: finance-accounting
-tags: [budget, variance, reporting]
-triggers: ["budget versus actual report", "compare spend to budget with reasons", "monthly budget variance analysis"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: budget, variance, reporting
+  triggers: budget versus actual report; compare spend to budget with reasons; monthly budget variance analysis
 ---
 
 # Prepare a budget versus actual report that highlights the variances worth acting on

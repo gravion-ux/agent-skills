@@ -1,9 +1,11 @@
 ---
 name: decide-what-not-to-do
 description: Weed a task list by naming what is deliberately dropped, deferred or refused this week. Use when the user feels overloaded and needs to choose which commitments to drop.
-domain: productivity
-tags: [scoping, decluttering, prioritisation]
-triggers: ["decide what not to do", "what should I drop this week", "cut my task list down"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: scoping, decluttering, prioritisation
+  triggers: decide what not to do; what should I drop this week; cut my task list down
 ---
 
 # Weed a task list by naming what is deliberately dropped, deferred or refused this week

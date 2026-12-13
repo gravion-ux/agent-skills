@@ -1,9 +1,11 @@
 ---
 name: evaluate-a-classifier-with-a-confusion-matrix
 description: Diagnose classifier errors with a class-labelled confusion matrix. Use when the user needs to diagnose classifier errors by class.
-domain: ml-model-training
-tags: [confusion-matrix, classification, model-evaluation]
-triggers: ["evaluate classifier with confusion matrix", "classifier confusion matrix", "inspect classification error cells"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: confusion-matrix, classification, model-evaluation
+  triggers: evaluate classifier with confusion matrix; classifier confusion matrix; inspect classification error cells
 ---
 
 # Diagnose classifier errors with a class-labelled confusion matrix

@@ -1,9 +1,11 @@
 ---
 name: run-a-chief-verifier-multi-agent-task
 description: Run a multi-agent task where a chief agent decomposes the work, assigns specialist subagents and accepts an output only after verifying it against evidence. Use when the user wants a large task split across several agents with one accountable chief checking every result before it is used.
-domain: ai-agents
-tags: [multi-agent, orchestration, verification, delegation]
-triggers: ["run a multi agent task with a chief verifier", "coordinate subagents and verify their work", "chief agent delegating to specialist agents"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: multi-agent, orchestration, verification, delegation
+  triggers: run a multi agent task with a chief verifier; coordinate subagents and verify their work; chief agent delegating to specialist agents
 ---
 
 # Run a multi-agent task where a chief agent decomposes the work, assigns specialist subagents and accepts an output only after verifying it against evidence

@@ -1,9 +1,11 @@
 ---
 name: write-a-technical-abstract
 description: Write an abstract that states the problem, the method, the result and the significance. Use when the user needs a short summary of a technical piece of work.
-domain: technical-writing
-tags: [abstract, summary, academic]
-triggers: ["write a technical abstract", "short summary of my paper", "abstract for a technical report"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: abstract, summary, academic
+  triggers: write a technical abstract; short summary of my paper; abstract for a technical report
 ---
 
 # Write an abstract that states the problem, the method, the result and the significance

@@ -1,9 +1,11 @@
 ---
 name: package-an-app-for-the-store
 description: Prepare an app package with release metadata, icons, privacy declarations, and signed artifacts. Use when the user needs to prepare a mobile or desktop application for store submission.
-domain: mobile-desktop
-tags: [store-packaging, release-build, publishing]
-triggers: ["package an app for the store", "prepare a mobile store package", "validate a desktop release package"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: store-packaging, release-build, publishing
+  triggers: package an app for the store; prepare a mobile store package; validate a desktop release package
 ---
 
 # Prepare an app package with release metadata, icons, privacy declarations, and signed artifacts

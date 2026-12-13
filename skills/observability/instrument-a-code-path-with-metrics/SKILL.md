@@ -1,9 +1,11 @@
 ---
 name: instrument-a-code-path-with-metrics
 description: Add counters, histograms, and gauges to a code path without unbounded metric labels. Use when the user needs visibility into how often and how slowly a code path runs.
-domain: observability
-tags: [metrics, instrumentation, cardinality]
-triggers: ["instrument a code path with metrics", "add metrics to a handler", "counter and histogram instrumentation"]
+license: MIT
+metadata:
+  domain: observability
+  tags: metrics, instrumentation, cardinality
+  triggers: instrument a code path with metrics; add metrics to a handler; counter and histogram instrumentation
 ---
 
 # Add counters, histograms, and gauges to a code path without unbounded metric labels

@@ -1,9 +1,11 @@
 ---
 name: migrate-code-to-a-new-language-version
 description: Upgrade code to a new language version while preserving compatibility and controlling migration risk. Use when the user wants to migrate a repository to a newer language version.
-domain: software-engineering
-tags: [language-version, compatibility, migration]
-triggers: ["migrate to a new language version", "upgrade code for a new language release"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: language-version, compatibility, migration
+  triggers: migrate to a new language version; upgrade code for a new language release
 ---
 
 # Upgrade code to a new language version while preserving compatibility and controlling migration risk

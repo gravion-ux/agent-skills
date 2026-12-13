@@ -1,9 +1,11 @@
 ---
 name: review-a-diff-for-correctness
 description: Review a code diff for correctness while keeping behavior unchanged and tests passing. Use when the user wants a code diff reviewed for correctness before it is merged.
-domain: code-quality
-tags: [diff-review, correctness, code-quality, tests]
-triggers: ["diff correctness review", "review code diff for correctness", "correctness review of a diff"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: diff-review, correctness, code-quality, tests
+  triggers: diff correctness review; review code diff for correctness; correctness review of a diff
 ---
 
 # Review a code diff for correctness while keeping behavior unchanged and tests passing

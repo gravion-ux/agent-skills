@@ -1,9 +1,11 @@
 ---
 name: cut-a-hotfix-release
 description: Cut a hotfix that resolves a critical defect with a focused diff, regression test, and rollback path. Use when the user needs a critical production defect fixed for immediate release.
-domain: software-engineering
-tags: [hotfixes, production-defects, regression-testing]
-triggers: ["cut a production hotfix", "release a critical defect patch"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: hotfixes, production-defects, regression-testing
+  triggers: cut a production hotfix; release a critical defect patch
 ---
 
 # Cut a hotfix that resolves a critical defect with a focused diff, regression test, and rollback path

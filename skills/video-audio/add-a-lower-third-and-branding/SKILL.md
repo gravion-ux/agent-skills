@@ -1,9 +1,11 @@
 ---
 name: add-a-lower-third-and-branding
 description: Add a lower third and branding that identify the speaker without covering the content. Use when the user wants titles, names and marks placed on a finished video.
-domain: video-audio
-tags: [lower-third, branding, titles]
-triggers: ["add a lower third and branding", "put a name title on a video", "place a brand mark on footage"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: lower-third, branding, titles
+  triggers: add a lower third and branding; put a name title on a video; place a brand mark on footage
 ---
 
 # Add a lower third and branding that identify the speaker without covering the content

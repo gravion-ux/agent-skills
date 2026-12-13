@@ -1,9 +1,11 @@
 ---
 name: router-data-engineering
 description: Route work in the Data engineering domain to the right leaf skill. Use when a task clearly belongs to data-engineering.
-domain: data-engineering
-tags: [router, routing, data-engineering]
-triggers: ["route a data-engineering task", "which data-engineering skill should I use"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: router, routing, data-engineering
+  triggers: route a data-engineering task; which data-engineering skill should I use
 ---
 
 # Data engineering router

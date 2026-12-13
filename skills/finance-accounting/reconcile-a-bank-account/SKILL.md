@@ -1,9 +1,11 @@
 ---
 name: reconcile-a-bank-account
 description: Reconcile a bank account by matching every statement line to a ledger entry. Use when the user wants to reconcile a bank account against the ledger and find the differences.
-domain: finance-accounting
-tags: [reconciliation, banking, ledger]
-triggers: ["reconcile a bank account", "match my bank statement to the ledger", "bank reconciliation differences"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: reconciliation, banking, ledger
+  triggers: reconcile a bank account; match my bank statement to the ledger; bank reconciliation differences
 ---
 
 # Reconcile a bank account by matching every statement line to a ledger entry

@@ -1,9 +1,11 @@
 ---
 name: design-an-agent-trigger-from-a-webhook
 description: Design a webhook trigger that authenticates, deduplicates, and safely routes events into agent work. Use when the user wants external webhook events to start an authorized agent workflow.
-domain: ai-agents
-tags: [webhooks, event-routing, authentication]
-triggers: ["agent webhook trigger", "start an agent from a webhook", "route webhook events to agents"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: webhooks, event-routing, authentication
+  triggers: agent webhook trigger; start an agent from a webhook; route webhook events to agents
 ---
 
 # Design a webhook trigger that authenticates, deduplicates, and safely routes events into agent work

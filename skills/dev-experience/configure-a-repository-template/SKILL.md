@@ -1,9 +1,11 @@
 ---
 name: configure-a-repository-template
 description: Configure a repository template that standardizes structure, automation, and documentation for new projects. Use when the user wants a reusable baseline for newly created repositories.
-domain: dev-experience
-tags: [repository-template, scaffolding, standards]
-triggers: ["configure a repository template", "create a standard repo template", "standardize new repository layout"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: repository-template, scaffolding, standards
+  triggers: configure a repository template; create a standard repo template; standardize new repository layout
 ---
 
 # Configure a repository template that standardizes structure, automation, and documentation for new projects

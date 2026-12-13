@@ -1,9 +1,11 @@
 ---
 name: run-an-offline-evaluation-suite
 description: Run a fixed offline evaluation suite and report quality, latency, cost, and failure changes. Use when the user wants to verify a prompt or model change against a stable evaluation set.
-domain: llm-engineering
-tags: [evaluation, regression, metrics, llm]
-triggers: ["run offline evaluation suite", "evaluate llm changes offline", "llm regression evaluation"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: evaluation, regression, metrics, llm
+  triggers: run offline evaluation suite; evaluate llm changes offline; llm regression evaluation
 ---
 
 # Run a fixed offline evaluation suite and report quality, latency, cost, and failure changes

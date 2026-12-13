@@ -1,9 +1,11 @@
 ---
 name: migrate-a-workload-to-a-managed-service
 description: Move a self-managed workload onto a managed service with a tested rollback. Use when the user wants to replace a self-run service with a managed cloud equivalent.
-domain: devops-cloud
-tags: [migration, managed-service, cutover]
-triggers: ["migrate a workload to a managed service", "replace self hosted with managed", "managed service migration"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: migration, managed-service, cutover
+  triggers: migrate a workload to a managed service; replace self hosted with managed; managed service migration
 ---
 
 # Move a self-managed workload onto a managed service with a tested rollback

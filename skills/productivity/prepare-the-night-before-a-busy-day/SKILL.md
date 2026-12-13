@@ -1,9 +1,11 @@
 ---
 name: prepare-the-night-before-a-busy-day
 description: Prepare tomorrow's first tasks, materials and schedule the evening before. Use when the user wants a busy next day to start calmly and on time.
-domain: productivity
-tags: [morning-prep, evening-routine, planning]
-triggers: ["prepare the night before a busy day", "set up tomorrow evening", "prep for tomorrow morning"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: morning-prep, evening-routine, planning
+  triggers: prepare the night before a busy day; set up tomorrow evening; prep for tomorrow morning
 ---
 
 # Prepare tomorrow's first tasks, materials and schedule the evening before

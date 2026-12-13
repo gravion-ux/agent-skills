@@ -1,9 +1,11 @@
 ---
 name: set-up-pre-commit-hooks
 description: Add pre-commit hooks that run fast deterministic checks and remain easy to bypass deliberately. Use when the user wants local git hooks to catch quality failures before review.
-domain: software-engineering
-tags: [pre-commit, hooks, developer-workflow]
-triggers: ["set up pre commit hooks", "add local git quality hooks", "install commit time checks"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: pre-commit, hooks, developer-workflow
+  triggers: set up pre commit hooks; add local git quality hooks; install commit time checks
 ---
 
 # Add pre-commit hooks that run fast deterministic checks and remain easy to bypass deliberately

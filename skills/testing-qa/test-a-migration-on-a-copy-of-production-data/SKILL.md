@@ -1,9 +1,11 @@
 ---
 name: test-a-migration-on-a-copy-of-production-data
 description: Test a database migration against a sanitised copy of production data in a disposable database. Use when the user wants confidence that a schema migration works on real-world data.
-domain: testing-qa
-tags: [migration-testing, database, data-safety]
-triggers: ["test a migration on a production data copy", "dry run a schema migration", "verify migration on real data"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: migration-testing, database, data-safety
+  triggers: test a migration on a production data copy; dry run a schema migration; verify migration on real data
 ---
 
 # Test a database migration against a sanitised copy of production data in a disposable database

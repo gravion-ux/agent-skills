@@ -1,9 +1,11 @@
 ---
 name: screen-sources-for-relevance
 description: Screen candidate sources against explicit relevance criteria and retain an auditable shortlist. Use when the user needs to reduce a large source set to studies that match defined criteria.
-domain: research
-tags: [source-screening, relevance, shortlisting]
-triggers: ["screen research sources", "source relevance screening"]
+license: MIT
+metadata:
+  domain: research
+  tags: source-screening, relevance, shortlisting
+  triggers: screen research sources; source relevance screening
 ---
 
 # Screen candidate sources against explicit relevance criteria and retain an auditable shortlist

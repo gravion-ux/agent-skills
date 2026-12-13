@@ -1,9 +1,11 @@
 ---
 name: trace-skill-learning-path
 description: Trace a skill-learning path that sequences prerequisite practice before independent use. Use when the user needs a staged path from beginner knowledge to independent skill use.
-domain: learning-skills
-tags: [skills, learning, planning]
-triggers: ["skill learning path", "map a skill learning path", "skill learning path for independent use"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: skills, learning, planning
+  triggers: skill learning path; map a skill learning path; skill learning path for independent use
 ---
 
 # Trace a skill-learning path that sequences prerequisite practice before independent use

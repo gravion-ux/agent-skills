@@ -1,9 +1,11 @@
 ---
 name: raise-useful-errors-from-a-library
 description: Raise stable library errors with actionable context while keeping implementation details private. Use when the user wants a library failure to explain its cause and recovery path.
-domain: software-engineering
-tags: [error-handling, library-api, diagnostics]
-triggers: ["raise useful library errors", "add actionable error context"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: error-handling, library-api, diagnostics
+  triggers: raise useful library errors; add actionable error context
 ---
 
 # Raise stable library errors with actionable context while keeping implementation details private

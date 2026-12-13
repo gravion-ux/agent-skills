@@ -1,9 +1,11 @@
 ---
 name: create-a-visual-hierarchy
 description: Create a visual hierarchy that makes the primary action and content order unmistakable. Use when the user needs to clarify emphasis and reading order on a screen.
-domain: design-ux
-tags: [visual-hierarchy, information-architecture, layout, attention]
-triggers: ["visual hierarchy design", "create a visual hierarchy", "prioritize screen content visually"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: visual-hierarchy, information-architecture, layout, attention
+  triggers: visual hierarchy design; create a visual hierarchy; prioritize screen content visually
 ---
 
 # Create a visual hierarchy that makes the primary action and content order unmistakable

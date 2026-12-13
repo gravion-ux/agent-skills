@@ -1,9 +1,11 @@
 ---
 name: reproduce-a-bug-in-a-local-sandbox
 description: Reproduce a reported bug in a local sandbox with captured inputs, evidence, and a repeatable command. Use when the user needs a reported software defect reproduced safely outside production.
-domain: software-engineering
-tags: [bug-reproduction, sandbox, debugging]
-triggers: ["reproduce bug in local sandbox", "capture repeatable software failure", "run defect outside production"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: bug-reproduction, sandbox, debugging
+  triggers: reproduce bug in local sandbox; capture repeatable software failure; run defect outside production
 ---
 
 # Reproduce a reported bug in a local sandbox with captured inputs, evidence, and a repeatable command

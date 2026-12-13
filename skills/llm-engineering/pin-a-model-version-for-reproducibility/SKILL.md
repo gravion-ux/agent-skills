@@ -1,9 +1,11 @@
 ---
 name: pin-a-model-version-for-reproducibility
 description: Pin model, prompt, and decoding versions so a production result can be reproduced exactly. Use when the user needs repeatable LLM outputs across development, testing, and production.
-domain: llm-engineering
-tags: [versioning, reproducibility, configuration, llm]
-triggers: ["pin model version", "reproducible llm configuration", "freeze model and prompt versions"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: versioning, reproducibility, configuration, llm
+  triggers: pin model version; reproducible llm configuration; freeze model and prompt versions
 ---
 
 # Pin model, prompt, and decoding versions so a production result can be reproduced exactly

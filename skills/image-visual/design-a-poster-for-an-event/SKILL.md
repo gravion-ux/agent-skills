@@ -1,9 +1,11 @@
 ---
 name: design-a-poster-for-an-event
 description: Design an event poster with readable hierarchy, accurate details, and print-ready dimensions. Use when the user needs a static poster for an event, announcement, or campaign.
-domain: image-visual
-tags: [event-poster, print-design, typography]
-triggers: ["design an event poster", "create a print-ready event image", "make a poster for an event"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: event-poster, print-design, typography
+  triggers: design an event poster; create a print-ready event image; make a poster for an event
 ---
 
 # Design an event poster with readable hierarchy, accurate details, and print-ready dimensions

@@ -1,9 +1,11 @@
 ---
 name: design-a-failover-strategy
 description: Design a failover strategy with detection, promotion, recovery, and ownership boundaries. Use when the user needs a service or data store to continue operating during a component failure.
-domain: architecture-design
-tags: [failover, resilience, recovery]
-triggers: ["failover strategy design", "plan automatic failover", "service recovery architecture"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: failover, resilience, recovery
+  triggers: failover strategy design; plan automatic failover; service recovery architecture
 ---
 
 # Design a failover strategy with detection, promotion, recovery, and ownership boundaries

@@ -1,9 +1,11 @@
 ---
 name: run-a-disaster-recovery-drill
 description: Exercise a disaster recovery plan with a timed failover and prove recovery of critical services. Use when the user wants to rehearse regional failure recovery for critical infrastructure.
-domain: devops-cloud
-tags: [disaster-recovery, failover, drill, rpo]
-triggers: ["disaster recovery drill", "regional failover rehearsal", "test recovery time objectives"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: disaster-recovery, failover, drill, rpo
+  triggers: disaster recovery drill; regional failover rehearsal; test recovery time objectives
 ---
 
 # Exercise a disaster recovery plan with a timed failover and prove recovery of critical services

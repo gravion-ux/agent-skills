@@ -1,9 +1,11 @@
 ---
 name: add-a-synthetic-check-for-a-critical-path
 description: Add a synthetic check that exercises a critical user path and reports its own failure. Use when the user needs continuous proof that a critical journey still works.
-domain: observability
-tags: [synthetic-monitoring, availability, automation]
-triggers: ["add a synthetic check for a critical path", "synthetic critical path monitor", "automated journey health check"]
+license: MIT
+metadata:
+  domain: observability
+  tags: synthetic-monitoring, availability, automation
+  triggers: add a synthetic check for a critical path; synthetic critical path monitor; automated journey health check
 ---
 
 # Add a synthetic check that exercises a critical user path and reports its own failure

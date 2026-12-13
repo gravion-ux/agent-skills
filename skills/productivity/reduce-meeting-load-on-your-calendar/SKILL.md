@@ -1,9 +1,11 @@
 ---
 name: reduce-meeting-load-on-your-calendar
 description: Audit calendar load and return reclaimed hours to focused work with explicit cuts. Use when the user finds too many meetings crowding out their own work.
-domain: productivity
-tags: [meeting-load, calendar-audit, focus]
-triggers: ["reduce my meeting load", "too many meetings on my calendar", "audit my recurring meetings"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: meeting-load, calendar-audit, focus
+  triggers: reduce my meeting load; too many meetings on my calendar; audit my recurring meetings
 ---
 
 # Audit calendar load and return reclaimed hours to focused work with explicit cuts

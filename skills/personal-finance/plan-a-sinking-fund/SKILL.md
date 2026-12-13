@@ -1,9 +1,11 @@
 ---
 name: plan-a-sinking-fund
 description: Plan a sinking fund for a known future cost instead of paying for it from monthly income. Use when the user wants to save steadily for a specific planned purchase or renewal.
-domain: personal-finance
-tags: [sinking-fund, saving, goals]
-triggers: ["plan a sinking fund", "save steadily for a known future cost", "separate account for a planned purchase"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: sinking-fund, saving, goals
+  triggers: plan a sinking fund; save steadily for a known future cost; separate account for a planned purchase
 ---
 
 # Plan a sinking fund for a known future cost instead of paying for it from monthly income

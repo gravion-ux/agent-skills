@@ -1,9 +1,11 @@
 ---
 name: provide-a-debug-configuration
 description: Create a shared debug configuration that launches the service with breakpoints, ports, and environment values. Use when the user wants a consistent local debugging configuration for a repository.
-domain: dev-experience
-tags: [debug-configuration, ide-setup, developer-tooling]
-triggers: ["provide a debug configuration", "set up debugger launch config", "add shared VS Code debug config"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: debug-configuration, ide-setup, developer-tooling
+  triggers: provide a debug configuration; set up debugger launch config; add shared VS Code debug config
 ---
 
 # Create a shared debug configuration that launches the service with breakpoints, ports, and environment values

@@ -1,9 +1,11 @@
 ---
 name: sign-and-verify-build-artifacts
 description: Sign a release artifact and verify its signature, provenance, and identity before deployment. Use when the user wants proof that a build artifact came from a trusted pipeline and was not altered.
-domain: devops-cloud
-tags: [artifact-signing, provenance, supply-chain, verification]
-triggers: ["sign and verify build artifacts", "verify a release artifact signature", "artifact provenance check"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: artifact-signing, provenance, supply-chain, verification
+  triggers: sign and verify build artifacts; verify a release artifact signature; artifact provenance check
 ---
 
 # Sign a release artifact and verify its signature, provenance, and identity before deployment

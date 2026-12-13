@@ -1,9 +1,11 @@
 ---
 name: estimate-a-project-timeline
 description: Estimate a project timeline from capacity, task dependencies, and explicit uncertainty buffers. Use when the user needs a defensible project completion estimate from known work and team capacity.
-domain: project-management
-tags: [timeline, capacity, critical-path]
-triggers: ["project timeline estimate", "estimate a project timeline", "forecast project completion date"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: timeline, capacity, critical-path
+  triggers: project timeline estimate; estimate a project timeline; forecast project completion date
 ---
 
 # Estimate a project timeline from capacity, task dependencies, and explicit uncertainty buffers

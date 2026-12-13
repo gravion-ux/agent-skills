@@ -1,9 +1,11 @@
 ---
 name: manage-configuration-across-environments
 description: Promote environment configuration through typed values, change review, and encrypted secret storage. Use when the user wants one controlled configuration source shared across deployment environments.
-domain: devops-cloud
-tags: [configuration, secrets, environments, promotion]
-triggers: ["manage configuration across environments", "promote environment configuration", "validated config overlay"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: configuration, secrets, environments, promotion
+  triggers: manage configuration across environments; promote environment configuration; validated config overlay
 ---
 
 # Promote environment configuration through typed values, change review, and encrypted secret storage

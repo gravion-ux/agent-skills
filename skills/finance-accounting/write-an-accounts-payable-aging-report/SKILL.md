@@ -1,9 +1,11 @@
 ---
 name: write-an-accounts-payable-aging-report
 description: Write an accounts payable aging report that buckets what is owed by how overdue it is. Use when the user wants to see what the business owes suppliers and how late it is.
-domain: finance-accounting
-tags: [payables, aging, reporting]
-triggers: ["accounts payable aging report", "how much do we owe suppliers and for how long", "payables by days overdue"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: payables, aging, reporting
+  triggers: accounts payable aging report; how much do we owe suppliers and for how long; payables by days overdue
 ---
 
 # Write an accounts payable aging report that buckets what is owed by how overdue it is

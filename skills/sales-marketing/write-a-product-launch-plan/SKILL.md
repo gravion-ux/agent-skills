@@ -1,9 +1,11 @@
 ---
 name: write-a-product-launch-plan
 description: Write a product launch plan that ties the announcement to the assets and the timing. Use when the user is preparing to launch a product or a major feature.
-domain: sales-marketing
-tags: [launch, planning, go-to-market]
-triggers: ["write a product launch plan", "plan a feature announcement", "go to market plan for a new release"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: launch, planning, go-to-market
+  triggers: write a product launch plan; plan a feature announcement; go to market plan for a new release
 ---
 
 # Write a product launch plan that ties the announcement to the assets and the timing

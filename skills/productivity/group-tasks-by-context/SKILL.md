@@ -1,9 +1,11 @@
 ---
 name: group-tasks-by-context
 description: Group pending tasks by location, tool or energy need so batches can run without switching. Use when the user wants pending tasks sorted into batches that avoid constant context switching.
-domain: productivity
-tags: [context-grouping, batching, task-list]
-triggers: ["group my tasks by context", "sort tasks into batches", "organise tasks by where I do them"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: context-grouping, batching, task-list
+  triggers: group my tasks by context; sort tasks into batches; organise tasks by where I do them
 ---
 
 # Group pending tasks by location, tool or energy need so batches can run without switching

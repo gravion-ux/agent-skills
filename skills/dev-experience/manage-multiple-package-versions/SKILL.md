@@ -1,9 +1,11 @@
 ---
 name: manage-multiple-package-versions
 description: Manage multiple package versions with explicit constraints, compatibility notes, and safe upgrade paths. Use when the user must support more than one version of a package or API simultaneously.
-domain: dev-experience
-tags: [version-management, dependency-compat, compatibility-matrix]
-triggers: ["manage multiple package versions", "support several dependency versions", "build a package compatibility matrix"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: version-management, dependency-compat, compatibility-matrix
+  triggers: manage multiple package versions; support several dependency versions; build a package compatibility matrix
 ---
 
 # Manage multiple package versions with explicit constraints, compatibility notes, and safe upgrade paths

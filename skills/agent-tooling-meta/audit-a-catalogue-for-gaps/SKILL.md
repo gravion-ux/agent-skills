@@ -1,9 +1,11 @@
 ---
 name: audit-a-catalogue-for-gaps
 description: Audit a catalogue for gaps by comparing the domains of real work against the skills available. Use when the user wants to know what a skill catalogue is missing.
-domain: agent-tooling-meta
-tags: [audit, gaps, coverage]
-triggers: ["audit a catalogue for gaps", "what skills are we missing", "check our skill coverage against real work"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: audit, gaps, coverage
+  triggers: audit a catalogue for gaps; what skills are we missing; check our skill coverage against real work
 ---
 
 # Audit a catalogue for gaps by comparing the domains of real work against the skills available

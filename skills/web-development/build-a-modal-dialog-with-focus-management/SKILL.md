@@ -1,9 +1,11 @@
 ---
 name: build-a-modal-dialog-with-focus-management
 description: Build an accessible modal dialog that traps focus, restores it on close, and reports errors. Use when the user wants a modal overlay that behaves correctly for keyboard and screen reader users.
-domain: web-development
-tags: [modal, focus-management, accessibility]
-triggers: ["accessible modal dialog", "modal with focus trap", "build a dialog with focus management"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: modal, focus-management, accessibility
+  triggers: accessible modal dialog; modal with focus trap; build a dialog with focus management
 ---
 
 # Build an accessible modal dialog that traps focus, restores it on close, and reports errors

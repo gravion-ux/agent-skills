@@ -1,9 +1,11 @@
 ---
 name: take-structured-notes-while-reading
 description: Take structured research notes that preserve citations, claims, and open questions. Use when the user wants to capture source details without losing context or traceability.
-domain: research
-tags: [research-notes, citation-capture, reading]
-triggers: ["structured research notes", "take notes while reading a source"]
+license: MIT
+metadata:
+  domain: research
+  tags: research-notes, citation-capture, reading
+  triggers: structured research notes; take notes while reading a source
 ---
 
 # Take structured research notes that preserve citations, claims, and open questions

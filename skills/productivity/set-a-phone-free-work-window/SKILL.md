@@ -1,9 +1,11 @@
 ---
 name: set-a-phone-free-work-window
 description: Define a phone-free work window with a start signal, a backup device and a rule for emergencies. Use when the user wants to work uninterrupted without phone notifications for a set period.
-domain: productivity
-tags: [phone-free, focus, device-rules]
-triggers: ["phone free work window", "block my phone while I work", "work without phone notifications"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: phone-free, focus, device-rules
+  triggers: phone free work window; block my phone while I work; work without phone notifications
 ---
 
 # Define a phone-free work window with a start signal, a backup device and a rule for emergencies

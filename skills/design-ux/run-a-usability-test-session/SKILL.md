@@ -1,9 +1,11 @@
 ---
 name: run-a-usability-test-session
 description: Run a usability test session while keeping the participant in control and observations unbiased. Use when the user is moderating a live usability test of a product or prototype.
-domain: design-ux
-tags: [usability-test, session-moderation, observation, participant-research]
-triggers: ["usability test session", "run a usability test session", "moderate usability testing"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: usability-test, session-moderation, observation, participant-research
+  triggers: usability test session; run a usability test session; moderate usability testing
 ---
 
 # Run a usability test session while keeping the participant in control and observations unbiased

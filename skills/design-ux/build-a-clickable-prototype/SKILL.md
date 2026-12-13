@@ -1,9 +1,11 @@
 ---
 name: build-a-clickable-prototype
 description: Build a clickable prototype that tests the riskiest interaction assumptions. Use when the user needs to validate interaction behavior before engineering implementation.
-domain: design-ux
-tags: [clickable-prototype, interaction-design, usability-testing, accessibility]
-triggers: ["clickable prototype", "build a clickable prototype", "clickable prototype for usability testing"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: clickable-prototype, interaction-design, usability-testing, accessibility
+  triggers: clickable prototype; build a clickable prototype; clickable prototype for usability testing
 ---
 
 # Build a clickable prototype that tests the riskiest interaction assumptions

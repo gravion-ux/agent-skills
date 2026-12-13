@@ -1,9 +1,11 @@
 ---
 name: start-a-walking-program
 description: Start a walking program that builds distance gradually and stays easy to continue. Use when the user wants to begin walking regularly as exercise.
-domain: health-wellness
-tags: [walking, beginner, cardio]
-triggers: ["start a walking program", "begin a regular walking routine", "walking plan to build fitness"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: walking, beginner, cardio
+  triggers: start a walking program; begin a regular walking routine; walking plan to build fitness
 ---
 
 # Start a walking program that builds distance gradually and stays easy to continue

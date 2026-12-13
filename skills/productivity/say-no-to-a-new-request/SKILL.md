@@ -1,9 +1,11 @@
 ---
 name: say-no-to-a-new-request
 description: Decline a new request with a clear reason and, when possible, a smaller alternative. Use when the user has been asked for more work and wants to refuse or redirect it.
-domain: productivity
-tags: [boundaries, communication, declining-work]
-triggers: ["say no to a new request", "decline extra work politely", "help me refuse a request"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: boundaries, communication, declining-work
+  triggers: say no to a new request; decline extra work politely; help me refuse a request
 ---
 
 # Decline a new request with a clear reason and, when possible, a smaller alternative

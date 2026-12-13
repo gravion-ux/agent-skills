@@ -1,9 +1,11 @@
 ---
 name: plan-a-friends-meeting
 description: Plan a friends meeting that fits everyone's time and ends with a reason to meet again. Use when the user wants to organise a get-together that works for a group of friends.
-domain: relationships-social
-tags: [planning, friends, group]
-triggers: ["plan a friends meeting", "organise a get together with friends", "arrange a group meet-up that works"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: planning, friends, group
+  triggers: plan a friends meeting; organise a get together with friends; arrange a group meet-up that works
 ---
 
 # Plan a friends meeting that fits everyone's time and ends with a reason to meet again

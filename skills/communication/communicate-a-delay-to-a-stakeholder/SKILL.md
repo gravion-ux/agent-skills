@@ -1,9 +1,11 @@
 ---
 name: communicate-a-delay-to-a-stakeholder
 description: Communicate a delay with the new date, the reason and what is being done about it. Use when the user needs to tell a stakeholder that something will be late.
-domain: communication
-tags: [delay, stakeholder, update]
-triggers: ["communicate a delay to a stakeholder", "tell a client we will be late", "announce a slipped deadline"]
+license: MIT
+metadata:
+  domain: communication
+  tags: delay, stakeholder, update
+  triggers: communicate a delay to a stakeholder; tell a client we will be late; announce a slipped deadline
 ---
 
 # Communicate a delay with the new date, the reason and what is being done about it

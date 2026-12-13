@@ -1,9 +1,11 @@
 ---
 name: write-a-good-completion-prompt
 description: Draft a completion prompt that defines the task, input, output, and success criteria. Use when the user needs a clear baseline prompt for a text completion.
-domain: llm-engineering
-tags: [prompt-design, completion, baseline]
-triggers: ["llm completion prompt", "write an llm completion prompt", "baseline completion prompt"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: prompt-design, completion, baseline
+  triggers: llm completion prompt; write an llm completion prompt; baseline completion prompt
 ---
 
 # Draft a completion prompt that defines the task, input, output, and success criteria

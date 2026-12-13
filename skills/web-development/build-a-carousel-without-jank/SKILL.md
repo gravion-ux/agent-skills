@@ -1,9 +1,11 @@
 ---
 name: build-a-carousel-without-jank
 description: Build a carousel that advances smoothly, pauses on interaction, and stays within layout shift limits. Use when the user wants an image or card carousel that scrolls smoothly on constrained devices.
-domain: web-development
-tags: [carousel, animation, performance]
-triggers: ["smooth carousel slides", "carousel without layout jank", "build a jank-free carousel"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: carousel, animation, performance
+  triggers: smooth carousel slides; carousel without layout jank; build a jank-free carousel
 ---
 
 # Build a carousel that advances smoothly, pauses on interaction, and stays within layout shift limits

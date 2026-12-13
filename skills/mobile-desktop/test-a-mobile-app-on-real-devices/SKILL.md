@@ -1,9 +1,11 @@
 ---
 name: test-a-mobile-app-on-real-devices
 description: Test a mobile app on real devices by covering hardware, OS, network, and lifecycle variants. Use when the user needs to validate a mobile application on physical devices.
-domain: mobile-desktop
-tags: [device-testing, mobile-qa, compatibility]
-triggers: ["real device app testing", "test a mobile app on devices", "run a device compatibility matrix"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: device-testing, mobile-qa, compatibility
+  triggers: real device app testing; test a mobile app on devices; run a device compatibility matrix
 ---
 
 # Test a mobile app on real devices by covering hardware, OS, network, and lifecycle variants

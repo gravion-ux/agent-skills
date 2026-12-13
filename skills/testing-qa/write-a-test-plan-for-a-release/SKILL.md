@@ -1,9 +1,11 @@
 ---
 name: write-a-test-plan-for-a-release
 description: Write a release test plan that lists scope, environments, checks, owners, and the abort criteria. Use when the user needs a shared plan for verifying one release before launch.
-domain: testing-qa
-tags: [test-plan, release, quality-planning]
-triggers: ["write a test plan for a release", "plan testing before a launch", "release verification plan"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-plan, release, quality-planning
+  triggers: write a test plan for a release; plan testing before a launch; release verification plan
 ---
 
 # Write a release test plan that lists scope, environments, checks, owners, and the abort criteria

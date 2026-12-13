@@ -1,9 +1,11 @@
 ---
 name: apply-a-cost-budget-to-cloud-resources
 description: Set budgets, quotas and alerts so cloud spend stays inside an agreed ceiling. Use when the user wants to control or predict cloud spending.
-domain: devops-cloud
-tags: [cost, budget, quota]
-triggers: ["apply a cloud cost budget", "control cloud spending", "set a cloud budget alert"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: cost, budget, quota
+  triggers: apply a cloud cost budget; control cloud spending; set a cloud budget alert
 ---
 
 # Set budgets, quotas and alerts so cloud spend stays inside an agreed ceiling

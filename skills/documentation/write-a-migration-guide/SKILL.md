@@ -1,9 +1,11 @@
 ---
 name: write-a-migration-guide
 description: Plan a safe upgrade path with prerequisites, staged changes, validation, and rollback. Use when the user needs a migration guide for moving between product or dependency versions.
-domain: documentation
-tags: [migration, upgrade, rollback]
-triggers: ["upgrade migration guide", "write a migration guide", "migration guide for a version upgrade"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: migration, upgrade, rollback
+  triggers: upgrade migration guide; write a migration guide; migration guide for a version upgrade
 ---
 
 # Plan a safe upgrade path with prerequisites, staged changes, validation, and rollback

@@ -1,9 +1,11 @@
 ---
 name: build-a-metric-definition
 description: Write a metric definition that fixes the numerator, denominator, grain and owner for one business number. Use when the user needs one agreed business metric before dashboards or models consume it.
-domain: data-engineering
-tags: [metric-definition, business-metrics, governance]
-triggers: ["metric definition", "define a business metric", "write a metric spec"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: metric-definition, business-metrics, governance
+  triggers: metric definition; define a business metric; write a metric spec
 ---
 
 # Write a metric definition that fixes the numerator, denominator, grain and owner for one business number

@@ -1,9 +1,11 @@
 ---
 name: prepare-a-nda
 description: Prepare an NDA with the narrowest workable confidentiality terms for the discussion at hand. Use when the user needs a non-disclosure agreement for a conversation or a potential deal.
-domain: legal-compliance
-tags: [nda, confidentiality, drafting]
-triggers: ["prepare an nda", "draft a non disclosure agreement", "confidentiality terms for a first meeting"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: nda, confidentiality, drafting
+  triggers: prepare an nda; draft a non disclosure agreement; confidentiality terms for a first meeting
 ---
 
 # Prepare an NDA with the narrowest workable confidentiality terms for the discussion at hand

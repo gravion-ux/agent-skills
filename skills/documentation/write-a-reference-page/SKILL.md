@@ -1,9 +1,11 @@
 ---
 name: write-a-reference-page
 description: Document an interface's inputs, outputs, constraints, and behavior without hiding caveats. Use when the user needs a reference page for an interface, command, or service.
-domain: documentation
-tags: [reference, interface, behavior]
-triggers: ["interface reference page", "write an interface reference page", "reference page for a command"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: reference, interface, behavior
+  triggers: interface reference page; write an interface reference page; reference page for a command
 ---
 
 # Document an interface's inputs, outputs, constraints, and behavior without hiding caveats

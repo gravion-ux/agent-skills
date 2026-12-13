@@ -1,9 +1,11 @@
 ---
 name: write-a-travel-postcard-summary
 description: Write a short travel summary that captures the trip in the voice of the person who took it. Use when the user wants to share a short reflection about a trip they just took.
-domain: travel-lifestyle
-tags: [writing, reflection, sharing]
-triggers: ["write a travel postcard summary", "short reflection about my trip", "share my holiday in a few lines"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: writing, reflection, sharing
+  triggers: write a travel postcard summary; short reflection about my trip; share my holiday in a few lines
 ---
 
 # Write a short travel summary that captures the trip in the voice of the person who took it

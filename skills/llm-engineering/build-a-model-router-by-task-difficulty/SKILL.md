@@ -1,9 +1,11 @@
 ---
 name: build-a-model-router-by-task-difficulty
 description: Route requests to models based on measured task difficulty while controlling quality and cost. Use when the user wants to choose among several models for each request.
-domain: llm-engineering
-tags: [model-routing, difficulty, cost-optimization]
-triggers: ["route llm by task difficulty", "llm model router", "choose llm model by difficulty"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: model-routing, difficulty, cost-optimization
+  triggers: route llm by task difficulty; llm model router; choose llm model by difficulty
 ---
 
 # Route requests to models based on measured task difficulty while controlling quality and cost

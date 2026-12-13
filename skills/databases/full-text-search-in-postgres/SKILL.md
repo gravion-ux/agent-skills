@@ -1,9 +1,11 @@
 ---
 name: full-text-search-in-postgres
 description: Configure PostgreSQL full-text search with ranked queries and a tuned search vector. Use when the user needs document or row search using PostgreSQL full-text features.
-domain: databases
-tags: [postgres, full-text-search, search-index]
-triggers: ["full text search in postgres", "postgres tsvector search", "rank postgres full text results"]
+license: MIT
+metadata:
+  domain: databases
+  tags: postgres, full-text-search, search-index
+  triggers: full text search in postgres; postgres tsvector search; rank postgres full text results
 ---
 
 # Configure PostgreSQL full-text search with ranked queries and a tuned search vector

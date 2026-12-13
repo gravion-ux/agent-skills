@@ -1,9 +1,11 @@
 ---
 name: select-features-with-importance-scores
 description: Rank and prune model features using importance scores and held-out validation. Use when the user needs to rank features and justify a simpler model.
-domain: ml-model-training
-tags: [feature-selection, model-interpretability, tree-models]
-triggers: ["select features with importance scores", "model feature importance", "rank features by importance"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: feature-selection, model-interpretability, tree-models
+  triggers: select features with importance scores; model feature importance; rank features by importance
 ---
 
 # Rank and prune model features using importance scores and held-out validation

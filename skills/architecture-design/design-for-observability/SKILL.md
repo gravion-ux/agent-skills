@@ -1,9 +1,11 @@
 ---
 name: design-for-observability
 description: Define observability signals, service objectives, dashboards, and actionable alerts for a system. Use when the user needs a monitoring and troubleshooting plan for a service or architecture.
-domain: architecture-design
-tags: [observability, service-objectives, alerting]
-triggers: ["system observability design", "add service monitoring", "architecture alerting plan"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: observability, service-objectives, alerting
+  triggers: system observability design; add service monitoring; architecture alerting plan
 ---
 
 # Define observability signals, service objectives, dashboards, and actionable alerts for a system

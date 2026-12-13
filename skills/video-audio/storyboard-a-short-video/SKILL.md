@@ -1,9 +1,11 @@
 ---
 name: storyboard-a-short-video
 description: Storyboard a short video as a sequence of frames that each carry one idea. Use when the user wants a visual plan for a short piece of video.
-domain: video-audio
-tags: [storyboard, frames, planning]
-triggers: ["storyboard a short video", "draw the shots for a video", "make a frame by frame video plan"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: storyboard, frames, planning
+  triggers: storyboard a short video; draw the shots for a video; make a frame by frame video plan
 ---
 
 # Storyboard a short video as a sequence of frames that each carry one idea

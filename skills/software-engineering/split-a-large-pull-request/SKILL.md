@@ -1,9 +1,11 @@
 ---
 name: split-a-large-pull-request
 description: Split an oversized pull request into reviewable changes without losing behavior or history. Use when the user wants a pull request too large for review split into coherent units.
-domain: software-engineering
-tags: [pull-request, scope-control, reviewability]
-triggers: ["split large pull request", "break oversized code review", "stack pull request into parts"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: pull-request, scope-control, reviewability
+  triggers: split large pull request; break oversized code review; stack pull request into parts
 ---
 
 # Split an oversized pull request into reviewable changes without losing behavior or history

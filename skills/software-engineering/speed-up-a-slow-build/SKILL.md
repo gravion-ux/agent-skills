@@ -1,9 +1,11 @@
 ---
 name: speed-up-a-slow-build
 description: Reduce build duration by measuring stages, removing waste, and proving equivalent outputs. Use when the user wants a slow repository build made faster without changing its result.
-domain: software-engineering
-tags: [build-performance, profiling, caching]
-triggers: ["speed up slow build", "reduce repository build time", "optimize build pipeline duration"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: build-performance, profiling, caching
+  triggers: speed up slow build; reduce repository build time; optimize build pipeline duration
 ---
 
 # Reduce build duration by measuring stages, removing waste, and proving equivalent outputs

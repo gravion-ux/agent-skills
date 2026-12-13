@@ -1,9 +1,11 @@
 ---
 name: choose-between-a-modular-monolith-and-microservices
 description: Compare a modular monolith with microservices against team topology, scaling, and operating cost. Use when the user must choose a service architecture for a new or evolving application.
-domain: architecture-design
-tags: [modular-monolith, microservices, trade-offs]
-triggers: ["modular monolith or microservices", "choose monolith versus microservices", "service architecture comparison"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: modular-monolith, microservices, trade-offs
+  triggers: modular monolith or microservices; choose monolith versus microservices; service architecture comparison
 ---
 
 # Compare a modular monolith with microservices against team topology, scaling, and operating cost

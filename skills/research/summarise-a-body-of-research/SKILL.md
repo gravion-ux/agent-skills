@@ -1,9 +1,11 @@
 ---
 name: summarise-a-body-of-research
 description: Summarise a body of research with agreements, disagreements, and confidence levels. Use when the user needs a decision-ready synthesis across several research sources.
-domain: research
-tags: [research-synthesis, disagreement, confidence-levels]
-triggers: ["body-of-research synthesis", "summarise a body of research"]
+license: MIT
+metadata:
+  domain: research
+  tags: research-synthesis, disagreement, confidence-levels
+  triggers: body-of-research synthesis; summarise a body of research
 ---
 
 # Summarise a body of research with agreements, disagreements, and confidence levels

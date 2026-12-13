@@ -1,9 +1,11 @@
 ---
 name: set-a-boundary-with-clarity
 description: Set a boundary that is specific, said once and does not invite negotiation. Use when the user needs to say no, or to limit what they are willing to keep doing.
-domain: relationships-social
-tags: [boundaries, assertion, communication]
-triggers: ["set a boundary with clarity", "how do I say no without over-explaining", "write a clear limit on what I will do"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: boundaries, assertion, communication
+  triggers: set a boundary with clarity; how do I say no without over-explaining; write a clear limit on what I will do
 ---
 
 # Set a boundary that is specific, said once and does not invite negotiation

@@ -1,9 +1,11 @@
 ---
 name: build-an-offline-feature-pipeline
 description: Build an offline feature pipeline that reconstructs point-in-time training rows from stored events. Use when the user needs historical training data with features computed as of each label time.
-domain: data-engineering
-tags: [feature-engineering, backfill, training-data]
-triggers: ["offline feature pipeline", "build point-in-time training data", "backfill historical features"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: feature-engineering, backfill, training-data
+  triggers: offline feature pipeline; build point-in-time training data; backfill historical features
 ---
 
 # Build an offline feature pipeline that reconstructs point-in-time training rows from stored events

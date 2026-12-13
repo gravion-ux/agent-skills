@@ -1,9 +1,11 @@
 ---
 name: record-a-demo-video
 description: Record a demo video with clean state, deliberate pacing and a retake plan for each section. Use when the user wants to capture a product demo for publishing.
-domain: video-audio
-tags: [demo, recording, product]
-triggers: ["record a demo video", "capture a product demo for publishing", "film a walkthrough of the app"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: demo, recording, product
+  triggers: record a demo video; capture a product demo for publishing; film a walkthrough of the app
 ---
 
 # Record a demo video with clean state, deliberate pacing and a retake plan for each section

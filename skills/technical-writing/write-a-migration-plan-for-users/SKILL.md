@@ -1,9 +1,11 @@
 ---
 name: write-a-migration-plan-for-users
 description: Write a migration plan that tells existing users what changes and what they must do. Use when the user is changing something that existing users will have to deal with.
-domain: technical-writing
-tags: [migration, users, communication]
-triggers: ["write a migration plan for users", "tell customers about a breaking change", "user facing migration guide"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: migration, users, communication
+  triggers: write a migration plan for users; tell customers about a breaking change; user facing migration guide
 ---
 
 # Write a migration plan that tells existing users what changes and what they must do

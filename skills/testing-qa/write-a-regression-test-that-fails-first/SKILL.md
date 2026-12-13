@@ -1,9 +1,11 @@
 ---
 name: write-a-regression-test-that-fails-first
 description: Write a regression test that fails on the old bug and passes only after the fix lands. Use when the user wants a test that locks in a recently fixed defect.
-domain: testing-qa
-tags: [regression-test, bug-fix, red-green]
-triggers: ["regression test that fails first", "write a test for this bug", "lock in a bug fix with a test"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: regression-test, bug-fix, red-green
+  triggers: regression test that fails first; write a test for this bug; lock in a bug fix with a test
 ---
 
 # Write a regression test that fails on the old bug and passes only after the fix lands

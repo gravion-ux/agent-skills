@@ -1,9 +1,11 @@
 ---
 name: mask-sensitive-data-in-a-warehouse
 description: Mask sensitive fields in the warehouse so analysts see only the columns their role requires. Use when the user wants sensitive columns redacted before non-privileged users query them.
-domain: data-engineering
-tags: [data-masking, pii, privacy]
-triggers: ["mask sensitive data in warehouse", "redact pii columns", "anonymize warehouse tables"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: data-masking, pii, privacy
+  triggers: mask sensitive data in warehouse; redact pii columns; anonymize warehouse tables
 ---
 
 # Mask sensitive fields in the warehouse so analysts see only the columns their role requires

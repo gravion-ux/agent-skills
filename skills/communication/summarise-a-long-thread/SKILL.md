@@ -1,9 +1,11 @@
 ---
 name: summarise-a-long-thread
 description: Summarise a long email thread into the decisions, the open questions and the next actions. Use when the user has a long thread and needs to catch up or hand it on.
-domain: communication
-tags: [summary, thread, triage]
-triggers: ["summarise a long email thread", "catch me up on this conversation", "what was decided in this thread"]
+license: MIT
+metadata:
+  domain: communication
+  tags: summary, thread, triage
+  triggers: summarise a long email thread; catch me up on this conversation; what was decided in this thread
 ---
 
 # Summarise a long email thread into the decisions, the open questions and the next actions

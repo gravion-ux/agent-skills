@@ -1,9 +1,11 @@
 ---
 name: maintain-a-documentation-style-guide
 description: Maintain writing rules and examples that keep documentation consistent across contributors. Use when the user wants to establish or update the shared writing rules for a documentation set.
-domain: documentation
-tags: [style-guide, writing-standards, consistency]
-triggers: ["documentation style guide", "maintain documentation style rules", "writing rules for docs"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: style-guide, writing-standards, consistency
+  triggers: documentation style guide; maintain documentation style rules; writing rules for docs
 ---
 
 # Maintain writing rules and examples that keep documentation consistent across contributors

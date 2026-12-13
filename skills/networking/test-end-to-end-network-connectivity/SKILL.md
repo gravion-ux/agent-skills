@@ -1,9 +1,11 @@
 ---
 name: test-end-to-end-network-connectivity
 description: Run a documented end-to-end connectivity test across every hop and transport layer. Use when the user needs proof that a complete network path works between two endpoints.
-domain: networking
-tags: [connectivity, testing, end-to-end, verification]
-triggers: ["test end to end network connectivity", "run a full path connectivity test", "verify connectivity across the whole network path"]
+license: MIT
+metadata:
+  domain: networking
+  tags: connectivity, testing, end-to-end, verification
+  triggers: test end to end network connectivity; run a full path connectivity test; verify connectivity across the whole network path
 ---
 
 # Run a documented end-to-end connectivity test across every hop and transport layer

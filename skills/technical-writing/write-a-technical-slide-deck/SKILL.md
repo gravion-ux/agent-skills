@@ -1,9 +1,11 @@
 ---
 name: write-a-technical-slide-deck
 description: Write a technical slide deck where each slide makes one point that the audience can read. Use when the user needs to present technical material as slides.
-domain: technical-writing
-tags: [slides, presentation, technical]
-triggers: ["write a technical slide deck", "turn this doc into slides", "conference talk slides for engineers"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: slides, presentation, technical
+  triggers: write a technical slide deck; turn this doc into slides; conference talk slides for engineers
 ---
 
 # Write a technical slide deck where each slide makes one point that the audience can read

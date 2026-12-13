@@ -1,9 +1,11 @@
 ---
 name: find-expert-opinions-on-a-topic
 description: Find expert opinions on a topic and separate informed views from promotion. Use when the user needs credible practitioner or academic perspectives on a subject.
-domain: research
-tags: [expert-opinions, stakeholders, perspectives]
-triggers: ["expert opinions on a topic", "find informed expert opinions"]
+license: MIT
+metadata:
+  domain: research
+  tags: expert-opinions, stakeholders, perspectives
+  triggers: expert opinions on a topic; find informed expert opinions
 ---
 
 # Find expert opinions on a topic and separate informed views from promotion

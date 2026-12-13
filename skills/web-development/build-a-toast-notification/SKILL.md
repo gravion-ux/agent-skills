@@ -1,9 +1,11 @@
 ---
 name: build-a-toast-notification
 description: Build a toast notification stack that announces messages, expires them, and respects motion settings. Use when the user wants transient success, warning, or error messages shown over the interface.
-domain: web-development
-tags: [toast, notifications, feedback]
-triggers: ["toast notification stack", "show a transient toast message", "build toast notifications"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: toast, notifications, feedback
+  triggers: toast notification stack; show a transient toast message; build toast notifications
 ---
 
 # Build a toast notification stack that announces messages, expires them, and respects motion settings

@@ -1,9 +1,11 @@
 ---
 name: build-a-test-fixture-that-does-not-leak-state
 description: Build a test fixture that resets state so each test starts from the same known baseline. Use when the user sees order-dependent failures or dirty state between tests.
-domain: testing-qa
-tags: [test-fixture, test-isolation, cleanup]
-triggers: ["test fixture that does not leak state", "test state leaks between tests", "reset test state fixture"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-fixture, test-isolation, cleanup
+  triggers: test fixture that does not leak state; test state leaks between tests; reset test state fixture
 ---
 
 # Build a test fixture that resets state so each test starts from the same known baseline

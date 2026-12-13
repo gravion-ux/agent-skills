@@ -1,9 +1,11 @@
 ---
 name: design-idempotency-keys
 description: Defines idempotency keys so retried mutation requests return one safe outcome. Use when the user needs clients to retry unsafe API mutations without duplicates.
-domain: api-design
-tags: [idempotency, retries, mutation-safety]
-triggers: ["idempotency key design", "support safe api retries", "define idempotent api mutations"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: idempotency, retries, mutation-safety
+  triggers: idempotency key design; support safe api retries; define idempotent api mutations
 ---
 
 # Defines idempotency keys so retried mutation requests return one safe outcome

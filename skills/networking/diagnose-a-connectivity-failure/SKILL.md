@@ -1,9 +1,11 @@
 ---
 name: diagnose-a-connectivity-failure
 description: Isolate the failing hop in a network path and document the exact cause. Use when the user cannot reach a service and needs the broken hop identified.
-domain: networking
-tags: [connectivity, troubleshooting, network-path, diagnostics]
-triggers: ["diagnose a connectivity failure", "find the broken network hop", "why can I not reach this host"]
+license: MIT
+metadata:
+  domain: networking
+  tags: connectivity, troubleshooting, network-path, diagnostics
+  triggers: diagnose a connectivity failure; find the broken network hop; why can I not reach this host
 ---
 
 # Isolate the failing hop in a network path and document the exact cause

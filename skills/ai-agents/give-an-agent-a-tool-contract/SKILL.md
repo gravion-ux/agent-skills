@@ -1,9 +1,11 @@
 ---
 name: give-an-agent-a-tool-contract
 description: Define a tool contract covering inputs, outputs, authorisation and failure semantics for each agent tool. Use when the user wants to document what each tool in an agent's allow-list may do.
-domain: ai-agents
-tags: [tool-contract, agent-tools, authorisation]
-triggers: ["agent tool contract", "document an agent's tools", "define allowed agent tools"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: tool-contract, agent-tools, authorisation
+  triggers: agent tool contract; document an agent's tools; define allowed agent tools
 ---
 
 # Define a tool contract covering inputs, outputs, authorisation and failure semantics for each agent tool

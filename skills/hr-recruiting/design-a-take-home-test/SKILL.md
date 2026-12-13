@@ -1,9 +1,11 @@
 ---
 name: design-a-take-home-test
 description: Design a take-home test that mirrors the real work and fits the candidate's time. Use when the user wants to assess a candidate's skills with a practical exercise.
-domain: hr-recruiting
-tags: [take-home, assessment, design]
-triggers: ["design a take home test", "practical exercise for candidates", "home assignment that reflects the job"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: take-home, assessment, design
+  triggers: design a take home test; practical exercise for candidates; home assignment that reflects the job
 ---
 
 # Design a take-home test that mirrors the real work and fits the candidate's time

@@ -1,9 +1,11 @@
 ---
 name: give-feedback-to-a-peer
 description: Give a peer feedback that is specific, kind and about the work rather than the person. Use when the user wants to give honest feedback to someone at the same level.
-domain: communication
-tags: [feedback, peer, conversation]
-triggers: ["give feedback to a peer", "how do I tell a colleague what I think", "honest feedback for a teammate"]
+license: MIT
+metadata:
+  domain: communication
+  tags: feedback, peer, conversation
+  triggers: give feedback to a peer; how do I tell a colleague what I think; honest feedback for a teammate
 ---
 
 # Give a peer feedback that is specific, kind and about the work rather than the person

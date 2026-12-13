@@ -1,9 +1,11 @@
 ---
 name: check-an-image-for-brand-and-safety-issues
 description: Audit an image for brand violations, unlicensed material, unsafe content, and illegible text. Use when the user needs a completed still image reviewed before publication or distribution.
-domain: image-visual
-tags: [compliance-review, brand-safety, image-audit]
-triggers: ["check an image for brand and safety issues", "audit a still image before publication", "review an image for compliance"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: compliance-review, brand-safety, image-audit
+  triggers: check an image for brand and safety issues; audit a still image before publication; review an image for compliance
 ---
 
 # Audit an image for brand violations, unlicensed material, unsafe content, and illegible text

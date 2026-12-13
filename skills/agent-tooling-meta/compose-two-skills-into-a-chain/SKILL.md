@@ -1,9 +1,11 @@
 ---
 name: compose-two-skills-into-a-chain
 description: Compose two skills into a chain where the first produces what the second consumes. Use when the user wants two skills run in sequence to complete one larger task.
-domain: agent-tooling-meta
-tags: [chain, composition, orchestration]
-triggers: ["compose two skills into a chain", "run skill a then skill b", "chain skills with a clean hand-off"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: chain, composition, orchestration
+  triggers: compose two skills into a chain; run skill a then skill b; chain skills with a clean hand-off
 ---
 
 # Compose two skills into a chain where the first produces what the second consumes

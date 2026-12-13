@@ -1,9 +1,11 @@
 ---
 name: log-model-inputs-and-outputs-safely
 description: Log model inputs and outputs with redaction, sampling, and retention controls for safe diagnosis. Use when the user wants observability for LLM calls without exposing sensitive customer data.
-domain: llm-engineering
-tags: [logging, privacy, observability, redaction]
-triggers: ["log model inputs outputs safely", "safe llm logging", "privacy aware model logs"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: logging, privacy, observability, redaction
+  triggers: log model inputs outputs safely; safe llm logging; privacy aware model logs
 ---
 
 # Log model inputs and outputs with redaction, sampling, and retention controls for safe diagnosis

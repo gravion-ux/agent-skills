@@ -1,9 +1,11 @@
 ---
 name: deduplicate-repeated-logic
 description: Consolidate repeated implementation logic while preserving each call site's distinct requirements. Use when the user wants copy-pasted application logic reduced into one maintained implementation.
-domain: software-engineering
-tags: [duplication, refactoring, consistency]
-triggers: ["deduplicate repeated logic", "consolidate copy pasted code", "merge duplicate implementation blocks"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: duplication, refactoring, consistency
+  triggers: deduplicate repeated logic; consolidate copy pasted code; merge duplicate implementation blocks
 ---
 
 # Consolidate repeated implementation logic while preserving each call site's distinct requirements

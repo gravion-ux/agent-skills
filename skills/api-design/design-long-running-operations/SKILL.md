@@ -1,9 +1,11 @@
 ---
 name: design-long-running-operations
 description: Designs an asynchronous operation resource with status, polling, and completion rules. Use when the user needs an API action that may outlive a normal request timeout.
-domain: api-design
-tags: [async-operations, polling, job-status]
-triggers: ["long running api operation", "design an async job endpoint", "specify api operation polling"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: async-operations, polling, job-status
+  triggers: long running api operation; design an async job endpoint; specify api operation polling
 ---
 
 # Designs an asynchronous operation resource with status, polling, and completion rules

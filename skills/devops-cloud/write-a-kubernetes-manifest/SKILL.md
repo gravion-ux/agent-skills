@@ -1,9 +1,11 @@
 ---
 name: write-a-kubernetes-manifest
 description: Write a Kubernetes manifest that declares the workload, its service and its configuration. Use when the user needs a Kubernetes manifest for a new workload.
-domain: devops-cloud
-tags: [kubernetes, yaml, manifest]
-triggers: ["write a kubernetes manifest", "create a k8s yaml for a service", "kubernetes manifest for a workload"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: kubernetes, yaml, manifest
+  triggers: write a kubernetes manifest; create a k8s yaml for a service; kubernetes manifest for a workload
 ---
 
 # Write a Kubernetes manifest that declares the workload, its service and its configuration

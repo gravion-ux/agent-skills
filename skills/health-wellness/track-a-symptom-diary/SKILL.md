@@ -1,9 +1,11 @@
 ---
 name: track-a-symptom-diary
 description: Track symptoms on a simple diary so patterns become visible before an appointment. Use when the user wants to record symptoms to find a pattern over time.
-domain: health-wellness
-tags: [symptoms, diary, tracking]
-triggers: ["track a symptom diary", "log my symptoms over time", "symptom record for my doctor"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: symptoms, diary, tracking
+  triggers: track a symptom diary; log my symptoms over time; symptom record for my doctor
 ---
 
 # Track symptoms on a simple diary so patterns become visible before an appointment

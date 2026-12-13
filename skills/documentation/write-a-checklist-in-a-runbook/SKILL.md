@@ -1,9 +1,11 @@
 ---
 name: write-a-checklist-in-a-runbook
 description: Turn an operational procedure into an ordered checklist with checks and rollback. Use when the user wants a runbook checklist that an operator can follow during an incident or task.
-domain: documentation
-tags: [runbook, checklist, operations]
-triggers: ["runbook checklist", "write a runbook checklist", "operational checklist with rollback"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: runbook, checklist, operations
+  triggers: runbook checklist; write a runbook checklist; operational checklist with rollback
 ---
 
 # Turn an operational procedure into an ordered checklist with checks and rollback

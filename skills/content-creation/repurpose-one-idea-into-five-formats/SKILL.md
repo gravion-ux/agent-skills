@@ -1,9 +1,11 @@
 ---
 name: repurpose-one-idea-into-five-formats
 description: Turn one source piece into five platform-specific drafts without duplicating wording. Use when the user wants one idea adapted into several channels.
-domain: content-creation
-tags: [repurposing, multi-channel, adaptation]
-triggers: ["repurpose one idea into five formats", "turn this post into five formats", "repurpose content across channels"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: repurposing, multi-channel, adaptation
+  triggers: repurpose one idea into five formats; turn this post into five formats; repurpose content across channels
 ---
 
 # Turn one source piece into five platform-specific drafts without duplicating wording

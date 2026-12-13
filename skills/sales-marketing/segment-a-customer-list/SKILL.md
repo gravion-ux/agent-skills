@@ -1,9 +1,11 @@
 ---
 name: segment-a-customer-list
 description: Segment a customer list by behaviour and need so each group gets a relevant message. Use when the user wants to divide a customer list into groups for different campaigns.
-domain: sales-marketing
-tags: [segmentation, customers, campaigns]
-triggers: ["segment a customer list", "divide customers into groups for campaigns", "customer segmentation by behaviour"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: segmentation, customers, campaigns
+  triggers: segment a customer list; divide customers into groups for campaigns; customer segmentation by behaviour
 ---
 
 # Segment a customer list by behaviour and need so each group gets a relevant message

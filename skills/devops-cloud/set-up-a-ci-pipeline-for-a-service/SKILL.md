@@ -1,9 +1,11 @@
 ---
 name: set-up-a-ci-pipeline-for-a-service
 description: Build a CI pipeline that installs, tests and publishes a service on every change. Use when the user wants a continuous integration pipeline for a service.
-domain: devops-cloud
-tags: [ci, pipeline, automation]
-triggers: ["set up a ci pipeline", "continuous integration for a service", "build a ci workflow"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: ci, pipeline, automation
+  triggers: set up a ci pipeline; continuous integration for a service; build a ci workflow
 ---
 
 # Build a CI pipeline that installs, tests and publishes a service on every change

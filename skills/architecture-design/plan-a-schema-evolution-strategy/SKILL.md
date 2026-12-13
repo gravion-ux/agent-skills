@@ -1,9 +1,11 @@
 ---
 name: plan-a-schema-evolution-strategy
 description: Plan a schema evolution strategy that supports compatible reads, writes, and deployments. Use when the user needs to change a shared schema without breaking existing clients or services.
-domain: architecture-design
-tags: [schema-evolution, compatibility, backfill]
-triggers: ["schema evolution strategy", "change a shared database schema", "expand migrate contract plan"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: schema-evolution, compatibility, backfill
+  triggers: schema evolution strategy; change a shared database schema; expand migrate contract plan
 ---
 
 # Plan a schema evolution strategy that supports compatible reads, writes, and deployments

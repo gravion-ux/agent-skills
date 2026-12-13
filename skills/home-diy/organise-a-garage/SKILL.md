@@ -1,9 +1,11 @@
 ---
 name: organise-a-garage
 description: Organise a garage by sorting what is kept, what goes and where each item lives. Use when the user wants to clear and organise a garage or storage space.
-domain: home-diy
-tags: [organising, storage, garage]
-triggers: ["organise a garage", "declutter and sort my storage space", "garage shelving layout ideas"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: organising, storage, garage
+  triggers: organise a garage; declutter and sort my storage space; garage shelving layout ideas
 ---
 
 # Organise a garage by sorting what is kept, what goes and where each item lives

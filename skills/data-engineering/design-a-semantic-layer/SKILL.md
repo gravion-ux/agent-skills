@@ -1,9 +1,11 @@
 ---
 name: design-a-semantic-layer
 description: Design a semantic layer that exposes approved metrics and dimensions behind one consistent query interface. Use when the user wants analysts and applications to query governed metrics through a single layer.
-domain: data-engineering
-tags: [semantic-layer, metrics, data-contracts]
-triggers: ["semantic layer design", "build a semantic layer", "expose governed metrics api"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: semantic-layer, metrics, data-contracts
+  triggers: semantic layer design; build a semantic layer; expose governed metrics api
 ---
 
 # Design a semantic layer that exposes approved metrics and dimensions behind one consistent query interface

@@ -1,9 +1,11 @@
 ---
 name: tighten-a-loose-type-annotation
 description: Tighten a loose annotation to reflect proven constraints without narrowing valid inputs. Use when the user wants an any-like or overly broad annotation replaced precisely.
-domain: code-quality
-tags: [type-accuracy, static-types, type-annotations, code-quality]
-triggers: ["tighten loose type", "precise type annotation", "broad any type cleanup"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: type-accuracy, static-types, type-annotations, code-quality
+  triggers: tighten loose type; precise type annotation; broad any type cleanup
 ---
 
 # Tighten a loose annotation to reflect proven constraints without narrowing valid inputs

@@ -6,9 +6,11 @@ from agentskills.validation import validate_skill_file
 GOOD = """---
 name: example-skill
 description: Do a thing. Use when the user asks for the thing.
-domain: testing
-tags: [thing, example]
-triggers: ["do the thing"]
+license: MIT
+metadata:
+  domain: testing
+  tags: thing, example
+  triggers: do the thing
 ---
 
 # Do a thing

@@ -1,9 +1,11 @@
 ---
 name: audit-third-party-security-posture
 description: Assess a vendor's security posture with evidence and record the gaps you accept. Use when the user wants to review the controls a supplier applies to your data.
-domain: security
-tags: [vendor, audit, assessment]
-triggers: ["audit third party security posture", "review a supplier's security controls", "assess vendor security evidence"]
+license: MIT
+metadata:
+  domain: security
+  tags: vendor, audit, assessment
+  triggers: audit third party security posture; review a supplier's security controls; assess vendor security evidence
 ---
 
 # Assess a vendor's security posture with evidence and record the gaps you accept

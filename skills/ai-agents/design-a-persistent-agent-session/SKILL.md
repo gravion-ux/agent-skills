@@ -1,9 +1,11 @@
 ---
 name: design-a-persistent-agent-session
 description: Design a persistent session that preserves agent state while enforcing expiry and access controls. Use when the user needs an agent conversation or task to survive across process restarts.
-domain: ai-agents
-tags: [sessions, persistence, state-management]
-triggers: ["persistent agent session", "preserve agent state across restarts", "design a resumable agent session"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: sessions, persistence, state-management
+  triggers: persistent agent session; preserve agent state across restarts; design a resumable agent session
 ---
 
 # Design a persistent session that preserves agent state while enforcing expiry and access controls

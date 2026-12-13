@@ -1,9 +1,11 @@
 ---
 name: review-a-contract-for-key-terms
 description: Review a contract by extracting the terms that decide who wins when things go wrong. Use when the user wants the important clauses of a contract identified before they sign it.
-domain: legal-compliance
-tags: [contracts, review, terms]
-triggers: ["review a contract for key terms", "what clauses matter in this agreement", "contract summary before signing"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: contracts, review, terms
+  triggers: review a contract for key terms; what clauses matter in this agreement; contract summary before signing
 ---
 
 # Review a contract by extracting the terms that decide who wins when things go wrong

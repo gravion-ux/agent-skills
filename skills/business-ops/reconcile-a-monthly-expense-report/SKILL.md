@@ -1,9 +1,11 @@
 ---
 name: reconcile-a-monthly-expense-report
 description: Reconcile a monthly expense report by matching transactions, categories, approvals, and totals. Use when the user needs to reconcile a monthly expense report for review or approval.
-domain: business-ops
-tags: [expense-reconciliation, month-end, approvals]
-triggers: ["reconcile monthly expense report", "match monthly expenses to receipts", "monthly expense reconciliation"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: expense-reconciliation, month-end, approvals
+  triggers: reconcile monthly expense report; match monthly expenses to receipts; monthly expense reconciliation
 ---
 
 # Reconcile a monthly expense report by matching transactions, categories, approvals, and totals

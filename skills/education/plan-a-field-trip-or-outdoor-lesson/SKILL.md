@@ -1,9 +1,11 @@
 ---
 name: plan-a-field-trip-or-outdoor-lesson
 description: Plan an outdoor lesson with the risk assessment, the logistics and a fallback done first. Use when the user is taking a class or a group outside for a lesson.
-domain: education
-tags: [field-trip, outdoor, safety]
-triggers: ["plan a field trip or outdoor lesson", "risk assessment for a school trip", "take a group outside for a lesson"]
+license: MIT
+metadata:
+  domain: education
+  tags: field-trip, outdoor, safety
+  triggers: plan a field trip or outdoor lesson; risk assessment for a school trip; take a group outside for a lesson
 ---
 
 # Plan an outdoor lesson with the risk assessment, the logistics and a fallback done first

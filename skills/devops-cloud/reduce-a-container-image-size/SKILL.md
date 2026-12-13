@@ -1,9 +1,11 @@
 ---
 name: reduce-a-container-image-size
 description: Shrink a container image without changing how the service behaves. Use when the user wants a smaller or faster-to-pull container image.
-domain: devops-cloud
-tags: [image-size, multi-stage, performance]
-triggers: ["reduce container image size", "shrink a docker image", "speed up image pulls"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: image-size, multi-stage, performance
+  triggers: reduce container image size; shrink a docker image; speed up image pulls
 ---
 
 # Shrink a container image without changing how the service behaves

@@ -1,9 +1,11 @@
 ---
 name: design-a-slowly-changing-dimension
 description: Design a slowly changing dimension that keeps history without exploding row counts. Use when the user wants to track attribute changes over time in a dimension table.
-domain: data-engineering
-tags: [dimension, history, modelling]
-triggers: ["design a slowly changing dimension", "track dimension attribute history", "implement a type two dimension"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: dimension, history, modelling
+  triggers: design a slowly changing dimension; track dimension attribute history; implement a type two dimension
 ---
 
 # Design a slowly changing dimension that keeps history without exploding row counts

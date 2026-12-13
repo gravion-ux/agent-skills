@@ -1,9 +1,11 @@
 ---
 name: break-a-question-into-searchable-subquestions
 description: Break a research question into searchable subquestions with coverage and priority. Use when the user needs a comprehensive but ordered set of questions to investigate.
-domain: research
-tags: [subquestions, search-planning, coverage-map]
-triggers: ["searchable subquestions", "break a research question into subquestions"]
+license: MIT
+metadata:
+  domain: research
+  tags: subquestions, search-planning, coverage-map
+  triggers: searchable subquestions; break a research question into subquestions
 ---
 
 # Break a research question into searchable subquestions with coverage and priority

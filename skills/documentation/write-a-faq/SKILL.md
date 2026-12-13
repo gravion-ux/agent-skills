@@ -1,9 +1,11 @@
 ---
 name: write-a-faq
 description: Answer recurring questions with concise, sourced responses and clear escalation paths. Use when the user wants a FAQ that resolves common questions about a product or service.
-domain: documentation
-tags: [faq, support, questions]
-triggers: ["documentation faq", "write a product faq", "faq for common questions"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: faq, support, questions
+  triggers: documentation faq; write a product faq; faq for common questions
 ---
 
 # Answer recurring questions with concise, sourced responses and clear escalation paths

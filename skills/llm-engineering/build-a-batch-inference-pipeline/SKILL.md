@@ -1,9 +1,11 @@
 ---
 name: build-a-batch-inference-pipeline
 description: Build a batch inference pipeline with bounded concurrency, retries, and per-item result records. Use when the user wants to process many LLM requests reliably without overwhelming the provider.
-domain: llm-engineering
-tags: [batch-processing, inference, reliability, cost]
-triggers: ["batch inference pipeline", "run llm requests in batches", "process model requests reliably"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: batch-processing, inference, reliability, cost
+  triggers: batch inference pipeline; run llm requests in batches; process model requests reliably
 ---
 
 # Build a batch inference pipeline with bounded concurrency, retries, and per-item result records

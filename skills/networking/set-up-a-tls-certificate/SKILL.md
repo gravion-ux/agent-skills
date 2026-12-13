@@ -1,9 +1,11 @@
 ---
 name: set-up-a-tls-certificate
 description: Install a TLS certificate and verify its chain, hostname, and renewal dates. Use when the user needs to issue and deploy a certificate for a reachable TLS service.
-domain: networking
-tags: [tls, certificates, encryption, deployment]
-triggers: ["set up a tls certificate", "install a certificate for this service", "issue and deploy a tls certificate"]
+license: MIT
+metadata:
+  domain: networking
+  tags: tls, certificates, encryption, deployment
+  triggers: set up a tls certificate; install a certificate for this service; issue and deploy a tls certificate
 ---
 
 # Install a TLS certificate and verify its chain, hostname, and renewal dates

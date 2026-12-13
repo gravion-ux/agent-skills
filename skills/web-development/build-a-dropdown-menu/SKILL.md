@@ -1,9 +1,11 @@
 ---
 name: build-a-dropdown-menu
 description: Build a dropdown menu with roving keyboard focus, correct expansion state, and menu semantics. Use when the user wants a dropdown menu that opens from a trigger and supports full keyboard use.
-domain: web-development
-tags: [dropdown, menu, keyboard-navigation]
-triggers: ["build a dropdown menu", "dropdown with keyboard support", "accessible dropdown menu"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: dropdown, menu, keyboard-navigation
+  triggers: build a dropdown menu; dropdown with keyboard support; accessible dropdown menu
 ---
 
 # Build a dropdown menu with roving keyboard focus, correct expansion state, and menu semantics

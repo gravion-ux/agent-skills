@@ -1,9 +1,11 @@
 ---
 name: write-an-agent-system-prompt
 description: Write a system prompt that fixes the agent's role, boundaries, output format and refusal rules. Use when the user needs to draft or repair the operating instructions for an AI agent.
-domain: ai-agents
-tags: [system-prompt, agent-instructions, prompt-design]
-triggers: ["agent system prompt", "write instructions for an AI agent", "fix a broken agent prompt"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: system-prompt, agent-instructions, prompt-design
+  triggers: agent system prompt; write instructions for an AI agent; fix a broken agent prompt
 ---
 
 # Write a system prompt that fixes the agent's role, boundaries, output format and refusal rules

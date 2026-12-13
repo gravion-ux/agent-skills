@@ -1,9 +1,11 @@
 ---
 name: make-a-page-work-without-javascript
 description: Make a web flow work without JavaScript by preserving server-rendered content and progressive enhancement. Use when the user wants a webpage to remain usable when scripts are unavailable.
-domain: web-development
-tags: [progressive-enhancement, no-javascript, server-rendering]
-triggers: ["javascript-free web page", "make a webpage work without javascript", "add progressive enhancement to a web flow"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: progressive-enhancement, no-javascript, server-rendering
+  triggers: javascript-free web page; make a webpage work without javascript; add progressive enhancement to a web flow
 ---
 
 # Make a web flow work without JavaScript by preserving server-rendered content and progressive enhancement

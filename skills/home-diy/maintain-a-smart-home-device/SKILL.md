@@ -1,9 +1,11 @@
 ---
 name: maintain-a-smart-home-device
 description: Maintain a smart home device by checking its power, connection, firmware and settings. Use when the user wants a smart home device to keep working reliably.
-domain: home-diy
-tags: [smart-home, maintenance, devices]
-triggers: ["maintain a smart home device", "smart device stopped responding", "keep smart home gear working"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: smart-home, maintenance, devices
+  triggers: maintain a smart home device; smart device stopped responding; keep smart home gear working
 ---
 
 # Maintain a smart home device by checking its power, connection, firmware and settings

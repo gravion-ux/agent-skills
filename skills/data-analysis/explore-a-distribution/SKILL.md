@@ -1,9 +1,11 @@
 ---
 name: explore-a-distribution
 description: Describe a numeric or categorical distribution and identify shapes, gaps, and rare groups. Use when the user wants an initial view of how values are distributed.
-domain: data-analysis
-tags: [distribution-analysis, summary-statistics, exploratory-data]
-triggers: ["distribution analysis", "explore a variable distribution", "summarize value distribution"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: distribution-analysis, summary-statistics, exploratory-data
+  triggers: distribution analysis; explore a variable distribution; summarize value distribution
 ---
 
 # Describe a numeric or categorical distribution and identify shapes, gaps, and rare groups

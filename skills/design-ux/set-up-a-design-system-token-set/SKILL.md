@@ -1,9 +1,11 @@
 ---
 name: set-up-a-design-system-token-set
 description: Set up a design token set that names reusable visual and spacing decisions. Use when the user needs a shared foundation for consistent design and implementation.
-domain: design-ux
-tags: [design-tokens, design-system, foundations, naming]
-triggers: ["design system token set", "set up design tokens", "create a design token set"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: design-tokens, design-system, foundations, naming
+  triggers: design system token set; set up design tokens; create a design token set
 ---
 
 # Set up a design token set that names reusable visual and spacing decisions

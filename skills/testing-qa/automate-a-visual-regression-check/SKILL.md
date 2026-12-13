@@ -1,9 +1,11 @@
 ---
 name: automate-a-visual-regression-check
 description: Automate a visual regression check by comparing rendered screenshots against approved baselines. Use when the user wants interface changes caught automatically after a build.
-domain: testing-qa
-tags: [visual-regression, screenshot-testing, ui-automation]
-triggers: ["automate a visual regression check", "screenshot comparison test", "detect ui changes with visual diff"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: visual-regression, screenshot-testing, ui-automation
+  triggers: automate a visual regression check; screenshot comparison test; detect ui changes with visual diff
 ---
 
 # Automate a visual regression check by comparing rendered screenshots against approved baselines

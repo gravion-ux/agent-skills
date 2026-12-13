@@ -1,9 +1,11 @@
 ---
 name: cache-model-responses-by-prompt-hash
 description: Cache model responses by normalized prompt hash while preserving privacy and invalidation rules. Use when the user wants to reuse repeated LLM responses without serving stale or unsafe results.
-domain: llm-engineering
-tags: [caching, prompt-hash, privacy, cost]
-triggers: ["cache responses by prompt hash", "prompt hash llm cache", "cache repeated model requests"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: caching, prompt-hash, privacy, cost
+  triggers: cache responses by prompt hash; prompt hash llm cache; cache repeated model requests
 ---
 
 # Cache model responses by normalized prompt hash while preserving privacy and invalidation rules

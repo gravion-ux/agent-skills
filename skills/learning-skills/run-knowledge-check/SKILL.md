@@ -1,9 +1,11 @@
 ---
 name: run-knowledge-check
 description: Run a knowledge check that reveals gaps before the next study session. Use when the user wants a quick check of what they can recall unaided.
-domain: learning-skills
-tags: [knowledge, assessment, recall]
-triggers: ["knowledge check", "run a knowledge check", "knowledge check before revising"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: knowledge, assessment, recall
+  triggers: knowledge check; run a knowledge check; knowledge check before revising
 ---
 
 # Run a knowledge check that reveals gaps before the next study session

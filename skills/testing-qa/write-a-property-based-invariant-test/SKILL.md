@@ -1,9 +1,11 @@
 ---
 name: write-a-property-based-invariant-test
 description: Write a property-based test that generates inputs and asserts an invariant for every case. Use when the user wants broad input coverage without hand-writing every case.
-domain: testing-qa
-tags: [property-based-testing, invariants, generated-inputs]
-triggers: ["property based invariant test", "property based testing example", "assert an invariant over generated inputs"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: property-based-testing, invariants, generated-inputs
+  triggers: property based invariant test; property based testing example; assert an invariant over generated inputs
 ---
 
 # Write a property-based test that generates inputs and asserts an invariant for every case

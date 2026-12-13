@@ -1,9 +1,11 @@
 ---
 name: manage-a-vendor-renewal
 description: Manage a vendor renewal with performance review, open issues, negotiation, and approval. Use when the user needs to prepare or decide a time-bound vendor renewal.
-domain: business-ops
-tags: [vendor-renewal, contract-management, performance-review]
-triggers: ["manage vendor renewal", "prepare vendor renewal", "review vendor before renewal"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: vendor-renewal, contract-management, performance-review
+  triggers: manage vendor renewal; prepare vendor renewal; review vendor before renewal
 ---
 
 # Manage a vendor renewal with performance review, open issues, negotiation, and approval

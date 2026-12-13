@@ -1,9 +1,11 @@
 ---
 name: retire-a-noisy-alert
 description: Retire a noisy alert after confirming its signal, owner, and replacement coverage. Use when the user needs to remove an alert that fires too often to be useful.
-domain: observability
-tags: [alerting, alert-fatigue, cleanup]
-triggers: ["retire a noisy alert", "remove an overly frequent alert", "clean up alert noise"]
+license: MIT
+metadata:
+  domain: observability
+  tags: alerting, alert-fatigue, cleanup
+  triggers: retire a noisy alert; remove an overly frequent alert; clean up alert noise
 ---
 
 # Retire a noisy alert after confirming its signal, owner, and replacement coverage

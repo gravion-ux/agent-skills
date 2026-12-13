@@ -1,9 +1,11 @@
 ---
 name: write-a-proposal-for-a-client
 description: Write a proposal that mirrors the client's problem, the approach and the outcome. Use when the user needs to send a written proposal to a client.
-domain: sales-marketing
-tags: [proposal, writing, sales]
-triggers: ["write a proposal for a client", "draft a client proposal document", "send a work proposal with pricing"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: proposal, writing, sales
+  triggers: write a proposal for a client; draft a client proposal document; send a work proposal with pricing
 ---
 
 # Write a proposal that mirrors the client's problem, the approach and the outcome

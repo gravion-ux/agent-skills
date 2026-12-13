@@ -1,9 +1,11 @@
 ---
 name: cancel-a-running-agent
 description: Cancel a running agent while stopping new actions and preserving evidence of its final state. Use when the user needs an in-flight agent task stopped safely and promptly.
-domain: ai-agents
-tags: [cancellation, control, audit]
-triggers: ["cancel a running agent", "stop an active agent task", "terminate an agent execution"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: cancellation, control, audit
+  triggers: cancel a running agent; stop an active agent task; terminate an agent execution
 ---
 
 # Cancel a running agent while stopping new actions and preserving evidence of its final state

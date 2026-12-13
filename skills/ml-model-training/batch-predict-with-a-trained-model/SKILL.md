@@ -1,9 +1,11 @@
 ---
 name: batch-predict-with-a-trained-model
 description: Generate consistent batch predictions with saved models and traceable failure handling. Use when the user needs to score a large dataset with a fixed model version.
-domain: ml-model-training
-tags: [batch-inference, model-serving, predictive-scoring]
-triggers: ["batch predict with trained model", "run batch model inference", "score dataset with saved model"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: batch-inference, model-serving, predictive-scoring
+  triggers: batch predict with trained model; run batch model inference; score dataset with saved model
 ---
 
 # Generate consistent batch predictions with saved models and traceable failure handling

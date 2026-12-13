@@ -1,9 +1,11 @@
 ---
 name: run-a-retrospective-on-tooling-pain
 description: Run a tooling retrospective that identifies recurring friction, ranks causes, and assigns concrete improvements. Use when the user wants to review recent developer tooling pain with the team.
-domain: dev-experience
-tags: [tooling-retrospective, friction-analysis, team-improvement]
-triggers: ["run a retrospective on tooling pain", "review developer tool friction", "improve recurring dev tooling problems"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: tooling-retrospective, friction-analysis, team-improvement
+  triggers: run a retrospective on tooling pain; review developer tool friction; improve recurring dev tooling problems
 ---
 
 # Run a tooling retrospective that identifies recurring friction, ranks causes, and assigns concrete improvements

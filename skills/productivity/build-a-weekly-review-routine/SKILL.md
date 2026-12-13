@@ -1,9 +1,11 @@
 ---
 name: build-a-weekly-review-routine
 description: Create a repeatable weekly review that closes loose tasks and sets the next week's focus. Use when the user wants a consistent end-of-week routine for reviewing progress and planning ahead.
-domain: productivity
-tags: [weekly-review, routine, reflection]
-triggers: ["weekly review routine", "run my end of week review", "set up a weekly review"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: weekly-review, routine, reflection
+  triggers: weekly review routine; run my end of week review; set up a weekly review
 ---
 
 # Create a repeatable weekly review that closes loose tasks and sets the next week's focus

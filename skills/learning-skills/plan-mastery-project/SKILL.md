@@ -1,9 +1,11 @@
 ---
 name: plan-mastery-project
 description: Plan a mastery project that proves the learner can use a skill independently. Use when the user wants a multi-session project to prove practical mastery.
-domain: learning-skills
-tags: [mastery, project, practice]
-triggers: ["mastery project", "plan a mastery project", "mastery project for a practical skill"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: mastery, project, practice
+  triggers: mastery project; plan a mastery project; mastery project for a practical skill
 ---
 
 # Plan a mastery project that proves the learner can use a skill independently

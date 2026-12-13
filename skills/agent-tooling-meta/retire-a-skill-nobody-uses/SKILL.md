@@ -1,9 +1,11 @@
 ---
 name: retire-a-skill-nobody-uses
 description: Retire an unused skill without breaking the skills that point at it. Use when the user wants to remove a skill that is no longer earning its place.
-domain: agent-tooling-meta
-tags: [retirement, cleanup, maintenance]
-triggers: ["retire a skill nobody uses", "remove an unused skill safely", "deprecate a skill in my catalogue"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: retirement, cleanup, maintenance
+  triggers: retire a skill nobody uses; remove an unused skill safely; deprecate a skill in my catalogue
 ---
 
 # Retire an unused skill without breaking the skills that point at it

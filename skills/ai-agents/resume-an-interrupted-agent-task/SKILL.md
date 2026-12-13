@@ -1,9 +1,11 @@
 ---
 name: resume-an-interrupted-agent-task
 description: Resume an interrupted agent task from its last valid checkpoint without duplicating external actions. Use when the user wants an interrupted agent run to continue safely from saved state.
-domain: ai-agents
-tags: [resumption, checkpoints, recovery]
-triggers: ["resume an interrupted agent task", "continue an agent run after failure", "recover a stopped agent task"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: resumption, checkpoints, recovery
+  triggers: resume an interrupted agent task; continue an agent run after failure; recover a stopped agent task
 ---
 
 # Resume an interrupted agent task from its last valid checkpoint without duplicating external actions

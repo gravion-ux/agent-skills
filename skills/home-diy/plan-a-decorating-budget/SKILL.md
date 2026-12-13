@@ -1,9 +1,11 @@
 ---
 name: plan-a-decorating-budget
 description: Plan a decorating budget that covers materials, tools, time and the contingency. Use when the user wants to budget for redecorating a room or a home.
-domain: home-diy
-tags: [budget, decorating, planning]
-triggers: ["plan a decorating budget", "how much will redecorating cost me", "renovation budget breakdown"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: budget, decorating, planning
+  triggers: plan a decorating budget; how much will redecorating cost me; renovation budget breakdown
 ---
 
 # Plan a decorating budget that covers materials, tools, time and the contingency

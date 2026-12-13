@@ -1,9 +1,11 @@
 ---
 name: communicate-in-a-crisis-hour
 description: Communicate in a crisis hour by stating the facts, the impact and the next update time. Use when the user is dealing with an incident and needs to tell people what is happening.
-domain: communication
-tags: [crisis, incident, update]
-triggers: ["communicate in a crisis hour", "status update during an outage", "tell customers about an incident"]
+license: MIT
+metadata:
+  domain: communication
+  tags: crisis, incident, update
+  triggers: communicate in a crisis hour; status update during an outage; tell customers about an incident
 ---
 
 # Communicate in a crisis hour by stating the facts, the impact and the next update time

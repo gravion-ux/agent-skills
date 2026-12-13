@@ -1,9 +1,11 @@
 ---
 name: fix-a-sauce-that-broke
 description: Repair a broken sauce by finding whether the fat or the liquid separated and bringing it back. Use when the user wants to rescue a sauce that split, curdled or turned grainy.
-domain: cooking-food
-tags: [sauce, troubleshooting, emulsion]
-triggers: ["fix a sauce that broke", "my sauce split and turned oily", "rescue a curdled emulsion"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: sauce, troubleshooting, emulsion
+  triggers: fix a sauce that broke; my sauce split and turned oily; rescue a curdled emulsion
 ---
 
 # Repair a broken sauce by finding whether the fat or the liquid separated and bringing it back

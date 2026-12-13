@@ -1,9 +1,11 @@
 ---
 name: write-an-announcement-about-a-change
 description: Announce a change with impact, timing, action required, and a source of truth. Use when the user wants an announcement that tells customers about a product or policy change.
-domain: documentation
-tags: [announcement, change-communication, customers]
-triggers: ["product change announcement", "write a change announcement", "announce a product update"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: announcement, change-communication, customers
+  triggers: product change announcement; write a change announcement; announce a product update
 ---
 
 # Announce a change with impact, timing, action required, and a source of truth

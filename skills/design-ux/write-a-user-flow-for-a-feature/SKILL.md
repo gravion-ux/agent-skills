@@ -1,9 +1,11 @@
 ---
 name: write-a-user-flow-for-a-feature
 description: Specify a feature flow with entry points, decisions, states, and recovery paths. Use when the user needs an end-to-end flow for a feature before design or build.
-domain: design-ux
-tags: [user-flow, feature-design, interaction-design, state-model]
-triggers: ["feature user flow", "write a feature user flow", "map a feature flow"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: user-flow, feature-design, interaction-design, state-model
+  triggers: feature user flow; write a feature user flow; map a feature flow
 ---
 
 # Specify a feature flow with entry points, decisions, states, and recovery paths

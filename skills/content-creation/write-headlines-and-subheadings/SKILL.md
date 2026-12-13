@@ -1,9 +1,11 @@
 ---
 name: write-headlines-and-subheadings
 description: Generate headline options and subheadings that fit the platform and the reader's benefit. Use when the user needs titles and section headings for a piece.
-domain: content-creation
-tags: [headlines, subheadings, titles]
-triggers: ["write headlines and subheadings", "headline options for my post", "title and subheading draft"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: headlines, subheadings, titles
+  triggers: write headlines and subheadings; headline options for my post; title and subheading draft
 ---
 
 # Generate headline options and subheadings that fit the platform and the reader's benefit

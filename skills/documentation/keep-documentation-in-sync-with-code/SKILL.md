@@ -1,9 +1,11 @@
 ---
 name: keep-documentation-in-sync-with-code
 description: Detect and correct documentation drift by comparing code, tests, and published guides. Use when the user wants an automated way to keep published documentation aligned with code.
-domain: documentation
-tags: [documentation-sync, automation, drift-detection]
-triggers: ["documentation sync check", "keep docs in sync with code", "scan docs for code drift"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: documentation-sync, automation, drift-detection
+  triggers: documentation sync check; keep docs in sync with code; scan docs for code drift
 ---
 
 # Detect and correct documentation drift by comparing code, tests, and published guides

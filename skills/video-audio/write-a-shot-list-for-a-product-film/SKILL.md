@@ -1,9 +1,11 @@
 ---
 name: write-a-shot-list-for-a-product-film
 description: Write a shot list for a product film that names every frame, its size and the purpose it serves. Use when the user needs a shot list for a filmed product piece.
-domain: video-audio
-tags: [shot-list, film, planning]
-triggers: ["write a shot list for a product film", "plan the shots for a filmed piece", "list every frame for a product video"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: shot-list, film, planning
+  triggers: write a shot list for a product film; plan the shots for a filmed piece; list every frame for a product video
 ---
 
 # Write a shot list for a product film that names every frame, its size and the purpose it serves

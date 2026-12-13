@@ -1,9 +1,11 @@
 ---
 name: train-a-first-regression-model
 description: Build a regression model and analyze its residuals on an untouched test set. Use when the user needs to train and evaluate a first regression model.
-domain: ml-model-training
-tags: [regression, model-training, error-metrics]
-triggers: ["train first regression model", "first regression model", "train baseline regressor"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: regression, model-training, error-metrics
+  triggers: train first regression model; first regression model; train baseline regressor
 ---
 
 # Build a regression model and analyze its residuals on an untouched test set

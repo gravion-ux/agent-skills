@@ -1,9 +1,11 @@
 ---
 name: build-a-dark-mode-theme-switch
 description: Build a dark mode switch that persists the chosen theme and respects the system colour preference. Use when the user wants a light and dark theme switch that survives page reloads.
-domain: web-development
-tags: [dark-mode, theming, accessibility]
-triggers: ["dark mode theme switch", "add a light and dark theme toggle", "remember the chosen colour theme"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: dark-mode, theming, accessibility
+  triggers: dark mode theme switch; add a light and dark theme toggle; remember the chosen colour theme
 ---
 
 # Build a dark mode switch that persists the chosen theme and respects the system colour preference

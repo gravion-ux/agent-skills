@@ -1,9 +1,11 @@
 ---
 name: archive-cold-data
 description: Archive cold database rows to lower storage cost while preserving a traceable copy. Use when the user needs to move rarely accessed data out of an active database.
-domain: databases
-tags: [archiving, data-retention, storage]
-triggers: ["archive cold database data", "move old rows to archive", "database data archival plan"]
+license: MIT
+metadata:
+  domain: databases
+  tags: archiving, data-retention, storage
+  triggers: archive cold database data; move old rows to archive; database data archival plan
 ---
 
 # Archive cold database rows to lower storage cost while preserving a traceable copy

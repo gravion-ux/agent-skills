@@ -1,9 +1,11 @@
 ---
 name: test-object-level-authorisation-on-an-api
 description: Test an API's object-level authorisation by replaying one test account's requests against another account's object identifiers and recording exactly which cross-account reads and writes succeed. Use when the user wants to check whether an API enforces per-object ownership — the broken object level authorisation (BOLA/IDOR) class — on a system they own or are authorised to test.
-domain: security
-tags: [bola, idor, api-security, authorisation-testing]
-triggers: ["test object level authorisation", "check an api for idor", "bola test with two accounts"]
+license: MIT
+metadata:
+  domain: security
+  tags: bola, idor, api-security, authorisation-testing
+  triggers: test object level authorisation; check an api for idor; bola test with two accounts
 ---
 
 # Test an API's object-level authorisation by replaying one test account's requests against another account's object identifiers and recording exactly which cross-account reads and writes succeed

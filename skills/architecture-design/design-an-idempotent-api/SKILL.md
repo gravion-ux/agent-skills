@@ -1,9 +1,11 @@
 ---
 name: design-an-idempotent-api
 description: Design an idempotent API that safely tolerates retries, duplicates, and partial failures. Use when the user needs an operation that clients can retry without duplicate side effects.
-domain: architecture-design
-tags: [idempotency, retry-safety, api-design]
-triggers: ["idempotent api design", "make an api retry safe", "idempotency key contract"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: idempotency, retry-safety, api-design
+  triggers: idempotent api design; make an api retry safe; idempotency key contract
 ---
 
 # Design an idempotent API that safely tolerates retries, duplicates, and partial failures

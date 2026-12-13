@@ -1,9 +1,11 @@
 ---
 name: reason-through-a-hard-problem
 description: Reason through a hard problem by decomposing it, testing competing hypotheses against weighed evidence and steelmanned objections, and concluding with calibrated confidence. Use when the user needs a careful, defensible answer to a complex or uncertain question where a first impression may be wrong.
-domain: research
-tags: [reasoning, hypotheses, evidence-weighing, decision-making, calibration]
-triggers: ["reason through a hard problem", "structured reasoning for a decision", "weigh the evidence before deciding"]
+license: MIT
+metadata:
+  domain: research
+  tags: reasoning, hypotheses, evidence-weighing, decision-making, calibration
+  triggers: reason through a hard problem; structured reasoning for a decision; weigh the evidence before deciding
 ---
 
 # Reason through a hard problem by decomposing it, testing competing hypotheses against weighed evidence and steelmanned objections, and concluding with calibrated confidence

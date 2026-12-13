@@ -1,9 +1,11 @@
 ---
 name: prepare-code-for-a-code-freeze
 description: Prepare a repository for a code freeze by isolating risk, approving exceptions, and proving the release state. Use when the user needs a codebase stabilized for a release freeze.
-domain: software-engineering
-tags: [code-freeze, release-readiness, risk-control]
-triggers: ["prepare code for a freeze", "stabilize a repository for release freeze"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: code-freeze, release-readiness, risk-control
+  triggers: prepare code for a freeze; stabilize a repository for release freeze
 ---
 
 # Prepare a repository for a code freeze by isolating risk, approving exceptions, and proving the release state

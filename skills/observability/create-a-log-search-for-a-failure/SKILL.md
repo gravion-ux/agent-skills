@@ -1,9 +1,11 @@
 ---
 name: create-a-log-search-for-a-failure
 description: Build a saved log search that isolates one failure mode using fields, time range, and filters. Use when the user needs to find request failures in a log service.
-domain: observability
-tags: [logs, log-search, debugging]
-triggers: ["create a log search for a failure", "search logs for errors", "saved failure log query"]
+license: MIT
+metadata:
+  domain: observability
+  tags: logs, log-search, debugging
+  triggers: create a log search for a failure; search logs for errors; saved failure log query
 ---
 
 # Build a saved log search that isolates one failure mode using fields, time range, and filters

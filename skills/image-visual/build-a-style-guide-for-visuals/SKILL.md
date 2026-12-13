@@ -1,9 +1,11 @@
 ---
 name: build-a-style-guide-for-visuals
 description: Build a visual style guide that turns approved references into repeatable asset rules. Use when the user needs an enforceable visual standard for a brand or creative team.
-domain: image-visual
-tags: [brand-guidelines, visual-style, design-system]
-triggers: ["build a brand visual style guide", "create visual guidelines for brand assets", "write a visual style guide"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: brand-guidelines, visual-style, design-system
+  triggers: build a brand visual style guide; create visual guidelines for brand assets; write a visual style guide
 ---
 
 # Build a visual style guide that turns approved references into repeatable asset rules

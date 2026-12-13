@@ -1,9 +1,11 @@
 ---
 name: compare-two-groups-statistically
 description: Compare two populations with an effect size, uncertainty interval, and stated assumptions. Use when the user needs to determine whether two groups differ meaningfully.
-domain: data-analysis
-tags: [group-comparison, statistical-testing, effect-size]
-triggers: ["compare two groups", "test difference between groups", "group comparison with effect size"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: group-comparison, statistical-testing, effect-size
+  triggers: compare two groups; test difference between groups; group comparison with effect size
 ---
 
 # Compare two populations with an effect size, uncertainty interval, and stated assumptions

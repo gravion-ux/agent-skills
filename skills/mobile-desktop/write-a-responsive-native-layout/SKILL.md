@@ -1,9 +1,11 @@
 ---
 name: write-a-responsive-native-layout
 description: Build a responsive native layout that adapts to available space without clipping controls. Use when the user needs a native mobile or desktop layout to adapt across screen sizes.
-domain: mobile-desktop
-tags: [responsive-layout, native-ui, adaptive-design]
-triggers: ["responsive native layout", "build an adaptive native layout", "resize native app layout"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: responsive-layout, native-ui, adaptive-design
+  triggers: responsive native layout; build an adaptive native layout; resize native app layout
 ---
 
 # Build a responsive native layout that adapts to available space without clipping controls

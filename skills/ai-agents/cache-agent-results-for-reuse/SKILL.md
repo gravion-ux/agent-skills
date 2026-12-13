@@ -1,9 +1,11 @@
 ---
 name: cache-agent-results-for-reuse
 description: Cache agent results under versioned keys so equivalent requests can reuse prior verified outputs. Use when the user wants repeated agent requests to reuse safe, validated results.
-domain: ai-agents
-tags: [caching, reuse, cost-control]
-triggers: ["cache agent results", "reuse previous agent outputs", "add result caching to an agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: caching, reuse, cost-control
+  triggers: cache agent results; reuse previous agent outputs; add result caching to an agent
 ---
 
 # Cache agent results under versioned keys so equivalent requests can reuse prior verified outputs

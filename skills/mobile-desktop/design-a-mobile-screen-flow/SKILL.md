@@ -1,9 +1,11 @@
 ---
 name: design-a-mobile-screen-flow
 description: Design a mobile screen flow with explicit states, navigation edges, and platform constraints. Use when the user needs to map a user journey across mobile screens.
-domain: mobile-desktop
-tags: [mobile-flow, screen-design, navigation]
-triggers: ["mobile screen flow", "design a mobile screen flow", "map mobile navigation states"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: mobile-flow, screen-design, navigation
+  triggers: mobile screen flow; design a mobile screen flow; map mobile navigation states
 ---
 
 # Design a mobile screen flow with explicit states, navigation edges, and platform constraints

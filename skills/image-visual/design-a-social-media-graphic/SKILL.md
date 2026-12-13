@@ -1,9 +1,11 @@
 ---
 name: design-a-social-media-graphic
 description: Design a social media graphic with legible hierarchy, platform dimensions, and clear brand styling. Use when the user needs a single still graphic for a social media post or campaign.
-domain: image-visual
-tags: [social-graphics, campaign-design, typography]
-triggers: ["design a social media graphic", "create a social media still image", "make a branded social graphic"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: social-graphics, campaign-design, typography
+  triggers: design a social media graphic; create a social media still image; make a branded social graphic
 ---
 
 # Design a social media graphic with legible hierarchy, platform dimensions, and clear brand styling

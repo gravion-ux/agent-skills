@@ -1,9 +1,11 @@
 ---
 name: router-cooking-food
 description: Route work in the Cooking and food domain to the right leaf skill. Use when a task clearly belongs to cooking-food.
-domain: cooking-food
-tags: [router, routing, cooking-food]
-triggers: ["route a cooking-food task", "which cooking-food skill should I use"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: router, routing, cooking-food
+  triggers: route a cooking-food task; which cooking-food skill should I use
 ---
 
 # Cooking and food router

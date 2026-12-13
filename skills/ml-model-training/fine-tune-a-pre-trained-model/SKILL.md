@@ -1,9 +1,11 @@
 ---
 name: fine-tune-a-pre-trained-model
 description: Fine-tune a pre-trained model on permitted task data with validation control. Use when the user needs to adapt a pre-trained model to a supervised task.
-domain: ml-model-training
-tags: [fine-tuning, transfer-learning, pretrained-models]
-triggers: ["fine tune pre trained model", "fine tune pretrained model", "adapt foundation model to task"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: fine-tuning, transfer-learning, pretrained-models
+  triggers: fine tune pre trained model; fine tune pretrained model; adapt foundation model to task
 ---
 
 # Fine-tune a pre-trained model on permitted task data with validation control

@@ -1,9 +1,11 @@
 ---
 name: build-an-error-rate-alert
 description: Define an error-rate alert that fires on a sustained symptom instead of isolated failures. Use when the user needs a threshold alert for rising request or job failures.
-domain: observability
-tags: [alerting, error-rate, thresholds]
-triggers: ["build an error rate alert", "alert on rising failures", "request error threshold"]
+license: MIT
+metadata:
+  domain: observability
+  tags: alerting, error-rate, thresholds
+  triggers: build an error rate alert; alert on rising failures; request error threshold
 ---
 
 # Define an error-rate alert that fires on a sustained symptom instead of isolated failures

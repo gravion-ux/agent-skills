@@ -1,9 +1,11 @@
 ---
 name: plan-your-day-in-ten-minutes
 description: Build a time-boxed day plan with the next action stated in ten minutes. Use when the user wants a realistic plan for today's tasks and available hours.
-domain: productivity
-tags: [daily-planning, time-boxing, prioritisation]
-triggers: ["plan my day", "ten minute daily plan", "time box my day"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: daily-planning, time-boxing, prioritisation
+  triggers: plan my day; ten minute daily plan; time box my day
 ---
 
 # Build a time-boxed day plan with the next action stated in ten minutes

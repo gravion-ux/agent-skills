@@ -1,9 +1,11 @@
 ---
 name: create-a-wireframe-for-a-screen
 description: Create a low-fidelity wireframe that fixes hierarchy, content, and interaction structure. Use when the user needs to validate a screen layout before detailed visual design.
-domain: design-ux
-tags: [wireframe, screen-layout, prototyping, information-architecture]
-triggers: ["screen wireframe", "create a screen wireframe", "wireframe a ui screen"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: wireframe, screen-layout, prototyping, information-architecture
+  triggers: screen wireframe; create a screen wireframe; wireframe a ui screen
 ---
 
 # Create a low-fidelity wireframe that fixes hierarchy, content, and interaction structure

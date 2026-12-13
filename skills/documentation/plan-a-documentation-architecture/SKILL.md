@@ -1,9 +1,11 @@
 ---
 name: plan-a-documentation-architecture
 description: Plan documentation sites around user tasks, ownership, navigation, and maintenance cycles. Use when the user wants a plan for organizing and maintaining a documentation set.
-domain: documentation
-tags: [documentation-architecture, planning, content-governance]
-triggers: ["documentation architecture plan", "plan a documentation architecture", "information architecture for docs"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: documentation-architecture, planning, content-governance
+  triggers: documentation architecture plan; plan a documentation architecture; information architecture for docs
 ---
 
 # Plan documentation sites around user tasks, ownership, navigation, and maintenance cycles

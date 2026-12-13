@@ -1,9 +1,11 @@
 ---
 name: do-a-safe-indoor-workout-check
 description: Check an indoor workout space for hazards before exercising in it. Use when the user is about to exercise indoors and wants to make sure the space is safe.
-domain: health-wellness
-tags: [safety, indoor, checklist]
-triggers: ["safe indoor workout check", "is my home gym safe to use", "check a room before exercising in it"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: safety, indoor, checklist
+  triggers: safe indoor workout check; is my home gym safe to use; check a room before exercising in it
 ---
 
 # Check an indoor workout space for hazards before exercising in it

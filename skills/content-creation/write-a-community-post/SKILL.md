@@ -1,9 +1,11 @@
 ---
 name: write-a-community-post
 description: Write a community post that answers a question and invites specific replies. Use when the user wants to post in a forum, group or community space.
-domain: content-creation
-tags: [community, forum-post, discussion]
-triggers: ["write a community post", "forum reply for my question", "post in our community"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: community, forum-post, discussion
+  triggers: write a community post; forum reply for my question; post in our community
 ---
 
 # Write a community post that answers a question and invites specific replies

@@ -1,9 +1,11 @@
 ---
 name: plan-a-quiet-day
 description: Reserve a low-interruption day for one priority task and guard it from new meetings. Use when the user wants a calm day with fewer interruptions and one important task finished.
-domain: productivity
-tags: [quiet-day, focus, boundaries]
-triggers: ["plan a quiet day", "schedule a day without meetings", "protect a low interruption day"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: quiet-day, focus, boundaries
+  triggers: plan a quiet day; schedule a day without meetings; protect a low interruption day
 ---
 
 # Reserve a low-interruption day for one priority task and guard it from new meetings

@@ -1,9 +1,11 @@
 ---
 name: manage-multiple-project-priorities
 description: Prioritize multiple projects using shared capacity, deadlines, dependencies, and explicit trade-offs. Use when the user must sequence several active projects without exceeding the available team's capacity.
-domain: project-management
-tags: [portfolio, prioritization, capacity]
-triggers: ["manage multiple project priorities", "prioritize several projects", "balance work across projects"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: portfolio, prioritization, capacity
+  triggers: manage multiple project priorities; prioritize several projects; balance work across projects
 ---
 
 # Prioritize multiple projects using shared capacity, deadlines, dependencies, and explicit trade-offs

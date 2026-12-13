@@ -1,9 +1,11 @@
 ---
 name: route-a-task-to-a-smaller-model
 description: Route an agent task to a smaller model when defined checks show it can meet the required quality. Use when the user wants eligible agent tasks delegated to a cheaper or faster model.
-domain: ai-agents
-tags: [small-models, routing, cost-control]
-triggers: ["route a task to a smaller model", "use a cheaper model for agent tasks", "downshift eligible agent work"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: small-models, routing, cost-control
+  triggers: route a task to a smaller model; use a cheaper model for agent tasks; downshift eligible agent work
 ---
 
 # Route an agent task to a smaller model when defined checks show it can meet the required quality

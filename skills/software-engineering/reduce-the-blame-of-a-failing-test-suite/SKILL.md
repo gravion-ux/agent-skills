@@ -1,9 +1,11 @@
 ---
 name: reduce-the-blame-of-a-failing-test-suite
 description: Reduce the blame of a failing test suite by isolating the first independent failure and fixing root causes. Use when the user wants a noisy failing test suite reduced to actionable root causes.
-domain: software-engineering
-tags: [test-suite, triage, root-cause]
-triggers: ["reduce failing test suite blame", "isolate first test failure", "triage noisy test suite"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: test-suite, triage, root-cause
+  triggers: reduce failing test suite blame; isolate first test failure; triage noisy test suite
 ---
 
 # Reduce the blame of a failing test suite by isolating the first independent failure and fixing root causes

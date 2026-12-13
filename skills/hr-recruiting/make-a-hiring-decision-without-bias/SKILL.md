@@ -1,9 +1,11 @@
 ---
 name: make-a-hiring-decision-without-bias
 description: Make a hiring decision by applying the agreed criteria to the evidence, with no gut override. Use when the user has to choose between candidates and is worried about bias.
-domain: hr-recruiting
-tags: [bias, decision, hiring]
-triggers: ["make a hiring decision without bias", "choose between finalists objectively", "avoid gut feel in recruiting"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: bias, decision, hiring
+  triggers: make a hiring decision without bias; choose between finalists objectively; avoid gut feel in recruiting
 ---
 
 # Make a hiring decision by applying the agreed criteria to the evidence, with no gut override

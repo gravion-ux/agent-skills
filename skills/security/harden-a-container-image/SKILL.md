@@ -1,9 +1,11 @@
 ---
 name: harden-a-container-image
 description: Harden a container image by removing excess privileges and reducing its runtime attack surface. Use when the user wants a container image minimised for secure production execution.
-domain: security
-tags: [container-hardening, least-privilege, image-security]
-triggers: ["harden a container image", "reduce container runtime privileges", "build a minimal non-root container image"]
+license: MIT
+metadata:
+  domain: security
+  tags: container-hardening, least-privilege, image-security
+  triggers: harden a container image; reduce container runtime privileges; build a minimal non-root container image
 ---
 
 # Harden a container image by removing excess privileges and reducing its runtime attack surface

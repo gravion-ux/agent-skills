@@ -1,9 +1,11 @@
 ---
 name: plan-a-cloud-migration-wave
 description: Group workloads into migration waves that each deliver value and carry known risk. Use when the user needs to plan an incremental migration of many workloads to the cloud.
-domain: devops-cloud
-tags: [migration, wave-plan, cloud]
-triggers: ["plan a cloud migration wave", "group workloads into migration waves", "cloud migration wave planning"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: migration, wave-plan, cloud
+  triggers: plan a cloud migration wave; group workloads into migration waves; cloud migration wave planning
 ---
 
 # Group workloads into migration waves that each deliver value and carry known risk

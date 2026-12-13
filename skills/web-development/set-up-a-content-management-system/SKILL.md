@@ -1,9 +1,11 @@
 ---
 name: set-up-a-content-management-system
 description: Set up a CMS-backed website with structured content models, preview, roles, and publish checks. Use when the user wants website content maintained through a content management system.
-domain: web-development
-tags: [content-management, headless-cms, publishing-workflow]
-triggers: ["content management system for a website", "set up cms content models for a site", "connect a website to a headless cms"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: content-management, headless-cms, publishing-workflow
+  triggers: content management system for a website; set up cms content models for a site; connect a website to a headless cms
 ---
 
 # Set up a CMS-backed website with structured content models, preview, roles, and publish checks

@@ -1,9 +1,11 @@
 ---
 name: report-on-the-reliability-of-a-dependency
 description: Report dependency reliability using success rate, latency distribution, and attributed failures. Use when the user needs a current reliability assessment for an upstream or downstream service.
-domain: observability
-tags: [dependency, reliability, reporting]
-triggers: ["report on dependency reliability", "upstream service reliability report", "assess external service uptime"]
+license: MIT
+metadata:
+  domain: observability
+  tags: dependency, reliability, reporting
+  triggers: report on dependency reliability; upstream service reliability report; assess external service uptime
 ---
 
 # Report dependency reliability using success rate, latency distribution, and attributed failures

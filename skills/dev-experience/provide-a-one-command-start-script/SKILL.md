@@ -1,9 +1,11 @@
 ---
 name: provide-a-one-command-start-script
 description: Provide one command that starts every required local service and confirms the stack is ready. Use when the user needs a dependable single command to start the local application stack.
-domain: dev-experience
-tags: [local-startup, service-orchestration, developer-tooling]
-triggers: ["one command local startup", "create a one-command start script", "start the local stack in one command"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: local-startup, service-orchestration, developer-tooling
+  triggers: one command local startup; create a one-command start script; start the local stack in one command
 ---
 
 # Provide one command that starts every required local service and confirms the stack is ready

@@ -1,9 +1,11 @@
 ---
 name: set-a-realistic-fitness-milestone
 description: Set a fitness milestone that is measurable, gradual and achievable within the stated time. Use when the user wants a fitness target that will not be unrealistic or vague.
-domain: health-wellness
-tags: [milestone, goal, planning]
-triggers: ["set a realistic fitness milestone", "measurable training target for me", "fitness goal that is actually achievable"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: milestone, goal, planning
+  triggers: set a realistic fitness milestone; measurable training target for me; fitness goal that is actually achievable
 ---
 
 # Set a fitness milestone that is measurable, gradual and achievable within the stated time

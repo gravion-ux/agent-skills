@@ -1,9 +1,11 @@
 ---
 name: plan-a-home-project-scope
 description: Scope a home project with the tasks, materials, timings and finish defined before starting. Use when the user wants to plan a home improvement job before buying tools or materials.
-domain: home-diy
-tags: [planning, scope, renovation]
-triggers: ["plan a home project scope", "break my diy job into steps", "what does this job involve"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: planning, scope, renovation
+  triggers: plan a home project scope; break my diy job into steps; what does this job involve
 ---
 
 # Scope a home project with the tasks, materials, timings and finish defined before starting

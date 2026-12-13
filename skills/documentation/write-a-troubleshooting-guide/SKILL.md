@@ -1,9 +1,11 @@
 ---
 name: write-a-troubleshooting-guide
 description: Diagnose common failures with ordered checks, causes, fixes, and escalation cues. Use when the user wants a troubleshooting guide for recurring product or service failures.
-domain: documentation
-tags: [troubleshooting, diagnosis, failure-recovery]
-triggers: ["troubleshooting guide", "write a troubleshooting guide", "fix common product failures"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: troubleshooting, diagnosis, failure-recovery
+  triggers: troubleshooting guide; write a troubleshooting guide; fix common product failures
 ---
 
 # Diagnose common failures with ordered checks, causes, fixes, and escalation cues

@@ -1,9 +1,11 @@
 ---
 name: plan-a-solo-travel-safety-check
 description: Run a solo travel safety check covering documents, contacts, movement and local advice. Use when the user is travelling alone and wants to check they are prepared.
-domain: travel-lifestyle
-tags: [safety, solo, preparation]
-triggers: ["solo travel safety check", "travelling alone safety checklist", "prepare for solo travel alone"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: safety, solo, preparation
+  triggers: solo travel safety check; travelling alone safety checklist; prepare for solo travel alone
 ---
 
 # Run a solo travel safety check covering documents, contacts, movement and local advice

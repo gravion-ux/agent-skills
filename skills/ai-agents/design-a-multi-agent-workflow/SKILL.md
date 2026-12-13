@@ -1,9 +1,11 @@
 ---
 name: design-a-multi-agent-workflow
 description: Design a multi-agent workflow with clear roles, explicit handoffs and one owner for the final outcome. Use when the user wants to split an agent workflow across several specialised agents.
-domain: ai-agents
-tags: [multi-agent, orchestration, handoff]
-triggers: ["multi-agent workflow", "split work across several AI agents", "orchestrate a team of agents"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: multi-agent, orchestration, handoff
+  triggers: multi-agent workflow; split work across several AI agents; orchestrate a team of agents
 ---
 
 # Design a multi-agent workflow with clear roles, explicit handoffs and one owner for the final outcome

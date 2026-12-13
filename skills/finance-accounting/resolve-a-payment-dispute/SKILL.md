@@ -1,9 +1,11 @@
 ---
 name: resolve-a-payment-dispute
 description: Resolve a payment dispute by separating the factual disagreement from the commercial decision. Use when the user has a customer or supplier disputing a payment.
-domain: finance-accounting
-tags: [dispute, negotiation, receivables]
-triggers: ["resolve a payment dispute", "customer disputes an invoice", "supplier refuses to pay a bill"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: dispute, negotiation, receivables
+  triggers: resolve a payment dispute; customer disputes an invoice; supplier refuses to pay a bill
 ---
 
 # Resolve a payment dispute by separating the factual disagreement from the commercial decision

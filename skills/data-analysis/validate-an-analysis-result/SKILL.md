@@ -1,9 +1,11 @@
 ---
 name: validate-an-analysis-result
 description: Validate an analytical result against source data, logic, and plausible boundaries. Use when the user wants confidence that an analytical output is correct.
-domain: data-analysis
-tags: [result-validation, reconciliation, quality-assurance]
-triggers: ["validate analysis result", "check analytical output", "verify analysis numbers"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: result-validation, reconciliation, quality-assurance
+  triggers: validate analysis result; check analytical output; verify analysis numbers
 ---
 
 # Validate an analytical result against source data, logic, and plausible boundaries

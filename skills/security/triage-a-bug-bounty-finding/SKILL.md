@@ -1,9 +1,11 @@
 ---
 name: triage-a-bug-bounty-finding
 description: Gate a bug bounty finding through seven validation questions on scope, authorisation, reproducibility, demonstrated impact, duplicates, severity and evidence before any report is drafted. Use when the user has a candidate bug bounty finding and needs to decide whether it is worth reporting to a programme.
-domain: security
-tags: [bug-bounty, triage, validation-gate, severity]
-triggers: ["triage a bug bounty finding", "should I report this bounty finding", "validate a finding before submitting it"]
+license: MIT
+metadata:
+  domain: security
+  tags: bug-bounty, triage, validation-gate, severity
+  triggers: triage a bug bounty finding; should I report this bounty finding; validate a finding before submitting it
 ---
 
 # Gate a bug bounty finding through seven validation questions on scope, authorisation, reproducibility, demonstrated impact, duplicates, severity and evidence before any report is drafted

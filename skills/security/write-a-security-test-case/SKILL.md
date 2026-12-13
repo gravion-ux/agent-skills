@@ -1,9 +1,11 @@
 ---
 name: write-a-security-test-case
 description: Write a focused security test that proves a control blocks an abusive request safely. Use when the user wants a repeatable test for a specific security control or vulnerability.
-domain: security
-tags: [security-testing, regression-tests, abuse-cases]
-triggers: ["write a security test case", "add a regression test for a vulnerability", "prove a security control with a test"]
+license: MIT
+metadata:
+  domain: security
+  tags: security-testing, regression-tests, abuse-cases
+  triggers: write a security test case; add a regression test for a vulnerability; prove a security control with a test
 ---
 
 # Write a focused security test that proves a control blocks an abusive request safely

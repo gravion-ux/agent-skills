@@ -1,9 +1,11 @@
 ---
 name: keep-a-long-distance-friendship
 description: Keep a long-distance friendship alive with small, regular contact instead of rare long calls. Use when the user wants to maintain a friendship across distance or a busy period.
-domain: relationships-social
-tags: [friendship, distance, maintenance]
-triggers: ["keep a long distance friendship", "stay in touch with a distant friend", "maintain a friendship over distance"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: friendship, distance, maintenance
+  triggers: keep a long distance friendship; stay in touch with a distant friend; maintain a friendship over distance
 ---
 
 # Keep a long-distance friendship alive with small, regular contact instead of rare long calls

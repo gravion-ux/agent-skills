@@ -1,9 +1,11 @@
 ---
 name: retire-a-feature-flag-after-rollout
 description: Remove a fully rolled-out feature flag and its branches after verifying every consumer is migrated. Use when the user wants an expired feature flag removed from production code.
-domain: software-engineering
-tags: [feature-flags, cleanup, rollout]
-triggers: ["retire feature flag after rollout", "remove expired code flag", "delete completed flag branches"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: feature-flags, cleanup, rollout
+  triggers: retire feature flag after rollout; remove expired code flag; delete completed flag branches
 ---
 
 # Remove a fully rolled-out feature flag and its branches after verifying every consumer is migrated

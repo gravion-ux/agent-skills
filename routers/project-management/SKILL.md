@@ -1,9 +1,11 @@
 ---
 name: router-project-management
 description: Route work in the Project management domain to the right leaf skill. Use when a task clearly belongs to project-management.
-domain: project-management
-tags: [router, routing, project-management]
-triggers: ["route a project-management task", "which project-management skill should I use"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: router, routing, project-management
+  triggers: route a project-management task; which project-management skill should I use
 ---
 
 # Project management router

@@ -1,9 +1,11 @@
 ---
 name: track-spending-in-one-place
 description: Consolidate every spending source into one place so the totals can be trusted. Use when the user wants to see all of their spending together instead of scattered across accounts.
-domain: personal-finance
-tags: [tracking, spending, organising]
-triggers: ["track my spending in one place", "consolidate all my spending records", "one place to see all my spending"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: tracking, spending, organising
+  triggers: track my spending in one place; consolidate all my spending records; one place to see all my spending
 ---
 
 # Consolidate every spending source into one place so the totals can be trusted

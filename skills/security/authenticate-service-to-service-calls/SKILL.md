@@ -1,9 +1,11 @@
 ---
 name: authenticate-service-to-service-calls
 description: Authenticate service-to-service calls with scoped identities and verified caller identity. Use when the user needs one backend service to call another with a trusted identity.
-domain: security
-tags: [service-identity, workload-credentials, mTLS]
-triggers: ["authenticate service to service calls", "secure internal api calls with workload identity", "verify a calling service identity"]
+license: MIT
+metadata:
+  domain: security
+  tags: service-identity, workload-credentials, mTLS
+  triggers: authenticate service to service calls; secure internal api calls with workload identity; verify a calling service identity
 ---
 
 # Authenticate service-to-service calls with scoped identities and verified caller identity

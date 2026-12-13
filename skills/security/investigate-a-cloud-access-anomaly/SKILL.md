@@ -1,9 +1,11 @@
 ---
 name: investigate-a-cloud-access-anomaly
 description: Investigate a suspicious cloud sign-in by reconstructing the session and scoping the access taken. Use when the user reports an unfamiliar sign-in or unusual privilege use in a cloud account.
-domain: security
-tags: [investigation, cloud-access, sign-in]
-triggers: ["investigate a suspicious cloud sign in", "review unusual cloud account activity", "trace an unknown cloud login"]
+license: MIT
+metadata:
+  domain: security
+  tags: investigation, cloud-access, sign-in
+  triggers: investigate a suspicious cloud sign in; review unusual cloud account activity; trace an unknown cloud login
 ---
 
 # Investigate a suspicious cloud sign-in by reconstructing the session and scoping the access taken

@@ -1,9 +1,11 @@
 ---
 name: write-a-technical-debt-register
 description: Record technical debt with evidence, impact, effort, ownership, and a clear prioritization order. Use when the user wants a practical register of outstanding code debt.
-domain: software-engineering
-tags: [technical-debt, prioritization, planning]
-triggers: ["create a technical debt register", "rank technical debt by cost"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: technical-debt, prioritization, planning
+  triggers: create a technical debt register; rank technical debt by cost
 ---
 
 # Record technical debt with evidence, impact, effort, ownership, and a clear prioritization order

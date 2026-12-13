@@ -1,9 +1,11 @@
 ---
 name: configure-a-load-balancer-health-check
 description: Configure a load-balancer health check that reflects real service readiness. Use when the user needs a backend added, removed, or corrected based on health-check behaviour.
-domain: networking
-tags: [load-balancer, health-check, backend, availability]
-triggers: ["configure a load balancer health check", "set up backend health checks", "why is my load balancer marking backends unhealthy"]
+license: MIT
+metadata:
+  domain: networking
+  tags: load-balancer, health-check, backend, availability
+  triggers: configure a load balancer health check; set up backend health checks; why is my load balancer marking backends unhealthy
 ---
 
 # Configure a load-balancer health check that reflects real service readiness

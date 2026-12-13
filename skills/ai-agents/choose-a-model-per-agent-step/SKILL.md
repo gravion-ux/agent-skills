@@ -1,9 +1,11 @@
 ---
 name: choose-a-model-per-agent-step
 description: Choose a model for each agent step from measured task difficulty, budget, and fallback criteria. Use when the user wants a multi-step agent to select models dynamically per operation.
-domain: ai-agents
-tags: [model-routing, model-selection, cost-control]
-triggers: ["choose a model per agent step", "route agent steps to models", "select models dynamically for agents"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: model-routing, model-selection, cost-control
+  triggers: choose a model per agent step; route agent steps to models; select models dynamically for agents
 ---
 
 # Choose a model for each agent step from measured task difficulty, budget, and fallback criteria

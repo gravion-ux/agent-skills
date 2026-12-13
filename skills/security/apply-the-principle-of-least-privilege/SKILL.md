@@ -1,9 +1,11 @@
 ---
 name: apply-the-principle-of-least-privilege
 description: Reduce identity permissions to the minimum needed for each task and verify the result. Use when the user wants service, user, or role permissions narrowed to justified access.
-domain: security
-tags: [least-privilege, iam, access-review]
-triggers: ["apply the principle of least privilege", "reduce service permissions to minimum access", "tighten role scopes and permissions"]
+license: MIT
+metadata:
+  domain: security
+  tags: least-privilege, iam, access-review
+  triggers: apply the principle of least privilege; reduce service permissions to minimum access; tighten role scopes and permissions
 ---
 
 # Reduce identity permissions to the minimum needed for each task and verify the result

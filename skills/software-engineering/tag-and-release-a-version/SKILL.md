@@ -1,9 +1,11 @@
 ---
 name: tag-and-release-a-version
 description: Prepare and tag a version with passing tests, matching release notes, and a recoverable release record. Use when the user wants to publish a versioned software release.
-domain: software-engineering
-tags: [versioning, release-engineering, tagging]
-triggers: ["tag and release a version", "create an annotated release tag"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: versioning, release-engineering, tagging
+  triggers: tag and release a version; create an annotated release tag
 ---
 
 # Prepare and tag a version with passing tests, matching release notes, and a recoverable release record

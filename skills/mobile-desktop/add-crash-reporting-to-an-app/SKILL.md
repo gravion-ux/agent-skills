@@ -1,9 +1,11 @@
 ---
 name: add-crash-reporting-to-an-app
 description: Add privacy-safe crash reporting with redaction, deduplication, and release comparison. Use when the user needs to add crash reporting to a mobile or desktop application.
-domain: mobile-desktop
-tags: [crash-reporting, diagnostics, privacy]
-triggers: ["app crash reporting", "add privacy-safe crash reports", "compare crashes across releases"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: crash-reporting, diagnostics, privacy
+  triggers: app crash reporting; add privacy-safe crash reports; compare crashes across releases
 ---
 
 # Add privacy-safe crash reporting with redaction, deduplication, and release comparison

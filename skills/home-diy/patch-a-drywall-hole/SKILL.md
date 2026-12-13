@@ -1,9 +1,11 @@
 ---
 name: patch-a-drywall-hole
 description: Patch a hole in drywall so the repair blends into the surrounding wall. Use when the user has a hole or a dent in a plasterboard wall to repair.
-domain: home-diy
-tags: [drywall, patching, repair]
-triggers: ["patch a drywall hole", "fill a hole in the plasterboard wall", "fix a dent in the wall"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: drywall, patching, repair
+  triggers: patch a drywall hole; fill a hole in the plasterboard wall; fix a dent in the wall
 ---
 
 # Patch a hole in drywall so the repair blends into the surrounding wall

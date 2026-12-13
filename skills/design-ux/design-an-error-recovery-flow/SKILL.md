@@ -1,9 +1,11 @@
 ---
 name: design-an-error-recovery-flow
 description: Design an error recovery flow that preserves work and offers a clear next step. Use when the user needs a recoverable journey for a failed or interrupted task.
-domain: design-ux
-tags: [error-recovery, resilience, workflow, accessibility]
-triggers: ["error recovery flow", "design an error recovery flow", "recover a failed user task"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: error-recovery, resilience, workflow, accessibility
+  triggers: error recovery flow; design an error recovery flow; recover a failed user task
 ---
 
 # Design an error recovery flow that preserves work and offers a clear next step

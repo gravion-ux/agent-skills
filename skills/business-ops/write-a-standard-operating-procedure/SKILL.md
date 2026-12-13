@@ -1,9 +1,11 @@
 ---
 name: write-a-standard-operating-procedure
 description: Write a standard operating procedure with repeatable steps, controls, and escalation rules. Use when the user needs a consistent procedure others can execute without improvisation.
-domain: business-ops
-tags: [sop, controls, escalation]
-triggers: ["write standard operating procedure", "write business SOP", "procedure steps and escalation"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: sop, controls, escalation
+  triggers: write standard operating procedure; write business SOP; procedure steps and escalation
 ---
 
 # Write a standard operating procedure with repeatable steps, controls, and escalation rules

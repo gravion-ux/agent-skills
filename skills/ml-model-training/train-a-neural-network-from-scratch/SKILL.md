@@ -1,9 +1,11 @@
 ---
 name: train-a-neural-network-from-scratch
 description: Train a neural network from scratch with reproducible data, weights, and checkpoints. Use when the user needs to build and train a neural network without a pre-trained model.
-domain: ml-model-training
-tags: [neural-networks, deep-learning, model-training]
-triggers: ["train neural network from scratch", "build neural network from scratch", "train custom deep learning model"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: neural-networks, deep-learning, model-training
+  triggers: train neural network from scratch; build neural network from scratch; train custom deep learning model
 ---
 
 # Train a neural network from scratch with reproducible data, weights, and checkpoints

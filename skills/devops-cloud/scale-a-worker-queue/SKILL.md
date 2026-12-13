@@ -1,9 +1,11 @@
 ---
 name: scale-a-worker-queue
 description: Scale queue workers against backlog depth and lag while keeping cost within the budget ceiling. Use when the user needs to tune worker concurrency because a cloud queue is falling behind.
-domain: devops-cloud
-tags: [queue-scaling, worker-concurrency, backlog, throughput]
-triggers: ["scale a worker queue", "increase queue worker concurrency", "reduce a queue backlog"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: queue-scaling, worker-concurrency, backlog, throughput
+  triggers: scale a worker queue; increase queue worker concurrency; reduce a queue backlog
 ---
 
 # Scale queue workers against backlog depth and lag while keeping cost within the budget ceiling

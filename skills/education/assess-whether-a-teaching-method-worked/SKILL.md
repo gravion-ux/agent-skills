@@ -1,9 +1,11 @@
 ---
 name: assess-whether-a-teaching-method-worked
 description: Assess a teaching method by comparing what changed in the learners' work, not in the room. Use when the user wants to know whether a way of teaching actually helped.
-domain: education
-tags: [evaluation, method, reflection]
-triggers: ["assess whether a teaching method worked", "did my lesson approach help", "review the effectiveness of a teaching strategy"]
+license: MIT
+metadata:
+  domain: education
+  tags: evaluation, method, reflection
+  triggers: assess whether a teaching method worked; did my lesson approach help; review the effectiveness of a teaching strategy
 ---
 
 # Assess a teaching method by comparing what changed in the learners' work, not in the room

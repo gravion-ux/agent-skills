@@ -1,9 +1,11 @@
 ---
 name: assemble-flat-pack-furniture
 description: Assemble flat-pack furniture in the right order with the fittings checked before it is built. Use when the user wants to put together a flat-pack piece of furniture.
-domain: home-diy
-tags: [assembly, flat-pack, furniture]
-triggers: ["assemble flat pack furniture", "put together an ikea style wardrobe", "flat pack assembly order"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: assembly, flat-pack, furniture
+  triggers: assemble flat pack furniture; put together an ikea style wardrobe; flat pack assembly order
 ---
 
 # Assemble flat-pack furniture in the right order with the fittings checked before it is built

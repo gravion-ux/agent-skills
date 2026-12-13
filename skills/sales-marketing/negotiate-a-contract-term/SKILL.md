@@ -1,9 +1,11 @@
 ---
 name: negotiate-a-contract-term
 description: Negotiate a contract term by knowing what matters to both sides and trading on it. Use when the user is negotiating a clause in a customer or supplier contract.
-domain: sales-marketing
-tags: [negotiation, contract, terms]
-triggers: ["negotiate a contract term", "push back on a clause in a customer contract", "trade terms in a deal"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: negotiation, contract, terms
+  triggers: negotiate a contract term; push back on a clause in a customer contract; trade terms in a deal
 ---
 
 # Negotiate a contract term by knowing what matters to both sides and trading on it

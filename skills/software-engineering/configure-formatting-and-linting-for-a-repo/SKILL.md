@@ -1,9 +1,11 @@
 ---
 name: configure-formatting-and-linting-for-a-repo
 description: Configure repository formatting and linting with reproducible rules and a staged adoption path. Use when the user wants consistent formatting and static lint checks enforced in a codebase.
-domain: software-engineering
-tags: [linting, formatting, static-analysis]
-triggers: ["configure repo formatting linting", "enforce consistent code style", "add formatter and linter checks"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: linting, formatting, static-analysis
+  triggers: configure repo formatting linting; enforce consistent code style; add formatter and linter checks
 ---
 
 # Configure repository formatting and linting with reproducible rules and a staged adoption path

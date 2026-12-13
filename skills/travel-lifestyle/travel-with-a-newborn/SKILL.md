@@ -1,9 +1,11 @@
 ---
 name: travel-with-a-newborn
 description: Plan travel with a newborn around feeding, sleep, health checks and airport logistics. Use when the user wants to travel with a very young baby.
-domain: travel-lifestyle
-tags: [newborn, baby, travel]
-triggers: ["travel with a newborn", "flying with a very young baby", "travelling with an infant logistics"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: newborn, baby, travel
+  triggers: travel with a newborn; flying with a very young baby; travelling with an infant logistics
 ---
 
 # Plan travel with a newborn around feeding, sleep, health checks and airport logistics

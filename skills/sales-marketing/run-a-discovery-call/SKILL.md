@@ -1,9 +1,11 @@
 ---
 name: run-a-discovery-call
 description: Run a discovery call by asking about the situation before proposing anything. Use when the user has a call with a prospect to understand their problem.
-domain: sales-marketing
-tags: [discovery, call, sales]
-triggers: ["run a discovery call", "questions for a first sales call", "understand a prospect's situation"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: discovery, call, sales
+  triggers: run a discovery call; questions for a first sales call; understand a prospect's situation
 ---
 
 # Run a discovery call by asking about the situation before proposing anything

@@ -1,9 +1,11 @@
 ---
 name: prepare-a-team-meeting-agenda
 description: Prepare a focused team meeting agenda with objectives, owners, and timed discussion items. Use when the user needs to organize a structured team meeting.
-domain: business-ops
-tags: [meeting-agenda, team-meetings, facilitation]
-triggers: ["team meeting agenda", "prepare a team meeting agenda", "focused team meeting agenda"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: meeting-agenda, team-meetings, facilitation
+  triggers: team meeting agenda; prepare a team meeting agenda; focused team meeting agenda
 ---
 
 # Prepare a focused team meeting agenda with objectives, owners, and timed discussion items

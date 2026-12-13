@@ -1,9 +1,11 @@
 ---
 name: run-an-agent-in-a-docker-sandbox
 description: Run an agent inside a Docker sandbox with pinned image, restricted mounts and a hard time limit. Use when the user wants an agent's code execution contained in a Docker container.
-domain: ai-agents
-tags: [docker, container, isolation]
-triggers: ["docker sandbox for an agent", "run an agent in a container", "containerised agent execution"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: docker, container, isolation
+  triggers: docker sandbox for an agent; run an agent in a container; containerised agent execution
 ---
 
 # Run an agent inside a Docker sandbox with pinned image, restricted mounts and a hard time limit

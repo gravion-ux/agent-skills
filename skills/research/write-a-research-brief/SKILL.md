@@ -1,9 +1,11 @@
 ---
 name: write-a-research-brief
 description: Write a research brief that connects evidence to a decision and confidence. Use when the user needs a concise evidence briefing for a specific decision.
-domain: research
-tags: [research-brief, decision-support, confidence]
-triggers: ["decision research brief", "write a research brief"]
+license: MIT
+metadata:
+  domain: research
+  tags: research-brief, decision-support, confidence
+  triggers: decision research brief; write a research brief
 ---
 
 # Write a research brief that connects evidence to a decision and confidence

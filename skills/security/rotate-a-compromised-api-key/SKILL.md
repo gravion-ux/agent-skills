@@ -1,9 +1,11 @@
 ---
 name: rotate-a-compromised-api-key
 description: Rotate a compromised API key while preserving service continuity and audit evidence. Use when the user needs an exposed API key revoked and replaced safely.
-domain: security
-tags: [api-keys, credential-rotation, incident-response]
-triggers: ["rotate a compromised api key", "replace an exposed api credential", "revoke and issue a new api key"]
+license: MIT
+metadata:
+  domain: security
+  tags: api-keys, credential-rotation, incident-response
+  triggers: rotate a compromised api key; replace an exposed api credential; revoke and issue a new api key
 ---
 
 # Rotate a compromised API key while preserving service continuity and audit evidence

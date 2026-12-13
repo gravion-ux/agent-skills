@@ -1,9 +1,11 @@
 ---
 name: apologise-well
 description: Apologise in a way that names the harm, takes responsibility and moves forward. Use when the user has done something that needs a real apology rather than an excuse.
-domain: relationships-social
-tags: [apology, repair, honesty]
-triggers: ["apologise well", "how to apologise for real", "write an apology that lands properly"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: apology, repair, honesty
+  triggers: apologise well; how to apologise for real; write an apology that lands properly
 ---
 
 # Apologise in a way that names the harm, takes responsibility and moves forward

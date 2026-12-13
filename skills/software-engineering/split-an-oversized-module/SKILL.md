@@ -1,9 +1,11 @@
 ---
 name: split-an-oversized-module
 description: Split an oversized module into cohesive units with explicit imports and unchanged behavior. Use when the user wants one oversized source module divided without changing its contract.
-domain: software-engineering
-tags: [module-refactoring, code-organization, compatibility]
-triggers: ["split oversized module", "divide giant source file", "break module into units"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: module-refactoring, code-organization, compatibility
+  triggers: split oversized module; divide giant source file; break module into units
 ---
 
 # Split an oversized module into cohesive units with explicit imports and unchanged behavior

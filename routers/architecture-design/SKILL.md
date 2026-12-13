@@ -1,9 +1,11 @@
 ---
 name: router-architecture-design
 description: Route work in the Architecture and system design domain to the right leaf skill. Use when a task clearly belongs to architecture-design.
-domain: architecture-design
-tags: [router, routing, architecture-design]
-triggers: ["route a architecture-design task", "which architecture-design skill should I use"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: router, routing, architecture-design
+  triggers: route a architecture-design task; which architecture-design skill should I use
 ---
 
 # Architecture and system design router

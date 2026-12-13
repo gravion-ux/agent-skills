@@ -1,9 +1,11 @@
 ---
 name: optimise-a-post-for-search-engines
 description: Adjust a published post for search intent, structure and technical basics. Use when the user wants an existing article improved for organic search.
-domain: content-creation
-tags: [seo, search, technical-check]
-triggers: ["optimise a post for search engines", "improve my article's SEO", "seo audit of a blog post"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: seo, search, technical-check
+  triggers: optimise a post for search engines; improve my article's SEO; seo audit of a blog post
 ---
 
 # Adjust a published post for search intent, structure and technical basics

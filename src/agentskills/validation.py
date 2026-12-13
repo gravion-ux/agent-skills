@@ -12,7 +12,10 @@ from agentskills.frontmatter import parse_frontmatter
 from agentskills.generation import SECTION_ORDER
 
 PLACEHOLDER_MARKERS: tuple[str, ...] = ("TBD", "TODO", "FIXME", "XXX", "lorem")
-REQUIRED_FRONTMATTER: tuple[str, ...] = ("name", "description", "domain", "tags", "triggers")
+REQUIRED_FRONTMATTER: tuple[str, ...] = ("name", "description", "license", "metadata")
+SPEC_FRONTMATTER: frozenset[str] = frozenset(
+    {"name", "description", "license", "compatibility", "metadata", "allowed-tools"}
+)
 MAX_DESCRIPTION_LENGTH = 1024
 
 _HEADING_RE = re.compile(r"^##\s+(.+?)\s*$", re.MULTILINE)
@@ -53,6 +56,11 @@ def validate_skill_file(path: Path, expected_name: str) -> list[Finding]:
     for key in REQUIRED_FRONTMATTER:
         if key not in fields:
             findings.append(Finding("error", str(path), f"frontmatter is missing '{key}'"))
+    for key in fields:
+        if key not in SPEC_FRONTMATTER:
+            findings.append(
+                Finding("error", str(path), f"frontmatter field '{key}' is not in the Agent Skills spec")
+            )
 
     name = str(fields.get("name", ""))
     if name != expected_name:

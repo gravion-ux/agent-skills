@@ -1,9 +1,11 @@
 ---
 name: add-a-cookie-consent-banner
 description: Add a cookie consent banner that records choices before enabling nonessential tracking. Use when the user wants a website to ask for consent before optional cookies or tracking.
-domain: web-development
-tags: [cookie-consent, privacy-controls, consent-banner]
-triggers: ["cookie consent web banner", "add a consent banner to a website", "gate non-essential website cookies on consent"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: cookie-consent, privacy-controls, consent-banner
+  triggers: cookie consent web banner; add a consent banner to a website; gate non-essential website cookies on consent
 ---
 
 # Add a cookie consent banner that records choices before enabling nonessential tracking

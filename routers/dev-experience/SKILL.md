@@ -1,9 +1,11 @@
 ---
 name: router-dev-experience
 description: Route work in the Developer experience domain to the right leaf skill. Use when a task clearly belongs to dev-experience.
-domain: dev-experience
-tags: [router, routing, dev-experience]
-triggers: ["route a dev-experience task", "which dev-experience skill should I use"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: router, routing, dev-experience
+  triggers: route a dev-experience task; which dev-experience skill should I use
 ---
 
 # Developer experience router

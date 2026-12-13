@@ -1,9 +1,11 @@
 ---
 name: check-a-draft-for-plagiarism-risk
 description: Scan a draft for passages that overlap too closely with published sources. Use when the user is worried a draft contains borrowed wording.
-domain: content-creation
-tags: [plagiarism, originality, sourcing]
-triggers: ["check a draft for plagiarism risk", "is this draft plagiarised", "similarity check on my draft"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: plagiarism, originality, sourcing
+  triggers: check a draft for plagiarism risk; is this draft plagiarised; similarity check on my draft
 ---
 
 # Scan a draft for passages that overlap too closely with published sources

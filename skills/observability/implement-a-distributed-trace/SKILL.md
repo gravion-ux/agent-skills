@@ -1,9 +1,11 @@
 ---
 name: implement-a-distributed-trace
 description: Instrument a request path with distributed tracing so latency and failures map across service boundaries. Use when the user needs to follow a request across multiple services.
-domain: observability
-tags: [tracing, distributed-tracing, latency]
-triggers: ["implement distributed tracing", "trace a request across services", "add spans to a service"]
+license: MIT
+metadata:
+  domain: observability
+  tags: tracing, distributed-tracing, latency
+  triggers: implement distributed tracing; trace a request across services; add spans to a service
 ---
 
 # Instrument a request path with distributed tracing so latency and failures map across service boundaries

@@ -1,9 +1,11 @@
 ---
 name: tune-tcp-congestion-control
 description: Select and validate a TCP congestion-control setting for a measured network path. Use when the user wants to tune throughput or latency on a known client and server path.
-domain: networking
-tags: [tcp, congestion-control, throughput, performance]
-triggers: ["tune tcp congestion control", "change the tcp congestion algorithm", "optimise tcp throughput on this link"]
+license: MIT
+metadata:
+  domain: networking
+  tags: tcp, congestion-control, throughput, performance
+  triggers: tune tcp congestion control; change the tcp congestion algorithm; optimise tcp throughput on this link
 ---
 
 # Select and validate a TCP congestion-control setting for a measured network path

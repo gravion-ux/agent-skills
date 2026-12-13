@@ -1,9 +1,11 @@
 ---
 name: audit-a-file-for-hidden-side-effects
 description: Audit a file for hidden side effects by tracing I/O globals state and network calls. Use when the user suspects a file performs side effects hidden in helpers or imports.
-domain: code-quality
-tags: [side-effects, audit, dependencies, code-quality]
-triggers: ["hidden side effects", "audit file side effects", "find implicit io effects"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: side-effects, audit, dependencies, code-quality
+  triggers: hidden side effects; audit file side effects; find implicit io effects
 ---
 
 # Audit a file for hidden side effects by tracing I/O globals state and network calls

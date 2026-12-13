@@ -1,9 +1,11 @@
 ---
 name: write-an-onboarding-guide-for-users
 description: Give a new user a day-one path to value with roles, tasks, and support checkpoints. Use when the user wants an onboarding guide that helps new users reach an early success.
-domain: documentation
-tags: [onboarding, users, first-value]
-triggers: ["user onboarding guide", "write a user onboarding guide", "onboarding path for new users"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: onboarding, users, first-value
+  triggers: user onboarding guide; write a user onboarding guide; onboarding path for new users
 ---
 
 # Give a new user a day-one path to value with roles, tasks, and support checkpoints

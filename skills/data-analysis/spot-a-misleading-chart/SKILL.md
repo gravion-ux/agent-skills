@@ -1,9 +1,11 @@
 ---
 name: spot-a-misleading-chart
 description: Identify chart choices that distort comparisons and suggest a more honest representation. Use when the user suspects a chart exaggerates or conceals a comparison.
-domain: data-analysis
-tags: [chart-review, visualization-quality, misleading-graphics]
-triggers: ["misleading chart", "check chart for distortion", "review misleading visualization"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: chart-review, visualization-quality, misleading-graphics
+  triggers: misleading chart; check chart for distortion; review misleading visualization
 ---
 
 # Identify chart choices that distort comparisons and suggest a more honest representation

@@ -1,9 +1,11 @@
 ---
 name: run-a-smoke-test-after-a-deploy
 description: Run a smoke test after a deploy that checks the critical path once against the new release. Use when the user wants a fast release check that confirms the deployment is alive.
-domain: testing-qa
-tags: [smoke-test, deployment, release-check]
-triggers: ["smoke test after a deploy", "post-deploy smoke check", "run a deploy smoke test"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: smoke-test, deployment, release-check
+  triggers: smoke test after a deploy; post-deploy smoke check; run a deploy smoke test
 ---
 
 # Run a smoke test after a deploy that checks the critical path once against the new release

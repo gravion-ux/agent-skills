@@ -1,9 +1,11 @@
 ---
 name: test-a-feature-flagged-code-path
 description: Test a feature-flagged code path by exercising both flag states in separate deterministic runs. Use when the user wants proof that both sides of a feature flag behave correctly.
-domain: testing-qa
-tags: [feature-flags, branch-testing, variant-coverage]
-triggers: ["test a feature flagged code path", "test both sides of a feature flag", "feature flag on and off test"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: feature-flags, branch-testing, variant-coverage
+  triggers: test a feature flagged code path; test both sides of a feature flag; feature flag on and off test
 ---
 
 # Test a feature-flagged code path by exercising both flag states in separate deterministic runs

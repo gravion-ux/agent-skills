@@ -1,9 +1,11 @@
 ---
 name: generate-practice-quiz
 description: Generate a practice quiz with graded questions from the learner's notes. Use when the user wants an agent to create questions from a set of study notes.
-domain: learning-skills
-tags: [quiz, practice, assessment]
-triggers: ["practice quiz", "generate a practice quiz", "quiz from my study notes"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: quiz, practice, assessment
+  triggers: practice quiz; generate a practice quiz; quiz from my study notes
 ---
 
 # Generate a practice quiz with graded questions from the learner's notes

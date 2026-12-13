@@ -1,9 +1,11 @@
 ---
 name: calculate-a-unit-economics-model
 description: Calculate a unit economics model that shows the margin on each unit sold. Use when the user wants to understand the margin on a single sale or customer.
-domain: finance-accounting
-tags: [unit-economics, margin, modelling]
-triggers: ["calculate unit economics", "margin on a single customer or order", "contribution margin and payback model"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: unit-economics, margin, modelling
+  triggers: calculate unit economics; margin on a single customer or order; contribution margin and payback model
 ---
 
 # Calculate a unit economics model that shows the margin on each unit sold

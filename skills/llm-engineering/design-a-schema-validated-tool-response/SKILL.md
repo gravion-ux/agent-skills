@@ -1,9 +1,11 @@
 ---
 name: design-a-schema-validated-tool-response
 description: Design a schema-validated response contract so tool results remain valid across every model turn. Use when the user wants tool results constrained to a predictable machine-readable schema.
-domain: llm-engineering
-tags: [schema, tool-calls, structured-output, contracts]
-triggers: ["design tool response schema", "schema validated tool response", "validate tool result contract"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: schema, tool-calls, structured-output, contracts
+  triggers: design tool response schema; schema validated tool response; validate tool result contract
 ---
 
 # Design a schema-validated response contract so tool results remain valid across every model turn

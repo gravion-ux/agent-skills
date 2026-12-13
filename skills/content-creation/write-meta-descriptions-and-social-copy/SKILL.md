@@ -1,9 +1,11 @@
 ---
 name: write-meta-descriptions-and-social-copy
 description: Write meta descriptions and social copy that match the page's hook and audience. Use when the user needs search and social copy for a published piece.
-domain: content-creation
-tags: [meta-description, social-copy, seo]
-triggers: ["write meta descriptions and social copy", "meta description for my page", "social caption for a blog post"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: meta-description, social-copy, seo
+  triggers: write meta descriptions and social copy; meta description for my page; social caption for a blog post
 ---
 
 # Write meta descriptions and social copy that match the page's hook and audience

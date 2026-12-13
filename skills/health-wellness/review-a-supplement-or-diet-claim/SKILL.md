@@ -1,9 +1,11 @@
 ---
 name: review-a-supplement-or-diet-claim
 description: Review a supplement or diet claim against its evidence, dose and safety before acting. Use when the user has seen a health claim and wants it checked before they try it.
-domain: health-wellness
-tags: [evidence, supplements, critical-thinking]
-triggers: ["review a supplement claim", "is this diet claim actually true", "check the evidence for a health claim"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: evidence, supplements, critical-thinking
+  triggers: review a supplement claim; is this diet claim actually true; check the evidence for a health claim
 ---
 
 # Review a supplement or diet claim against its evidence, dose and safety before acting

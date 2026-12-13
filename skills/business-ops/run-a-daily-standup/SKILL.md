@@ -1,9 +1,11 @@
 ---
 name: run-a-daily-standup
 description: Run a daily standup with consistent updates, blockers, and assigned follow-ups. Use when the user needs to run a recurring team status meeting.
-domain: business-ops
-tags: [standup, daily-meetings, team-routines]
-triggers: ["daily standup", "run a daily standup", "daily team standup"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: standup, daily-meetings, team-routines
+  triggers: daily standup; run a daily standup; daily team standup
 ---
 
 # Run a daily standup with consistent updates, blockers, and assigned follow-ups

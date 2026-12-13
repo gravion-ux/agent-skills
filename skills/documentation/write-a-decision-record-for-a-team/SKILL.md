@@ -1,9 +1,11 @@
 ---
 name: write-a-decision-record-for-a-team
 description: Capture a team decision, its context, alternatives, consequences, and review date. Use when the user wants a durable record of why a technical or product decision was made.
-domain: documentation
-tags: [decision-record, team, trade-offs]
-triggers: ["document an architecture decision", "write a decision record", "team decision record"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: decision-record, team, trade-offs
+  triggers: document an architecture decision; write a decision record; team decision record
 ---
 
 # Capture a team decision, its context, alternatives, consequences, and review date

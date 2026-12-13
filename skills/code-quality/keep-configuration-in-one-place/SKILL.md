@@ -1,9 +1,11 @@
 ---
 name: keep-configuration-in-one-place
 description: Consolidate scattered configuration into one typed source with documented defaults. Use when the user wants configuration values scattered across a codebase brought together.
-domain: code-quality
-tags: [configuration, centralization, typed-config, code-quality]
-triggers: ["centralize configuration", "one configuration source", "collect scattered config"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: configuration, centralization, typed-config, code-quality
+  triggers: centralize configuration; one configuration source; collect scattered config
 ---
 
 # Consolidate scattered configuration into one typed source with documented defaults

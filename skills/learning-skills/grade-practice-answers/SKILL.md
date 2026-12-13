@@ -1,9 +1,11 @@
 ---
 name: grade-practice-answers
 description: Grade practice answers against clear criteria and identify the next correction. Use when the user wants feedback on answers to completed practice questions.
-domain: learning-skills
-tags: [feedback, grading, practice]
-triggers: ["practice answer review", "grade with a practice answer review", "request a practice answer review"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: feedback, grading, practice
+  triggers: practice answer review; grade with a practice answer review; request a practice answer review
 ---
 
 # Grade practice answers against clear criteria and identify the next correction

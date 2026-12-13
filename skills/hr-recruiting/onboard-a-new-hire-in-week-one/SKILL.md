@@ -1,9 +1,11 @@
 ---
 name: onboard-a-new-hire-in-week-one
 description: Onboard a new hire in week one with access, context and a clear first deliverable. Use when the user is preparing for a new starter joining the team.
-domain: hr-recruiting
-tags: [onboarding, first-week, new-hire]
-triggers: ["onboard a new hire in week one", "prepare for someone's first day at work", "new starter first week plan"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: onboarding, first-week, new-hire
+  triggers: onboard a new hire in week one; prepare for someone's first day at work; new starter first week plan
 ---
 
 # Onboard a new hire in week one with access, context and a clear first deliverable

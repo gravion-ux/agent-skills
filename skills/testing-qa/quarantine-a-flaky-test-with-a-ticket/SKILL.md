@@ -1,9 +1,11 @@
 ---
 name: quarantine-a-flaky-test-with-a-ticket
 description: Quarantine a flaky test behind a tracking ticket and an expiry date instead of retrying it. Use when the user needs to unblock a suite while a flaky test is investigated.
-domain: testing-qa
-tags: [quarantine, flaky-test, ticket-tracking]
-triggers: ["quarantine a flaky test with a ticket", "skip a flaky test and track it", "move flaky test to quarantine"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: quarantine, flaky-test, ticket-tracking
+  triggers: quarantine a flaky test with a ticket; skip a flaky test and track it; move flaky test to quarantine
 ---
 
 # Quarantine a flaky test behind a tracking ticket and an expiry date instead of retrying it

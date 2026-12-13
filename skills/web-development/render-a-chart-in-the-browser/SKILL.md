@@ -1,9 +1,11 @@
 ---
 name: render-a-chart-in-the-browser
 description: Render an accessible browser chart with a data table fallback and readable axis labels. Use when the user wants a chart drawn in the browser from a data series.
-domain: web-development
-tags: [charts, visualization, accessibility]
-triggers: ["chart in the browser", "render a data chart on the page", "browser chart with data table fallback"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: charts, visualization, accessibility
+  triggers: chart in the browser; render a data chart on the page; browser chart with data table fallback
 ---
 
 # Render an accessible browser chart with a data table fallback and readable axis labels

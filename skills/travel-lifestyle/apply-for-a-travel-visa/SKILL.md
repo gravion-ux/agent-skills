@@ -1,9 +1,11 @@
 ---
 name: apply-for-a-travel-visa
 description: Prepare a travel visa application with every document checked against the official rules. Use when the user needs to apply for a visa for travel to another country.
-domain: travel-lifestyle
-tags: [visa, documents, immigration]
-triggers: ["apply for a travel visa", "visa application documents checklist", "what do I need for a visa"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: visa, documents, immigration
+  triggers: apply for a travel visa; visa application documents checklist; what do I need for a visa
 ---
 
 # Prepare a travel visa application with every document checked against the official rules

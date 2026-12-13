@@ -1,9 +1,11 @@
 ---
 name: deduplicate-records-in-a-warehouse
 description: Remove duplicate records from a warehouse table while keeping the correct survivor. Use when the user wants to clean duplicate rows out of a warehouse table.
-domain: data-engineering
-tags: [deduplication, cleanup, warehouse]
-triggers: ["deduplicate warehouse records", "remove duplicate rows from a table", "clean duplicate records in a warehouse"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: deduplication, cleanup, warehouse
+  triggers: deduplicate warehouse records; remove duplicate rows from a table; clean duplicate records in a warehouse
 ---
 
 # Remove duplicate records from a warehouse table while keeping the correct survivor

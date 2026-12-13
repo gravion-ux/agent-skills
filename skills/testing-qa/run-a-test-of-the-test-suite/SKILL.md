@@ -1,9 +1,11 @@
 ---
 name: run-a-test-of-the-test-suite
 description: Run a test of the test suite by mutating the code and confirming the expected tests fail. Use when the user wants evidence that the test suite actually catches defects.
-domain: testing-qa
-tags: [mutation-testing, suite-validation, test-quality]
-triggers: ["run a test of the test suite", "mutation test the suite", "prove tests catch defects"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: mutation-testing, suite-validation, test-quality
+  triggers: run a test of the test suite; mutation test the suite; prove tests catch defects
 ---
 
 # Run a test of the test suite by mutating the code and confirming the expected tests fail

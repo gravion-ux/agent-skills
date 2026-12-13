@@ -1,9 +1,11 @@
 ---
 name: price-an-agent-run
 description: Price an agent run by itemizing model tokens, tool calls, storage, and retry overhead. Use when the user needs the measurable cost and budget variance of an agent execution.
-domain: ai-agents
-tags: [cost-accounting, token-usage, budgeting]
-triggers: ["price an agent run", "calculate the cost of agent execution", "itemize agent tool and token costs"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: cost-accounting, token-usage, budgeting
+  triggers: price an agent run; calculate the cost of agent execution; itemize agent tool and token costs
 ---
 
 # Price an agent run by itemizing model tokens, tool calls, storage, and retry overhead

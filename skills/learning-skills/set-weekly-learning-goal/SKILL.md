@@ -1,9 +1,11 @@
 ---
 name: set-weekly-learning-goal
 description: Set a weekly learning goal with a visible outcome and a completion check. Use when the user needs a measurable goal for one week of study.
-domain: learning-skills
-tags: [goals, planning, learning]
-triggers: ["weekly learning goal", "set a weekly learning goal", "learning goal for this week"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: goals, planning, learning
+  triggers: weekly learning goal; set a weekly learning goal; learning goal for this week
 ---
 
 # Set a weekly learning goal with a visible outcome and a completion check

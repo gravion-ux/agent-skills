@@ -1,9 +1,11 @@
 ---
 name: handle-a-schema-mismatch-between-systems
 description: Reconcile two incompatible schemas by mapping fields, preserving nulls and quarantining bad rows. Use when the user must join or migrate data whose field types or names differ.
-domain: data-engineering
-tags: [schema-mapping, data-quality, integration]
-triggers: ["schema mismatch between systems", "map incompatible source schemas", "fix field type mismatch"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: schema-mapping, data-quality, integration
+  triggers: schema mismatch between systems; map incompatible source schemas; fix field type mismatch
 ---
 
 # Reconcile two incompatible schemas by mapping fields, preserving nulls and quarantining bad rows

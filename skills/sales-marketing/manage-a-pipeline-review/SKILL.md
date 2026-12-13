@@ -1,9 +1,11 @@
 ---
 name: manage-a-pipeline-review
 description: Manage a pipeline review by checking each deal against evidence rather than optimism. Use when the user runs a regular review of the sales pipeline with the team.
-domain: sales-marketing
-tags: [pipeline, review, forecast]
-triggers: ["manage a pipeline review", "weekly sales pipeline check", "forecast accuracy on open deals"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: pipeline, review, forecast
+  triggers: manage a pipeline review; weekly sales pipeline check; forecast accuracy on open deals
 ---
 
 # Manage a pipeline review by checking each deal against evidence rather than optimism

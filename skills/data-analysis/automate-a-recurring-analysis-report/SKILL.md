@@ -1,9 +1,11 @@
 ---
 name: automate-a-recurring-analysis-report
 description: Automate a recurring analysis report with validated inputs, scheduled execution, and failure alerts. Use when the user wants a repeatable report delivered on a schedule.
-domain: data-analysis
-tags: [report-automation, scheduled-analysis, monitoring]
-triggers: ["recurring analysis report", "automate weekly analysis report", "schedule analysis with alerts"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: report-automation, scheduled-analysis, monitoring
+  triggers: recurring analysis report; automate weekly analysis report; schedule analysis with alerts
 ---
 
 # Automate a recurring analysis report with validated inputs, scheduled execution, and failure alerts

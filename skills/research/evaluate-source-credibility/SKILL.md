@@ -1,9 +1,11 @@
 ---
 name: evaluate-source-credibility
 description: Evaluate source credibility by checking provenance, evidence, expertise, and transparency. Use when the user needs to judge how much weight a research source should receive.
-domain: research
-tags: [source-credibility, provenance, confidence]
-triggers: ["research source credibility", "evaluate the credibility of a source"]
+license: MIT
+metadata:
+  domain: research
+  tags: source-credibility, provenance, confidence
+  triggers: research source credibility; evaluate the credibility of a source
 ---
 
 # Evaluate source credibility by checking provenance, evidence, expertise, and transparency

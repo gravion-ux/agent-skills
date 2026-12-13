@@ -1,9 +1,11 @@
 ---
 name: generate-a-product-shot
 description: Create a clean product shot that presents the item accurately at the requested dimensions. Use when the user needs a still product image for a listing, catalogue, or campaign.
-domain: image-visual
-tags: [product-photography, product-shot, ecommerce]
-triggers: ["generate a product shot", "create a clean product photo", "catalog product image"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: product-photography, product-shot, ecommerce
+  triggers: generate a product shot; create a clean product photo; catalog product image
 ---
 
 # Create a clean product shot that presents the item accurately at the requested dimensions

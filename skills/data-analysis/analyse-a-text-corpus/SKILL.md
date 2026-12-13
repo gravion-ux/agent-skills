@@ -1,9 +1,11 @@
 ---
 name: analyse-a-text-corpus
 description: Analyze a text corpus with transparent preprocessing, topic evidence, and document-level traceability. Use when the user needs to extract patterns from a collection of documents.
-domain: data-analysis
-tags: [text-analysis, corpus-analysis, topic-modeling]
-triggers: ["text corpus analysis", "analyze text collection", "find topics in documents"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: text-analysis, corpus-analysis, topic-modeling
+  triggers: text corpus analysis; analyze text collection; find topics in documents
 ---
 
 # Analyze a text corpus with transparent preprocessing, topic evidence, and document-level traceability

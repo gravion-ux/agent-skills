@@ -1,9 +1,11 @@
 ---
 name: configure-a-reverse-proxy
 description: Configure a reverse proxy with upstream health, TLS handling, and bounded request limits. Use when the user needs inbound traffic routed through a proxy to one or more backend services.
-domain: networking
-tags: [reverse-proxy, tls, routing, deployment]
-triggers: ["configure a reverse proxy", "set up proxy routing to the backend", "add a reverse proxy in front of this service"]
+license: MIT
+metadata:
+  domain: networking
+  tags: reverse-proxy, tls, routing, deployment
+  triggers: configure a reverse proxy; set up proxy routing to the backend; add a reverse proxy in front of this service
 ---
 
 # Configure a reverse proxy with upstream health, TLS handling, and bounded request limits

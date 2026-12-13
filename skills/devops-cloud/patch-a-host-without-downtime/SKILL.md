@@ -1,9 +1,11 @@
 ---
 name: patch-a-host-without-downtime
 description: Patch a running cloud host by draining its traffic, installing updates, and returning it to service. Use when the user needs to patch a live server while keeping its service available.
-domain: devops-cloud
-tags: [host-patching, zero-downtime, drain, maintenance]
-triggers: ["patch a host without downtime", "drain and patch a live server", "zero downtime host update"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: host-patching, zero-downtime, drain, maintenance
+  triggers: patch a host without downtime; drain and patch a live server; zero downtime host update
 ---
 
 # Patch a running cloud host by draining its traffic, installing updates, and returning it to service

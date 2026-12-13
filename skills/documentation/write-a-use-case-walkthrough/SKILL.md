@@ -1,9 +1,11 @@
 ---
 name: write-a-use-case-walkthrough
 description: Trace one complete use case from user goal through system actions to the final outcome. Use when the user wants an end-to-end scenario that shows how a product supports a real goal.
-domain: documentation
-tags: [use-case, walkthrough, scenario]
-triggers: ["use case walkthrough", "write a use case walkthrough", "end-to-end product scenario"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: use-case, walkthrough, scenario
+  triggers: use case walkthrough; write a use case walkthrough; end-to-end product scenario
 ---
 
 # Trace one complete use case from user goal through system actions to the final outcome

@@ -1,9 +1,11 @@
 ---
 name: manage-skill-dependencies-between-domains
 description: Manage cross-domain skill dependencies so a change in one domain cannot break another. Use when the user wants to change or review skills that depend on each other across domains.
-domain: agent-tooling-meta
-tags: [dependencies, cross-domain, coupling]
-triggers: ["manage skill dependencies between domains", "one domain change breaks another", "reduce coupling between skill sets"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: dependencies, cross-domain, coupling
+  triggers: manage skill dependencies between domains; one domain change breaks another; reduce coupling between skill sets
 ---
 
 # Manage cross-domain skill dependencies so a change in one domain cannot break another

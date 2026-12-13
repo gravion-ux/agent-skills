@@ -1,9 +1,11 @@
 ---
 name: design-a-mobile-first-layout
 description: Design a mobile-first layout that prioritizes the primary task across small screens. Use when the user needs a responsive layout that works well on narrow touch screens.
-domain: design-ux
-tags: [mobile-first, responsive-design, touch-interface, layout]
-triggers: ["mobile first layout", "design a mobile first layout", "create a responsive mobile layout"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: mobile-first, responsive-design, touch-interface, layout
+  triggers: mobile first layout; design a mobile first layout; create a responsive mobile layout
 ---
 
 # Design a mobile-first layout that prioritizes the primary task across small screens

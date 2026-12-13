@@ -1,9 +1,11 @@
 ---
 name: handle-a-form-with-server-actions
 description: Handle a form with server actions, inline validation errors, and a protected resubmission path. Use when the user wants a form submitted through server actions with validation feedback.
-domain: web-development
-tags: [forms, server-actions, validation]
-triggers: ["form with server actions", "submit a form to a server action", "server action form with errors"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: forms, server-actions, validation
+  triggers: form with server actions; submit a form to a server action; server action form with errors
 ---
 
 # Handle a form with server actions, inline validation errors, and a protected resubmission path

@@ -1,9 +1,11 @@
 ---
 name: design-ten-minute-drill
 description: Design a ten-minute drill that exercises one learning objective. Use when the user wants a short practice activity for immediate learning.
-domain: learning-skills
-tags: [practice, drill, learning]
-triggers: ["ten-minute drill", "design a ten-minute drill", "run a ten-minute drill"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: practice, drill, learning
+  triggers: ten-minute drill; design a ten-minute drill; run a ten-minute drill
 ---
 
 # Design a ten-minute drill that exercises one learning objective

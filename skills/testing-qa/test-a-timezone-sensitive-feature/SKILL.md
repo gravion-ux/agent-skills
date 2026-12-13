@@ -1,9 +1,11 @@
 ---
 name: test-a-timezone-sensitive-feature
 description: Test a timezone-sensitive feature by pinning the clock across named zones and daylight-saving edges. Use when the user has scheduling or display logic that depends on local time.
-domain: testing-qa
-tags: [timezone-testing, clock-control, edge-cases]
-triggers: ["test a timezone sensitive feature", "test across daylight saving", "pin the clock for time tests"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: timezone-testing, clock-control, edge-cases
+  triggers: test a timezone sensitive feature; test across daylight saving; pin the clock for time tests
 ---
 
 # Test a timezone-sensitive feature by pinning the clock across named zones and daylight-saving edges

@@ -1,9 +1,11 @@
 ---
 name: write-a-contract-test-for-two-services
 description: Write a contract test that pins the request and response shape shared by two services. Use when the user wants two services checked against an agreed interface.
-domain: testing-qa
-tags: [contract-testing, service-interface, schema]
-triggers: ["contract test for two services", "test a service consumer contract", "pin an api schema between services"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: contract-testing, service-interface, schema
+  triggers: contract test for two services; test a service consumer contract; pin an api schema between services
 ---
 
 # Write a contract test that pins the request and response shape shared by two services

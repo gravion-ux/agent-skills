@@ -1,9 +1,11 @@
 ---
 name: document-an-api-for-consumers
 description: Define a consumer-facing API contract with authentication, requests, responses, and errors. Use when the user wants API documentation that lets a consumer integrate without reading the code.
-domain: documentation
-tags: [api, consumers, integration]
-triggers: ["consumer api documentation", "document an api for consumers", "api contract for consumers"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: api, consumers, integration
+  triggers: consumer api documentation; document an api for consumers; api contract for consumers
 ---
 
 # Define a consumer-facing API contract with authentication, requests, responses, and errors

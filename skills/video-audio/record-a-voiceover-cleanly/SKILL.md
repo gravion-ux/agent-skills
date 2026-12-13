@@ -1,9 +1,11 @@
 ---
 name: record-a-voiceover-cleanly
 description: Record a voiceover with a treated room, a fixed microphone position and a quiet warm up. Use when the user wants to capture a clean voice track for a video or podcast.
-domain: video-audio
-tags: [recording, voiceover, audio]
-triggers: ["record a voiceover cleanly", "capture a clean voice track", "set up a home recording booth for narration"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: recording, voiceover, audio
+  triggers: record a voiceover cleanly; capture a clean voice track; set up a home recording booth for narration
 ---
 
 # Record a voiceover with a treated room, a fixed microphone position and a quiet warm up

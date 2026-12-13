@@ -1,9 +1,11 @@
 ---
 name: handle-missing-values-in-a-dataset
 description: Impute or handle missing feature values in a way that matches the training and serving paths. Use when the user needs a safe imputation strategy for incomplete training features.
-domain: ml-model-training
-tags: [missing-data, imputation, feature-engineering]
-triggers: ["handle missing values in dataset", "impute missing training features", "missing value strategy for ml"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: missing-data, imputation, feature-engineering
+  triggers: handle missing values in dataset; impute missing training features; missing value strategy for ml
 ---
 
 # Impute or handle missing feature values in a way that matches the training and serving paths

@@ -1,9 +1,11 @@
 ---
 name: run-an-ab-test-between-prompts
 description: Run a controlled A/B test between prompts with fixed traffic splits and confidence checks. Use when the user wants to determine which prompt performs better for a live model workflow.
-domain: llm-engineering
-tags: [ab-testing, prompts, experiments, statistics]
-triggers: ["ab test prompts", "compare prompt variants", "run live prompt experiment"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: ab-testing, prompts, experiments, statistics
+  triggers: ab test prompts; compare prompt variants; run live prompt experiment
 ---
 
 # Run a controlled A/B test between prompts with fixed traffic splits and confidence checks

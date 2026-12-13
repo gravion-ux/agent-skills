@@ -1,9 +1,11 @@
 ---
 name: reset-a-broken-local-environment
 description: Diagnose and reset a broken local environment while preserving source changes and recoverable state. Use when the user's local development environment is broken or inconsistent.
-domain: dev-experience
-tags: [environment-recovery, local-reset, diagnostics]
-triggers: ["reset a broken local environment", "repair my local dev setup", "recover a broken local toolchain"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: environment-recovery, local-reset, diagnostics
+  triggers: reset a broken local environment; repair my local dev setup; recover a broken local toolchain
 ---
 
 # Diagnose and reset a broken local environment while preserving source changes and recoverable state

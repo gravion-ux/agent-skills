@@ -1,9 +1,11 @@
 ---
 name: run-a-difficult-conversation
 description: Run a difficult conversation by preparing the facts, the outcome and the room. Use when the user has to hold a conversation that is likely to be uncomfortable.
-domain: communication
-tags: [conversation, difficult, management]
-triggers: ["run a difficult conversation", "prepare for a hard talk at work", "conversation with an unhappy colleague"]
+license: MIT
+metadata:
+  domain: communication
+  tags: conversation, difficult, management
+  triggers: run a difficult conversation; prepare for a hard talk at work; conversation with an unhappy colleague
 ---
 
 # Run a difficult conversation by preparing the facts, the outcome and the room

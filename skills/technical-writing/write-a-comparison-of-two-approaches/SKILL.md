@@ -1,9 +1,11 @@
 ---
 name: write-a-comparison-of-two-approaches
 description: Compare two approaches on the criteria that decide, with the evidence for each. Use when the user needs to choose between two technical options and wants the comparison written down.
-domain: technical-writing
-tags: [comparison, trade-offs, decision]
-triggers: ["compare two technical approaches", "option a versus option b write up", "weigh two implementation choices"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: comparison, trade-offs, decision
+  triggers: compare two technical approaches; option a versus option b write up; weigh two implementation choices
 ---
 
 # Compare two approaches on the criteria that decide, with the evidence for each

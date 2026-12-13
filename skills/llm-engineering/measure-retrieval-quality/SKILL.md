@@ -1,9 +1,11 @@
 ---
 name: measure-retrieval-quality
 description: Measure whether relevant evidence is found and ranked before judging the generated answer. Use when the user needs objective metrics for retrieval quality.
-domain: llm-engineering
-tags: [retrieval-metrics, relevance, evaluation]
-triggers: ["measure llm retrieval quality", "llm retrieval metrics", "evaluate retrieved chunks for an llm"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: retrieval-metrics, relevance, evaluation
+  triggers: measure llm retrieval quality; llm retrieval metrics; evaluate retrieved chunks for an llm
 ---
 
 # Measure whether relevant evidence is found and ranked before judging the generated answer

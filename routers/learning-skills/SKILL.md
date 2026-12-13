@@ -1,9 +1,11 @@
 ---
 name: router-learning-skills
 description: Route work in the Learning and study domain to the right leaf skill. Use when a task clearly belongs to learning-skills.
-domain: learning-skills
-tags: [router, routing, learning-skills]
-triggers: ["route a learning-skills task", "which learning-skills skill should I use"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: router, routing, learning-skills
+  triggers: route a learning-skills task; which learning-skills skill should I use
 ---
 
 # Learning and study router

@@ -1,9 +1,11 @@
 ---
 name: plan-an-ip-addressing-scheme
 description: Plan an IP addressing scheme with unambiguous subnets, growth room, and ownership records. Use when the user needs to allocate address space across sites, segments, or environments.
-domain: networking
-tags: [ip-addressing, subnetting, addressing, planning]
-triggers: ["plan an ip addressing scheme", "design subnet ranges for our sites", "allocate ip address space by segment"]
+license: MIT
+metadata:
+  domain: networking
+  tags: ip-addressing, subnetting, addressing, planning
+  triggers: plan an ip addressing scheme; design subnet ranges for our sites; allocate ip address space by segment
 ---
 
 # Plan an IP addressing scheme with unambiguous subnets, growth room, and ownership records

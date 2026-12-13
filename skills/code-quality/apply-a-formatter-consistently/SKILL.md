@@ -1,9 +1,11 @@
 ---
 name: apply-a-formatter-consistently
 description: Apply the repository formatter consistently and keep the resulting diff behavior-neutral. Use when the user wants formatting normalized across files without changing behavior.
-domain: code-quality
-tags: [formatting, automation, style-consistency, code-quality]
-triggers: ["apply code formatter", "format files consistently", "repository formatting pass"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: formatting, automation, style-consistency, code-quality
+  triggers: apply code formatter; format files consistently; repository formatting pass
 ---
 
 # Apply the repository formatter consistently and keep the resulting diff behavior-neutral

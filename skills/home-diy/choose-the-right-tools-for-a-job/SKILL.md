@@ -1,9 +1,11 @@
 ---
 name: choose-the-right-tools-for-a-job
 description: Choose the right tools for a job without buying tools that duplicate what is already owned. Use when the user needs tools for a project and wants to know what is worth buying or borrowing.
-domain: home-diy
-tags: [tools, buying, planning]
-triggers: ["choose the right tools for a job", "which tools do I need for this project", "buy versus rent tools for diy"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: tools, buying, planning
+  triggers: choose the right tools for a job; which tools do I need for this project; buy versus rent tools for diy
 ---
 
 # Choose the right tools for a job without buying tools that duplicate what is already owned

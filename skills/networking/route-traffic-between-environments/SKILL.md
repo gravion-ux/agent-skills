@@ -1,9 +1,11 @@
 ---
 name: route-traffic-between-environments
 description: Route traffic between environments through an explicit, logged, and reversible path. Use when the user needs controlled connectivity between development, test, and production networks.
-domain: networking
-tags: [routing, environments, access-control, network-policy]
-triggers: ["route traffic between environments", "connect the test environment to production", "allow traffic from staging to prod"]
+license: MIT
+metadata:
+  domain: networking
+  tags: routing, environments, access-control, network-policy
+  triggers: route traffic between environments; connect the test environment to production; allow traffic from staging to prod
 ---
 
 # Route traffic between environments through an explicit, logged, and reversible path

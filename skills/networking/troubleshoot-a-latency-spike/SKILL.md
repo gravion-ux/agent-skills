@@ -1,9 +1,11 @@
 ---
 name: troubleshoot-a-latency-spike
 description: Locate the source of a latency spike by comparing path measurements across endpoints. Use when the user observes a latency increase on a path and needs the responsible segment named.
-domain: networking
-tags: [latency, performance, monitoring, troubleshooting]
-triggers: ["troubleshoot a latency spike", "find the source of network delay", "why did ping latency jump"]
+license: MIT
+metadata:
+  domain: networking
+  tags: latency, performance, monitoring, troubleshooting
+  triggers: troubleshoot a latency spike; find the source of network delay; why did ping latency jump
 ---
 
 # Locate the source of a latency spike by comparing path measurements across endpoints

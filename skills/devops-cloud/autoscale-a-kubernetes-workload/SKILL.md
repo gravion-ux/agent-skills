@@ -1,9 +1,11 @@
 ---
 name: autoscale-a-kubernetes-workload
 description: Set horizontal and vertical autoscaling so a workload follows real demand. Use when the user wants a Kubernetes workload to scale with traffic.
-domain: devops-cloud
-tags: [autoscaling, kubernetes, capacity]
-triggers: ["autoscale a kubernetes workload", "scale a deployment automatically", "kubernetes autoscaling setup"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: autoscaling, kubernetes, capacity
+  triggers: autoscale a kubernetes workload; scale a deployment automatically; kubernetes autoscaling setup
 ---
 
 # Set horizontal and vertical autoscaling so a workload follows real demand

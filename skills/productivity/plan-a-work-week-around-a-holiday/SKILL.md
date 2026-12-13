@@ -1,9 +1,11 @@
 ---
 name: plan-a-work-week-around-a-holiday
 description: Fit working days around a holiday and shift deadlines before the gap arrives. Use when the user needs a working plan that accounts for a holiday or short break.
-domain: productivity
-tags: [holiday-planning, scheduling, prioritisation]
-triggers: ["plan my work week around a holiday", "schedule around time off", "plan a week with a holiday"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: holiday-planning, scheduling, prioritisation
+  triggers: plan my work week around a holiday; schedule around time off; plan a week with a holiday
 ---
 
 # Fit working days around a holiday and shift deadlines before the gap arrives

@@ -1,9 +1,11 @@
 ---
 name: structure-a-document-for-scanning
 description: Organize a document so readers can find answers, compare sections, and act quickly. Use when the user wants an existing document restructured for faster scanning and comprehension.
-domain: documentation
-tags: [structure, scannability, information-design]
-triggers: ["scannable document structure", "structure a document for scanning", "document outline for fast scanning"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: structure, scannability, information-design
+  triggers: scannable document structure; structure a document for scanning; document outline for fast scanning
 ---
 
 # Organize a document so readers can find answers, compare sections, and act quickly

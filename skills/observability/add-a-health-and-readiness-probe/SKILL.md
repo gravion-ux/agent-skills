@@ -1,9 +1,11 @@
 ---
 name: add-a-health-and-readiness-probe
 description: Add health and readiness probes that distinguish running processes from able to serve traffic. Use when the user needs platform probes for a deployed service.
-domain: observability
-tags: [health-check, readiness, kubernetes]
-triggers: ["add health and readiness probes", "configure liveness and readiness", "service readiness endpoint"]
+license: MIT
+metadata:
+  domain: observability
+  tags: health-check, readiness, kubernetes
+  triggers: add health and readiness probes; configure liveness and readiness; service readiness endpoint
 ---
 
 # Add health and readiness probes that distinguish running processes from able to serve traffic

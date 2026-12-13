@@ -1,9 +1,11 @@
 ---
 name: review-a-lost-deal
 description: Review a lost deal to find the real reason rather than the one given on the call. Use when the user wants to learn from a deal that was lost.
-domain: sales-marketing
-tags: [lost-deal, review, learning]
-triggers: ["review a lost deal", "why did we lose that customer", "post mortem on a closed lost sale"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: lost-deal, review, learning
+  triggers: review a lost deal; why did we lose that customer; post mortem on a closed lost sale
 ---
 
 # Review a lost deal to find the real reason rather than the one given on the call

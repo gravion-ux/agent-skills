@@ -1,9 +1,11 @@
 ---
 name: plan-an-api-gateway-policy
 description: Plans gateway routing, authentication, quotas, and resilience policies for API routes. Use when the user needs to enforce cross-cutting traffic rules at an API gateway.
-domain: api-design
-tags: [api-gateway, routing, traffic-policy]
-triggers: ["api gateway policy", "plan gateway routing rules", "define api traffic policy"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: api-gateway, routing, traffic-policy
+  triggers: api gateway policy; plan gateway routing rules; define api traffic policy
 ---
 
 # Plans gateway routing, authentication, quotas, and resilience policies for API routes

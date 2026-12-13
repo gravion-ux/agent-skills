@@ -1,9 +1,11 @@
 ---
 name: rank-retrieved-chunks-before-generation
 description: Rerank retrieved chunks by query relevance before placing them in the model context. Use when the user has noisy retrieval results that must be ordered for generation.
-domain: llm-engineering
-tags: [reranking, retrieval, ranking]
-triggers: ["rerank llm retrieved chunks", "llm retrieval reranking", "rank chunks for an llm"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: reranking, retrieval, ranking
+  triggers: rerank llm retrieved chunks; llm retrieval reranking; rank chunks for an llm
 ---
 
 # Rerank retrieved chunks by query relevance before placing them in the model context

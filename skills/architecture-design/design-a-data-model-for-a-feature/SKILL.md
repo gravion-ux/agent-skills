@@ -1,9 +1,11 @@
 ---
 name: design-a-data-model-for-a-feature
 description: Model a feature's entities, relationships, invariants, indexes, and lifecycle states. Use when the user needs a concrete data model for a new feature or a change to existing data.
-domain: architecture-design
-tags: [data-model, entities, constraints]
-triggers: ["feature data model", "design a database model", "entity relationship design for a feature"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: data-model, entities, constraints
+  triggers: feature data model; design a database model; entity relationship design for a feature
 ---
 
 # Model a feature's entities, relationships, invariants, indexes, and lifecycle states

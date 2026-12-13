@@ -1,9 +1,11 @@
 ---
 name: embed-an-svg-icon-system
 description: Embed a consistent SVG icon system with title text, sizing rules, and colour inheritance. Use when the user wants a set of vector icons embedded consistently across screens.
-domain: web-development
-tags: [svg, icons, component-system]
-triggers: ["embed an svg icon system", "use svg icons across screens", "icon component library"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: svg, icons, component-system
+  triggers: embed an svg icon system; use svg icons across screens; icon component library
 ---
 
 # Embed a consistent SVG icon system with title text, sizing rules, and colour inheritance

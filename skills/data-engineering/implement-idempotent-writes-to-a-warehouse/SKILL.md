@@ -1,9 +1,11 @@
 ---
 name: implement-idempotent-writes-to-a-warehouse
 description: Make warehouse writes safe to repeat by keying every record and merging on conflict. Use when the user wants warehouse writes that can be rerun without duplicating rows.
-domain: data-engineering
-tags: [idempotency, warehouse, upsert]
-triggers: ["idempotent warehouse writes", "make warehouse loads rerunnable", "upsert instead of duplicate inserts"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: idempotency, warehouse, upsert
+  triggers: idempotent warehouse writes; make warehouse loads rerunnable; upsert instead of duplicate inserts
 ---
 
 # Make warehouse writes safe to repeat by keying every record and merging on conflict

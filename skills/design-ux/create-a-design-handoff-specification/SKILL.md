@@ -1,9 +1,11 @@
 ---
 name: create-a-design-handoff-specification
 description: Create a design handoff specification with flows, states, tokens, and accessibility notes. Use when the user needs to prepare a design for implementation and quality review.
-domain: design-ux
-tags: [design-handoff, implementation-spec, design-system, accessibility]
-triggers: ["design handoff specification", "create a design handoff", "write a design implementation spec"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: design-handoff, implementation-spec, design-system, accessibility
+  triggers: design handoff specification; create a design handoff; write a design implementation spec
 ---
 
 # Create a design handoff specification with flows, states, tokens, and accessibility notes

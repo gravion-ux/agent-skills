@@ -1,9 +1,11 @@
 ---
 name: compose-ui-from-design-tokens
 description: Compose interface screens from design tokens so spacing, colour, and typography stay consistent. Use when the user wants a screen assembled from an existing design token set.
-domain: web-development
-tags: [design-tokens, theming, styling]
-triggers: ["compose ui from design tokens", "apply design tokens to a page", "build a screen with our tokens"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: design-tokens, theming, styling
+  triggers: compose ui from design tokens; apply design tokens to a page; build a screen with our tokens
 ---
 
 # Compose interface screens from design tokens so spacing, colour, and typography stay consistent

@@ -1,9 +1,11 @@
 ---
 name: write-a-literature-review
 description: Write a literature review organised by themes, evidence, and unresolved questions. Use when the user needs a structured account of prior research and its gaps.
-domain: research
-tags: [literature-review, thematic-synthesis, research-gaps]
-triggers: ["research literature review", "write a literature review"]
+license: MIT
+metadata:
+  domain: research
+  tags: literature-review, thematic-synthesis, research-gaps
+  triggers: research literature review; write a literature review
 ---
 
 # Write a literature review organised by themes, evidence, and unresolved questions

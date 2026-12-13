@@ -1,9 +1,11 @@
 ---
 name: build-a-shopping-list-from-a-menu
 description: Build a shopping list from a chosen menu so ingredients are bought once and nothing is missed. Use when the user wants a shopping list for several planned meals.
-domain: cooking-food
-tags: [shopping, menu, planning]
-triggers: ["shopping list from a menu", "buy everything for these meals in one trip", "consolidated grocery list for several recipes"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: shopping, menu, planning
+  triggers: shopping list from a menu; buy everything for these meals in one trip; consolidated grocery list for several recipes
 ---
 
 # Build a shopping list from a chosen menu so ingredients are bought once and nothing is missed

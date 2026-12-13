@@ -1,9 +1,11 @@
 ---
 name: assert-on-behaviour-not-implementation
 description: Assert on observable behaviour rather than internal calls so refactors do not break the test. Use when the user wants to stop a test from breaking on harmless internal changes.
-domain: testing-qa
-tags: [assertions, behaviour-testing, refactoring]
-triggers: ["assert on behaviour not implementation", "test asserts on internal calls", "avoid mock assertions in test"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: assertions, behaviour-testing, refactoring
+  triggers: assert on behaviour not implementation; test asserts on internal calls; avoid mock assertions in test
 ---
 
 # Assert on observable behaviour rather than internal calls so refactors do not break the test

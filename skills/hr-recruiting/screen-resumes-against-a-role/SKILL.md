@@ -1,9 +1,11 @@
 ---
 name: screen-resumes-against-a-role
 description: Screen resumes against a role using the same criteria for every candidate. Use when the user needs to reduce a pile of applications to a shortlist.
-domain: hr-recruiting
-tags: [screening, resumes, shortlisting]
-triggers: ["screen resumes against a role", "shortlist applicants fairly", "reduce applications to a shortlist"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: screening, resumes, shortlisting
+  triggers: screen resumes against a role; shortlist applicants fairly; reduce applications to a shortlist
 ---
 
 # Screen resumes against a role using the same criteria for every candidate

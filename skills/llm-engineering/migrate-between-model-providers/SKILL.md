@@ -1,9 +1,11 @@
 ---
 name: migrate-between-model-providers
 description: Migrate an LLM integration between providers while preserving contracts, safety, and evaluation quality. Use when the user wants to move an existing model integration to a different provider.
-domain: llm-engineering
-tags: [migration, providers, integration, evaluation]
-triggers: ["migrate llm providers", "switch model provider", "move llm integration provider"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: migration, providers, integration, evaluation
+  triggers: migrate llm providers; switch model provider; move llm integration provider
 ---
 
 # Migrate an LLM integration between providers while preserving contracts, safety, and evaluation quality

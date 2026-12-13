@@ -1,9 +1,11 @@
 ---
 name: design-a-rate-limit-and-quota-policy
 description: Design a rate-limit and quota policy that protects capacity while serving fair demand. Use when the user needs to protect an API or service from excessive or unfair usage.
-domain: architecture-design
-tags: [rate-limiting, quotas, capacity-protection]
-triggers: ["api rate limit policy", "design request quotas", "rate limiting architecture"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: rate-limiting, quotas, capacity-protection
+  triggers: api rate limit policy; design request quotas; rate limiting architecture
 ---
 
 # Design a rate-limit and quota policy that protects capacity while serving fair demand

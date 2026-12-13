@@ -1,9 +1,11 @@
 ---
 name: enable-audit-logging-for-a-cloud-account
 description: Turn on audit logging for a cloud account and confirm the trail reaches a durable destination. Use when the user wants proof that administrative actions are recorded for later investigation.
-domain: security
-tags: [audit-log, cloud, logging]
-triggers: ["enable cloud audit logging", "turn on an organisation activity trail", "send cloud audit logs to a log store"]
+license: MIT
+metadata:
+  domain: security
+  tags: audit-log, cloud, logging
+  triggers: enable cloud audit logging; turn on an organisation activity trail; send cloud audit logs to a log store
 ---
 
 # Turn on audit logging for a cloud account and confirm the trail reaches a durable destination

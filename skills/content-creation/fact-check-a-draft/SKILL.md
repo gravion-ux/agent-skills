@@ -1,9 +1,11 @@
 ---
 name: fact-check-a-draft
 description: Check every claim in a draft against a source and flag the ones that fail. Use when the user wants the factual claims in a draft verified.
-domain: content-creation
-tags: [fact-check, verification, accuracy]
-triggers: ["fact-check a draft", "verify the facts in my article", "check my draft's claims"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: fact-check, verification, accuracy
+  triggers: fact-check a draft; verify the facts in my article; check my draft's claims
 ---
 
 # Check every claim in a draft against a source and flag the ones that fail

@@ -1,9 +1,11 @@
 ---
 name: code-an-open-ended-interview
 description: Code open-ended interview responses with a traceable codebook and consistency check. Use when the user needs to turn qualitative interview responses into analysable themes.
-domain: research
-tags: [qualitative-coding, codebook, theme-analysis]
-triggers: ["code open-ended interviews", "code qualitative interview responses"]
+license: MIT
+metadata:
+  domain: research
+  tags: qualitative-coding, codebook, theme-analysis
+  triggers: code open-ended interviews; code qualitative interview responses
 ---
 
 # Code open-ended interview responses with a traceable codebook and consistency check

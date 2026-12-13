@@ -1,9 +1,11 @@
 ---
 name: integrate-native-device-permissions
 description: Integrate native device permissions with contextual prompts and explicit denied-state handling. Use when the user needs an app to request an operating-system device permission.
-domain: mobile-desktop
-tags: [device-permissions, native-access, privacy]
-triggers: ["native device permissions", "integrate an OS permission flow", "handle a denied device permission"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: device-permissions, native-access, privacy
+  triggers: native device permissions; integrate an OS permission flow; handle a denied device permission
 ---
 
 # Integrate native device permissions with contextual prompts and explicit denied-state handling

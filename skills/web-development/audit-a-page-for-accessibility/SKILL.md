@@ -1,9 +1,11 @@
 ---
 name: audit-a-page-for-accessibility
 description: Audit a webpage for accessibility defects with automated scans and manual keyboard verification. Use when the user wants an existing page checked for accessibility barriers.
-domain: web-development
-tags: [accessibility-audit, wcag, browser-review]
-triggers: ["web page accessibility audit", "audit a webpage with automated accessibility checks", "find keyboard and screen-reader barriers in a page"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: accessibility-audit, wcag, browser-review
+  triggers: web page accessibility audit; audit a webpage with automated accessibility checks; find keyboard and screen-reader barriers in a page
 ---
 
 # Audit a webpage for accessibility defects with automated scans and manual keyboard verification

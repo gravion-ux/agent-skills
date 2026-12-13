@@ -1,9 +1,11 @@
 ---
 name: detect-secret-leaks-in-ci
 description: Detect leaked secrets in continuous-integration workflows and block unsafe publication. Use when the user wants pipelines to stop committing or publishing exposed credentials.
-domain: security
-tags: [secret-scanning, ci-security, pipeline-gating]
-triggers: ["detect secret leaks in ci", "block pipelines that expose credentials", "scan build logs and artefacts for secrets"]
+license: MIT
+metadata:
+  domain: security
+  tags: secret-scanning, ci-security, pipeline-gating
+  triggers: detect secret leaks in ci; block pipelines that expose credentials; scan build logs and artefacts for secrets
 ---
 
 # Detect leaked secrets in continuous-integration workflows and block unsafe publication

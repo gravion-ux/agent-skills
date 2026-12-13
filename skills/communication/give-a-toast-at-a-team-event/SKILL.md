@@ -1,9 +1,11 @@
 ---
 name: give-a-toast-at-a-team-event
 description: Give a toast at a team event that names the people and the moments that mattered. Use when the user has to say a few words at a celebration for a team.
-domain: communication
-tags: [toast, speech, team]
-triggers: ["give a toast at a team event", "speech for a team celebration", "say a few words at a work party"]
+license: MIT
+metadata:
+  domain: communication
+  tags: toast, speech, team
+  triggers: give a toast at a team event; speech for a team celebration; say a few words at a work party
 ---
 
 # Give a toast at a team event that names the people and the moments that mattered

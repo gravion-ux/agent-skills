@@ -1,9 +1,11 @@
 ---
 name: reduce-a-modules-cyclomatic-complexity
 description: Reduce module complexity by extracting cohesive decisions and preserving every existing branch. Use when the user wants a module with high cyclomatic complexity made easier to reason about.
-domain: code-quality
-tags: [complexity, metrics, refactoring, code-quality]
-triggers: ["reduce cyclomatic complexity", "lower module complexity", "complexity metric refactor"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: complexity, metrics, refactoring, code-quality
+  triggers: reduce cyclomatic complexity; lower module complexity; complexity metric refactor
 ---
 
 # Reduce module complexity by extracting cohesive decisions and preserving every existing branch

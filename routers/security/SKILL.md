@@ -1,9 +1,11 @@
 ---
 name: router-security
 description: Route work in the Security engineering domain to the right leaf skill. Use when a task clearly belongs to security.
-domain: security
-tags: [router, routing, security]
-triggers: ["route a security task", "which security skill should I use"]
+license: MIT
+metadata:
+  domain: security
+  tags: router, routing, security
+  triggers: route a security task; which security skill should I use
 ---
 
 # Security engineering router

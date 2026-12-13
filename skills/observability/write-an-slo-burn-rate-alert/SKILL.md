@@ -1,9 +1,11 @@
 ---
 name: write-an-slo-burn-rate-alert
 description: Write a burn-rate alert that fires when the error budget is consumed faster than planned. Use when the user needs an alert tied to service level objective consumption.
-domain: observability
-tags: [slo, burn-rate, alerting]
-triggers: ["write an slo burn rate alert", "error budget burn alert", "notify on fast slo burn"]
+license: MIT
+metadata:
+  domain: observability
+  tags: slo, burn-rate, alerting
+  triggers: write an slo burn rate alert; error budget burn alert; notify on fast slo burn
 ---
 
 # Write a burn-rate alert that fires when the error budget is consumed faster than planned

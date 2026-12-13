@@ -1,9 +1,11 @@
 ---
 name: design-a-skill-for-a-multi-domain-task
 description: Design a skill for a task that spans domains by splitting it at the hand-off between them. Use when the user wants one skill for a task that needs several kinds of expertise.
-domain: agent-tooling-meta
-tags: [multi-domain, decomposition, design]
-triggers: ["design a skill for a multi domain task", "one task needing several kinds of skill", "split a cross domain task into a chain"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: multi-domain, decomposition, design
+  triggers: design a skill for a multi domain task; one task needing several kinds of skill; split a cross domain task into a chain
 ---
 
 # Design a skill for a task that spans domains by splitting it at the hand-off between them

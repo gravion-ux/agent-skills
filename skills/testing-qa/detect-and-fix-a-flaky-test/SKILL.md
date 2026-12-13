@@ -1,9 +1,11 @@
 ---
 name: detect-and-fix-a-flaky-test
 description: Detect a flaky test by rerunning it repeatedly and fix the shared-state cause, not the symptom. Use when the user sees a test that passes and fails on the same unchanged code.
-domain: testing-qa
-tags: [flaky-test, test-stability, root-cause]
-triggers: ["detect and fix a flaky test", "fix a test that fails randomly", "flaky test root cause"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: flaky-test, test-stability, root-cause
+  triggers: detect and fix a flaky test; fix a test that fails randomly; flaky test root cause
 ---
 
 # Detect a flaky test by rerunning it repeatedly and fix the shared-state cause, not the symptom

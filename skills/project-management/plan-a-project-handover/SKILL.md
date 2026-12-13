@@ -1,9 +1,11 @@
 ---
 name: plan-a-project-handover
 description: Plan a project handover that transfers knowledge, open work, ownership, and acceptance criteria. Use when the user needs to transfer an active project to a new owner or team.
-domain: project-management
-tags: [handover, knowledge-transfer, ownership]
-triggers: ["plan a project handover", "transfer an active project", "project ownership handover"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: handover, knowledge-transfer, ownership
+  triggers: plan a project handover; transfer an active project; project ownership handover
 ---
 
 # Plan a project handover that transfers knowledge, open work, ownership, and acceptance criteria

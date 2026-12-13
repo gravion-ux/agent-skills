@@ -1,9 +1,11 @@
 ---
 name: router-data-analysis
 description: Route work in the Data analysis domain to the right leaf skill. Use when a task clearly belongs to data-analysis.
-domain: data-analysis
-tags: [router, routing, data-analysis]
-triggers: ["route a data-analysis task", "which data-analysis skill should I use"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: router, routing, data-analysis
+  triggers: route a data-analysis task; which data-analysis skill should I use
 ---
 
 # Data analysis router

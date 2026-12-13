@@ -1,9 +1,11 @@
 ---
 name: collect-and-organise-business-feedback
 description: Collect and organize business feedback into themes, evidence, owners, and response decisions. Use when the user needs to turn scattered stakeholder feedback into actionable business insight.
-domain: business-ops
-tags: [feedback, themes, stakeholder-insights]
-triggers: ["collect business feedback", "organize stakeholder feedback", "turn feedback into business themes"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: feedback, themes, stakeholder-insights
+  triggers: collect business feedback; organize stakeholder feedback; turn feedback into business themes
 ---
 
 # Collect and organize business feedback into themes, evidence, owners, and response decisions

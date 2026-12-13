@@ -1,9 +1,11 @@
 ---
 name: debug-a-cross-browser-layout-bug
 description: Debug a cross-browser layout defect by reproducing it, isolating the CSS cause, and preventing regressions. Use when the user has a web layout that differs or breaks in one supported browser.
-domain: web-development
-tags: [cross-browser, layout-debugging, css-cascade]
-triggers: ["cross-browser layout debugging", "debug a browser layout mismatch", "fix css that breaks in one browser"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: cross-browser, layout-debugging, css-cascade
+  triggers: cross-browser layout debugging; debug a browser layout mismatch; fix css that breaks in one browser
 ---
 
 # Debug a cross-browser layout defect by reproducing it, isolating the CSS cause, and preventing regressions

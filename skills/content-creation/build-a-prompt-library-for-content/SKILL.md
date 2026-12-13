@@ -1,9 +1,11 @@
 ---
 name: build-a-prompt-library-for-content
 description: Assemble reusable content prompts with slots for audience, format and source material. Use when the user wants reusable prompts for drafting and editing content.
-domain: content-creation
-tags: [prompt-library, reusable-prompts, workflow]
-triggers: ["build a prompt library for content", "reusable prompts for writing", "content prompt templates"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: prompt-library, reusable-prompts, workflow
+  triggers: build a prompt library for content; reusable prompts for writing; content prompt templates
 ---
 
 # Assemble reusable content prompts with slots for audience, format and source material

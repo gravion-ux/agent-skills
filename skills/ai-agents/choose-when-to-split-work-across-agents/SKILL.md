@@ -1,9 +1,11 @@
 ---
 name: choose-when-to-split-work-across-agents
 description: Decide whether a task should run in one agent or split by comparing context needs, tool access and verification cost. Use when the user is deciding between one agent and a multi-agent arrangement.
-domain: ai-agents
-tags: [architecture-decision, decomposition, trade-offs]
-triggers: ["split work across agents", "should I use multiple agents", "decide on agent parallelism"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: architecture-decision, decomposition, trade-offs
+  triggers: split work across agents; should I use multiple agents; decide on agent parallelism
 ---
 
 # Decide whether a task should run in one agent or split by comparing context needs, tool access and verification cost

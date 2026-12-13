@@ -1,9 +1,11 @@
 ---
 name: prepare-an-event-booth-pitch
 description: Prepare an event pitch that opens with the visitor's problem rather than the product. Use when the user is staffing a booth or speaking at an event.
-domain: sales-marketing
-tags: [booth, pitch, event]
-triggers: ["prepare an event booth pitch", "what to say at our conference stand", "trade show pitch for visitors"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: booth, pitch, event
+  triggers: prepare an event booth pitch; what to say at our conference stand; trade show pitch for visitors
 ---
 
 # Prepare an event pitch that opens with the visitor's problem rather than the product

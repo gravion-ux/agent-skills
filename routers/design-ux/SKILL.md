@@ -1,9 +1,11 @@
 ---
 name: router-design-ux
 description: Route work in the Design and UX domain to the right leaf skill. Use when a task clearly belongs to design-ux.
-domain: design-ux
-tags: [router, routing, design-ux]
-triggers: ["route a design-ux task", "which design-ux skill should I use"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: router, routing, design-ux
+  triggers: route a design-ux task; which design-ux skill should I use
 ---
 
 # Design and UX router

@@ -1,9 +1,11 @@
 ---
 name: design-an-event-driven-workflow
 description: Design an event-driven workflow with event contracts, delivery semantics, and recovery paths. Use when the user needs to coordinate asynchronous work through published events.
-domain: architecture-design
-tags: [event-driven, message-semantics, recovery]
-triggers: ["event driven workflow", "design an event workflow", "asynchronous event architecture"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: event-driven, message-semantics, recovery
+  triggers: event driven workflow; design an event workflow; asynchronous event architecture
 ---
 
 # Design an event-driven workflow with event contracts, delivery semantics, and recovery paths

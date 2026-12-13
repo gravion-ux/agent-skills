@@ -1,9 +1,11 @@
 ---
 name: router-documentation
 description: Route work in the Documentation domain to the right leaf skill. Use when a task clearly belongs to documentation.
-domain: documentation
-tags: [router, routing, documentation]
-triggers: ["route a documentation task", "which documentation skill should I use"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: router, routing, documentation
+  triggers: route a documentation task; which documentation skill should I use
 ---
 
 # Documentation router

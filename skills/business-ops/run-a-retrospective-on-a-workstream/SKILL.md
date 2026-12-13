@@ -1,9 +1,11 @@
 ---
 name: run-a-retrospective-on-a-workstream
 description: Run a workstream retrospective to identify causes, corrective actions, and measurable follow-through. Use when the user wants to improve how a completed or paused workstream ran.
-domain: business-ops
-tags: [retrospective, workstream, continuous-improvement]
-triggers: ["workstream retrospective", "run a workstream retrospective", "improve a workstream process"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: retrospective, workstream, continuous-improvement
+  triggers: workstream retrospective; run a workstream retrospective; improve a workstream process
 ---
 
 # Run a workstream retrospective to identify causes, corrective actions, and measurable follow-through

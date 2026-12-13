@@ -1,9 +1,11 @@
 ---
 name: version-and-publish-a-shared-library
 description: Version and release a shared library through reproducible builds, compatibility checks, and clear upgrade notes. Use when the user is preparing a versioned release of a shared code library.
-domain: dev-experience
-tags: [library-release, versioning, package-publishing]
-triggers: ["version and publish a shared library", "release a shared code package", "cut a versioned library release"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: library-release, versioning, package-publishing
+  triggers: version and publish a shared library; release a shared code package; cut a versioned library release
 ---
 
 # Version and release a shared library through reproducible builds, compatibility checks, and clear upgrade notes

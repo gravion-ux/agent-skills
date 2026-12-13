@@ -1,9 +1,11 @@
 ---
 name: write-a-skill-safety-checklist
 description: Write a safety checklist for a skill that names the actions that need a confirmation. Use when the user wants to make the risky steps of a skill explicit.
-domain: agent-tooling-meta
-tags: [safety, checklist, confirmation]
-triggers: ["write a skill safety checklist", "which actions need confirmation in my skill", "guardrails for an agent skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: safety, checklist, confirmation
+  triggers: write a skill safety checklist; which actions need confirmation in my skill; guardrails for an agent skill
 ---
 
 # Write a safety checklist for a skill that names the actions that need a confirmation

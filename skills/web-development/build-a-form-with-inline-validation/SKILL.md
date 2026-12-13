@@ -1,9 +1,11 @@
 ---
 name: build-a-form-with-inline-validation
 description: Add inline validation to a browser form with clear field errors and a submission summary. Use when the user wants a web form to explain invalid input before submission.
-domain: web-development
-tags: [form-validation, inline-errors, accessible-forms]
-triggers: ["inline browser form validation", "build a form with inline validation messages", "validate a web form while the user types"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: form-validation, inline-errors, accessible-forms
+  triggers: inline browser form validation; build a form with inline validation messages; validate a web form while the user types
 ---
 
 # Add inline validation to a browser form with clear field errors and a submission summary

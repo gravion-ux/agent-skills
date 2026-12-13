@@ -1,9 +1,11 @@
 ---
 name: run-a-security-awareness-session
 description: Run a practical security awareness session that measures behaviour change and follow-up. Use when the user wants to teach a team secure everyday practices and verify their understanding.
-domain: security
-tags: [security-training, phishing-awareness, risk-culture]
-triggers: ["run a security awareness session", "teach staff secure everyday behaviour", "deliver phishing and data handling training"]
+license: MIT
+metadata:
+  domain: security
+  tags: security-training, phishing-awareness, risk-culture
+  triggers: run a security awareness session; teach staff secure everyday behaviour; deliver phishing and data handling training
 ---
 
 # Run a practical security awareness session that measures behaviour change and follow-up

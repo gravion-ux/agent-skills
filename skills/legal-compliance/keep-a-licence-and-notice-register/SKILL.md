@@ -1,9 +1,11 @@
 ---
 name: keep-a-licence-and-notice-register
 description: Keep a register of every licence and notice so the obligations can be met when they are due. Use when the user wants a maintained list of the licences and notices that apply to the organisation.
-domain: legal-compliance
-tags: [register, licences, notices]
-triggers: ["keep a licence and notice register", "track our open source attribution", "third party notice inventory"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: register, licences, notices
+  triggers: keep a licence and notice register; track our open source attribution; third party notice inventory
 ---
 
 # Keep a register of every licence and notice so the obligations can be met when they are due

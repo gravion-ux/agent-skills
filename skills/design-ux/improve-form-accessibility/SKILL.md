@@ -1,9 +1,11 @@
 ---
 name: improve-form-accessibility
 description: Improve a form's accessible labels, validation, focus behavior, and completion support. Use when the user needs to make an existing form usable with assistive technology.
-domain: design-ux
-tags: [form-accessibility, wcag, screen-reader, keyboard-navigation]
-triggers: ["form accessibility audit", "improve form accessibility", "make a form screen reader accessible"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: form-accessibility, wcag, screen-reader, keyboard-navigation
+  triggers: form accessibility audit; improve form accessibility; make a form screen reader accessible
 ---
 
 # Improve a form's accessible labels, validation, focus behavior, and completion support

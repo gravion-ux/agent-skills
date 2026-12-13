@@ -1,9 +1,11 @@
 ---
 name: write-a-tutorial-with-verified-steps
 description: Build a tutorial whose every step has been executed and confirmed in order. Use when the user wants a tutorial that readers can complete without undocumented gaps.
-domain: documentation
-tags: [tutorial, verified-steps, workflow]
-triggers: ["verified tutorial", "write a verified tutorial", "tutorial with tested steps"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: tutorial, verified-steps, workflow
+  triggers: verified tutorial; write a verified tutorial; tutorial with tested steps
 ---
 
 # Build a tutorial whose every step has been executed and confirmed in order

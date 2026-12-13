@@ -1,9 +1,11 @@
 ---
 name: run-a-first-round-phone-screen
 description: Run a first phone screen that confirms the basics and holds the candidate's interest. Use when the user is conducting the first conversation with a candidate.
-domain: hr-recruiting
-tags: [phone-screen, interview, candidate]
-triggers: ["run a first round phone screen", "first call with a job candidate", "introductory recruiter phone call"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: phone-screen, interview, candidate
+  triggers: run a first round phone screen; first call with a job candidate; introductory recruiter phone call
 ---
 
 # Run a first phone screen that confirms the basics and holds the candidate's interest

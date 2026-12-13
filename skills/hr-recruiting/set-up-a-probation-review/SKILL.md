@@ -1,9 +1,11 @@
 ---
 name: set-up-a-probation-review
 description: Set up a probation review that measures the role against expectations set at the start. Use when the user needs to plan an end-of-probation conversation.
-domain: hr-recruiting
-tags: [probation, review, performance]
-triggers: ["set up a probation review", "end of probation conversation plan", "assess a new hire during probation"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: probation, review, performance
+  triggers: set up a probation review; end of probation conversation plan; assess a new hire during probation
 ---
 
 # Set up a probation review that measures the role against expectations set at the start

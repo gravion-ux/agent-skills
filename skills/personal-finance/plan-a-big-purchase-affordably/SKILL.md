@@ -1,9 +1,11 @@
 ---
 name: plan-a-big-purchase-affordably
 description: Plan a large purchase so it fits the budget without crowding out the savings. Use when the user wants to buy something expensive without overextending their money.
-domain: personal-finance
-tags: [purchase, affordability, planning]
-triggers: ["plan a big purchase affordably", "can I afford this large purchase", "budget for an expensive item"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: purchase, affordability, planning
+  triggers: plan a big purchase affordably; can I afford this large purchase; budget for an expensive item
 ---
 
 # Plan a large purchase so it fits the budget without crowding out the savings

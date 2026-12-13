@@ -70,6 +70,27 @@ The generated, always-current version of this table lives in
 
 ## Quick start
 
+Install individual skills into Claude Code, Codex, Cursor and 70+ other
+agents with the skills CLI — start with a pack-sized shortlist, not all
+1,224 (see [`packs/`](packs/README.md)):
+
+```bash
+npx skills add gravion-ux/agent-skills --skill hunt-verify-and-report-a-bug-bounty-finding
+npx skills add gravion-ux/agent-skills --skill triage-a-security-finding
+```
+
+Or add this repository as a Claude Code plugin marketplace:
+
+```
+/plugin marketplace add gravion-ux/agent-skills
+```
+
+Every skill follows the open Agent Skills spec (agentskills.io) — spec-clean
+frontmatter, plain Markdown, no scripts shipped, secret-scan CI — so any
+spec-compatible agent can load them and auditing one takes a minute.
+
+For the deterministic offline router and catalogue CLI:
+
 ```bash
 python -m pip install agentskills
 ```

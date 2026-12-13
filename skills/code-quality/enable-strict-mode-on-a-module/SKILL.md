@@ -1,9 +1,11 @@
 ---
 name: enable-strict-mode-on-a-module
 description: Enable strict type checking for one module and resolve its errors in focused changes. Use when the user wants strict type checking enabled for a single module.
-domain: code-quality
-tags: [strict-types, type-checking, static-analysis, code-quality]
-triggers: ["enable strict type checking", "strict mode for module", "module type check hardening"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: strict-types, type-checking, static-analysis, code-quality
+  triggers: enable strict type checking; strict mode for module; module type check hardening
 ---
 
 # Enable strict type checking for one module and resolve its errors in focused changes

@@ -1,9 +1,11 @@
 ---
 name: explain-a-tradeoff-with-numbers
 description: Explain a trade-off with the numbers that show what each option costs and saves. Use when the user needs to justify a technical trade-off with measurements rather than opinion.
-domain: technical-writing
-tags: [trade-off, numbers, analysis]
-triggers: ["explain a tradeoff with numbers", "justify this tradeoff with data", "cost and benefit of this design choice"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: trade-off, numbers, analysis
+  triggers: explain a tradeoff with numbers; justify this tradeoff with data; cost and benefit of this design choice
 ---
 
 # Explain a trade-off with the numbers that show what each option costs and saves

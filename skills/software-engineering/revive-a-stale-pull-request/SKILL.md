@@ -1,9 +1,11 @@
 ---
 name: revive-a-stale-pull-request
 description: Revive a stale pull request by reconciling it with current code and re-proving its requested behavior. Use when the user wants an old pull request updated and reconsidered for review.
-domain: software-engineering
-tags: [stale-pr, integration, review]
-triggers: ["revive stale pull request", "update old code contribution", "reopen outdated pull request"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: stale-pr, integration, review
+  triggers: revive stale pull request; update old code contribution; reopen outdated pull request
 ---
 
 # Revive a stale pull request by reconciling it with current code and re-proving its requested behavior

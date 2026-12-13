@@ -1,9 +1,11 @@
 ---
 name: write-a-skill-trigger-phrase
 description: Write trigger phrases that match how people actually ask for the task. Use when the user wants better trigger phrases so a skill gets picked up for the right requests.
-domain: agent-tooling-meta
-tags: [triggers, routing, phrasing]
-triggers: ["write skill trigger phrases", "phrase that would make my skill match", "improve the triggers on a skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: triggers, routing, phrasing
+  triggers: write skill trigger phrases; phrase that would make my skill match; improve the triggers on a skill
 ---
 
 # Write trigger phrases that match how people actually ask for the task

@@ -1,9 +1,11 @@
 ---
 name: prepare-a-financial-summary-for-a-board
 description: Prepare a board financial summary that leads with what changed and what needs a decision. Use when the user needs a short financial summary for a board or leadership meeting.
-domain: finance-accounting
-tags: [board, reporting, summary]
-triggers: ["financial summary for a board", "board pack financial update", "leadership finance summary one page"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: board, reporting, summary
+  triggers: financial summary for a board; board pack financial update; leadership finance summary one page
 ---
 
 # Prepare a board financial summary that leads with what changed and what needs a decision

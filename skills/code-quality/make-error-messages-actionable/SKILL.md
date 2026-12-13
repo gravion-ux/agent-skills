@@ -1,9 +1,11 @@
 ---
 name: make-error-messages-actionable
 description: Rewrite error messages to state the failed operation, relevant context, and next action. Use when the user wants unclear exception or validation messages made easier to act on.
-domain: code-quality
-tags: [error-messages, validation, diagnostics, code-quality]
-triggers: ["actionable error messages", "improve exception message", "clearer validation errors"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: error-messages, validation, diagnostics, code-quality
+  triggers: actionable error messages; improve exception message; clearer validation errors
 ---
 
 # Rewrite error messages to state the failed operation, relevant context, and next action

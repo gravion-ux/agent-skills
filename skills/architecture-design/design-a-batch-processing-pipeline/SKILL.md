@@ -1,9 +1,11 @@
 ---
 name: design-a-batch-processing-pipeline
 description: Design a batch pipeline with checkpoints, retries, idempotency, and observable completion. Use when the user needs to process large input volumes reliably through scheduled or streaming jobs.
-domain: architecture-design
-tags: [batch-processing, checkpoints, pipeline-reliability]
-triggers: ["batch processing pipeline", "design a resilient data job", "checkpointed batch architecture"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: batch-processing, checkpoints, pipeline-reliability
+  triggers: batch processing pipeline; design a resilient data job; checkpointed batch architecture
 ---
 
 # Design a batch pipeline with checkpoints, retries, idempotency, and observable completion

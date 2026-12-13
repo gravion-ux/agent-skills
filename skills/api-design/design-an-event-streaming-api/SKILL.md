@@ -1,9 +1,11 @@
 ---
 name: design-an-event-streaming-api
 description: Defines an event stream contract with schemas, delivery semantics, replay, and backpressure. Use when the user needs a streaming API for ordered domain events.
-domain: api-design
-tags: [event-streaming, messaging, event-contracts]
-triggers: ["event streaming api", "design a streaming event contract", "specify event topic retention"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: event-streaming, messaging, event-contracts
+  triggers: event streaming api; design a streaming event contract; specify event topic retention
 ---
 
 # Defines an event stream contract with schemas, delivery semantics, replay, and backpressure

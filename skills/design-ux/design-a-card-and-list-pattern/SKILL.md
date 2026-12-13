@@ -1,9 +1,11 @@
 ---
 name: design-a-card-and-list-pattern
 description: Design reusable card and list patterns with clear hierarchy, actions, and responsive behavior. Use when the user needs a consistent component for browsing repeated content items.
-domain: design-ux
-tags: [card-design, list-pattern, components, responsive-design]
-triggers: ["card and list pattern", "design a card and list pattern", "create card and list components"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: card-design, list-pattern, components, responsive-design
+  triggers: card and list pattern; design a card and list pattern; create card and list components
 ---
 
 # Design reusable card and list patterns with clear hierarchy, actions, and responsive behavior

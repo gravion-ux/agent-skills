@@ -1,9 +1,11 @@
 ---
 name: design-a-caching-layer
 description: Design a cache that reduces load while preserving correctness and predictable invalidation. Use when the user needs to introduce caching into a data-access or service path.
-domain: architecture-design
-tags: [caching, invalidation, consistency]
-triggers: ["cache layer design", "add a caching layer", "cache invalidation architecture"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: caching, invalidation, consistency
+  triggers: cache layer design; add a caching layer; cache invalidation architecture
 ---
 
 # Design a cache that reduces load while preserving correctness and predictable invalidation

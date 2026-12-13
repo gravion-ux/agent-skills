@@ -1,9 +1,11 @@
 ---
 name: automate-data-quality-checks
 description: Automate data quality checks so every load is tested against agreed expectations. Use when the user wants repeatable quality checks running on a data pipeline.
-domain: data-engineering
-tags: [quality, checks, monitoring]
-triggers: ["automate data quality checks", "run quality tests on every load", "add data quality assertions to a pipeline"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: quality, checks, monitoring
+  triggers: automate data quality checks; run quality tests on every load; add data quality assertions to a pipeline
 ---
 
 # Automate data quality checks so every load is tested against agreed expectations

@@ -1,9 +1,11 @@
 ---
 name: lock-down-an-ssh-server
 description: Harden an SSH server by disabling password logins, restricting root access and limiting sources. Use when the user wants to reduce the exposure of an SSH server on a reachable network.
-domain: security
-tags: [ssh, hardening, linux]
-triggers: ["harden an ssh server", "disable ssh password login", "restrict ssh access to key based logins"]
+license: MIT
+metadata:
+  domain: security
+  tags: ssh, hardening, linux
+  triggers: harden an ssh server; disable ssh password login; restrict ssh access to key based logins
 ---
 
 # Harden an SSH server by disabling password logins, restricting root access and limiting sources

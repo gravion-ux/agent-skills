@@ -1,9 +1,11 @@
 ---
 name: adopt-a-new-linter-rule-safely
 description: Adopt a new linter rule through scoped detection, baseline comparison, and staged enforcement. Use when the user wants to enable a lint rule without disrupting unrelated development work.
-domain: dev-experience
-tags: [lint-rule, static-analysis, safe-rollout]
-triggers: ["adopt a new linter rule safely", "enable a lint rule gradually", "introduce a new lint check"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: lint-rule, static-analysis, safe-rollout
+  triggers: adopt a new linter rule safely; enable a lint rule gradually; introduce a new lint check
 ---
 
 # Adopt a new linter rule through scoped detection, baseline comparison, and staged enforcement

@@ -1,9 +1,11 @@
 ---
 name: decline-a-meeting-invite
 description: Decline a meeting invite with a clear no and a reason the organiser can act on. Use when the user cannot attend a meeting and needs to decline it properly.
-domain: communication
-tags: [decline, meeting, email]
-triggers: ["decline a meeting invite", "politely refuse a meeting invitation", "say no to a calendar invite"]
+license: MIT
+metadata:
+  domain: communication
+  tags: decline, meeting, email
+  triggers: decline a meeting invite; politely refuse a meeting invitation; say no to a calendar invite
 ---
 
 # Decline a meeting invite with a clear no and a reason the organiser can act on

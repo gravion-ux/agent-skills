@@ -1,9 +1,11 @@
 ---
 name: write-a-threat-model-document
 description: Write a threat model that lists the assets, the attackers and the controls that matter. Use when the user wants to document the security risks of a system or a design.
-domain: technical-writing
-tags: [threat-model, security, risk]
-triggers: ["write a threat model document", "document the security risks of a design", "threat model for a new system"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: threat-model, security, risk
+  triggers: write a threat model document; document the security risks of a design; threat model for a new system
 ---
 
 # Write a threat model that lists the assets, the attackers and the controls that matter

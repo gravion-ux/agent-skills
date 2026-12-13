@@ -1,9 +1,11 @@
 ---
 name: tell-a-data-story-in-a-narrative
 description: Tell a data-driven story with a defensible claim, evidence sequence, and clear ending. Use when the user wants to communicate an analytical finding as a narrative.
-domain: data-analysis
-tags: [data-storytelling, narrative-analysis, evidence-narrative]
-triggers: ["data story narrative", "tell a story with data", "write analysis narrative"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: data-storytelling, narrative-analysis, evidence-narrative
+  triggers: data story narrative; tell a story with data; write analysis narrative
 ---
 
 # Tell a data-driven story with a defensible claim, evidence sequence, and clear ending

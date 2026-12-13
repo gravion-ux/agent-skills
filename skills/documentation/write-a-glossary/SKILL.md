@@ -1,9 +1,11 @@
 ---
 name: write-a-glossary
 description: Define domain terms consistently with usage examples and links to deeper explanations. Use when the user wants a glossary that standardizes vocabulary across product documentation.
-domain: documentation
-tags: [glossary, terminology, definitions]
-triggers: ["domain glossary", "write a glossary", "glossary of product terms"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: glossary, terminology, definitions
+  triggers: domain glossary; write a glossary; glossary of product terms
 ---
 
 # Define domain terms consistently with usage examples and links to deeper explanations

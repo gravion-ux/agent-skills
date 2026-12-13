@@ -1,9 +1,11 @@
 ---
 name: spot-a-bias-in-a-dataset
 description: Spot dataset bias by examining coverage, measurement, and missingness patterns. Use when the user needs to assess how dataset collection may distort findings.
-domain: research
-tags: [dataset-bias, sampling, missing-data]
-triggers: ["research dataset bias", "spot bias in a dataset"]
+license: MIT
+metadata:
+  domain: research
+  tags: dataset-bias, sampling, missing-data
+  triggers: research dataset bias; spot bias in a dataset
 ---
 
 # Spot dataset bias by examining coverage, measurement, and missingness patterns

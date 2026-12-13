@@ -1,9 +1,11 @@
 ---
 name: design-an-ingestion-pipeline
 description: Design an ingestion pipeline from source systems to a warehouse layer with clear contracts. Use when the user wants to plan how data should move from sources into a warehouse.
-domain: data-engineering
-tags: [ingestion, pipeline, warehouse]
-triggers: ["ingestion pipeline design", "plan data ingestion into a warehouse", "source to warehouse pipeline plan"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: ingestion, pipeline, warehouse
+  triggers: ingestion pipeline design; plan data ingestion into a warehouse; source to warehouse pipeline plan
 ---
 
 # Design an ingestion pipeline from source systems to a warehouse layer with clear contracts

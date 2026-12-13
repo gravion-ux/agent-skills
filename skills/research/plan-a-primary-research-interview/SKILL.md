@@ -1,9 +1,11 @@
 ---
 name: plan-a-primary-research-interview
 description: Plan a primary research interview around hypotheses, probes, and decision use. Use when the user needs a rigorous interview plan for gathering original evidence.
-domain: research
-tags: [interview-planning, primary-research, research-guide]
-triggers: ["primary research interview plan", "plan a primary research interview"]
+license: MIT
+metadata:
+  domain: research
+  tags: interview-planning, primary-research, research-guide
+  triggers: primary research interview plan; plan a primary research interview
 ---
 
 # Plan a primary research interview around hypotheses, probes, and decision use

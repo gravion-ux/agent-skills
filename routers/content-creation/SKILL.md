@@ -1,9 +1,11 @@
 ---
 name: router-content-creation
 description: Route work in the Content creation domain to the right leaf skill. Use when a task clearly belongs to content-creation.
-domain: content-creation
-tags: [router, routing, content-creation]
-triggers: ["route a content-creation task", "which content-creation skill should I use"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: router, routing, content-creation
+  triggers: route a content-creation task; which content-creation skill should I use
 ---
 
 # Content creation router

@@ -1,9 +1,11 @@
 ---
 name: analyse-usability-test-results
 description: Analyze usability findings and separate recurring problems from isolated observations. Use when the user needs to prioritize evidence from completed usability sessions.
-domain: design-ux
-tags: [usability-analysis, findings, evidence-synthesis, prioritization]
-triggers: ["usability test analysis", "analyze usability test results", "synthesize usability findings"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: usability-analysis, findings, evidence-synthesis, prioritization
+  triggers: usability test analysis; analyze usability test results; synthesize usability findings
 ---
 
 # Analyze usability findings and separate recurring problems from isolated observations

@@ -1,9 +1,11 @@
 ---
 name: plan-a-performance-review-cycle
 description: Plan a performance review cycle with clear expectations, fair inputs and time for feedback. Use when the user wants to organise a performance review cycle for a team.
-domain: hr-recruiting
-tags: [performance, cycle, planning]
-triggers: ["plan a performance review cycle", "organise appraisals for my team", "set up the review process"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: performance, cycle, planning
+  triggers: plan a performance review cycle; organise appraisals for my team; set up the review process
 ---
 
 # Plan a performance review cycle with clear expectations, fair inputs and time for feedback

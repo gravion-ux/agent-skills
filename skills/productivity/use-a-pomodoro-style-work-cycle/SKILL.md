@@ -1,9 +1,11 @@
 ---
 name: use-a-pomodoro-style-work-cycle
 description: Work in timed focus and break cycles that end with a recorded stop point. Use when the user wants a simple timed cycle to start and finish work consistently.
-domain: productivity
-tags: [pomodoro, focus-cycle, timing]
-triggers: ["pomodoro work cycle", "work in timed focus and break cycles", "run a pomodoro session"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: pomodoro, focus-cycle, timing
+  triggers: pomodoro work cycle; work in timed focus and break cycles; run a pomodoro session
 ---
 
 # Work in timed focus and break cycles that end with a recorded stop point

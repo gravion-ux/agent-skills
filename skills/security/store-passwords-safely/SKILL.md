@@ -1,9 +1,11 @@
 ---
 name: store-passwords-safely
 description: Implement password storage with a modern password hash and safe verification policy. Use when the user wants user passwords stored and verified without exposing plaintext.
-domain: security
-tags: [password-hashing, credentials, authentication]
-triggers: ["store passwords safely", "hash user passwords correctly", "implement secure password storage"]
+license: MIT
+metadata:
+  domain: security
+  tags: password-hashing, credentials, authentication
+  triggers: store passwords safely; hash user passwords correctly; implement secure password storage
 ---
 
 # Implement password storage with a modern password hash and safe verification policy

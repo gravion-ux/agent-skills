@@ -1,9 +1,11 @@
 ---
 name: prepare-for-a-doctor-appointment
 description: Prepare for a medical appointment so the time is used on the questions that matter. Use when the user wants to get ready for an appointment with a clinician.
-domain: health-wellness
-tags: [appointment, preparation, clinician]
-triggers: ["prepare for a doctor appointment", "questions to ask my clinician", "get ready for a medical appointment"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: appointment, preparation, clinician
+  triggers: prepare for a doctor appointment; questions to ask my clinician; get ready for a medical appointment
 ---
 
 # Prepare for a medical appointment so the time is used on the questions that matter

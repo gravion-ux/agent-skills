@@ -1,9 +1,11 @@
 ---
 name: design-a-privilege-escalation-test
 description: Design an authorised privilege-escalation test that proves role boundaries hold. Use when the user wants to test whether a low-privilege account can reach higher privileges.
-domain: security
-tags: [privilege-escalation, security-testing, authorised-testing]
-triggers: ["design a privilege escalation test", "test vertical privilege boundaries safely", "prove role escalation is blocked"]
+license: MIT
+metadata:
+  domain: security
+  tags: privilege-escalation, security-testing, authorised-testing
+  triggers: design a privilege escalation test; test vertical privilege boundaries safely; prove role escalation is blocked
 ---
 
 # Design an authorised privilege-escalation test that proves role boundaries hold

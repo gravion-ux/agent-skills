@@ -1,9 +1,11 @@
 ---
 name: router-technical-writing
 description: Route work in the Technical writing domain to the right leaf skill. Use when a task clearly belongs to technical-writing.
-domain: technical-writing
-tags: [router, routing, technical-writing]
-triggers: ["route a technical-writing task", "which technical-writing skill should I use"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: router, routing, technical-writing
+  triggers: route a technical-writing task; which technical-writing skill should I use
 ---
 
 # Technical writing router

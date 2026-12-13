@@ -1,9 +1,11 @@
 ---
 name: scan-a-container-image-for-vulnerabilities
 description: Scan a container image for known vulnerabilities and produce a fix list ordered by exposure. Use when the user wants to check a built image for known vulnerabilities before shipping it.
-domain: security
-tags: [container, scanning, vulnerability]
-triggers: ["find security flaws in a container image", "check a built image for known cves", "run an image vulnerability scan"]
+license: MIT
+metadata:
+  domain: security
+  tags: container, scanning, vulnerability
+  triggers: find security flaws in a container image; check a built image for known cves; run an image vulnerability scan
 ---
 
 # Scan a container image for known vulnerabilities and produce a fix list ordered by exposure

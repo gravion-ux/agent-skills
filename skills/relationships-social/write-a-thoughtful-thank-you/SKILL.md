@@ -1,9 +1,11 @@
 ---
 name: write-a-thoughtful-thank-you
 description: Write a thank-you that names the specific thing that mattered to the recipient. Use when the user wants to thank someone and the message should feel personal rather than generic.
-domain: relationships-social
-tags: [thanks, writing, appreciation]
-triggers: ["write a thoughtful thank you", "thank you message for a specific favour", "how to say thanks properly"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: thanks, writing, appreciation
+  triggers: write a thoughtful thank you; thank you message for a specific favour; how to say thanks properly
 ---
 
 # Write a thank-you that names the specific thing that mattered to the recipient

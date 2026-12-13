@@ -1,9 +1,11 @@
 ---
 name: eliminate-a-race-condition
 description: Make concurrent execution deterministic by identifying shared state and enforcing one ownership rule. Use when the user sees intermittent failures only under concurrent execution.
-domain: software-engineering
-tags: [concurrency, race-conditions, synchronization]
-triggers: ["fix a race condition", "debug concurrent shared state"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: concurrency, race-conditions, synchronization
+  triggers: fix a race condition; debug concurrent shared state
 ---
 
 # Make concurrent execution deterministic by identifying shared state and enforcing one ownership rule

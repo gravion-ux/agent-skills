@@ -1,9 +1,11 @@
 ---
 name: right-size-cloud-compute-resources
 description: Resize cloud compute from measured usage so capacity matches real demand. Use when the user wants to reduce cloud waste or improve instance sizing.
-domain: devops-cloud
-tags: [rightsizing, cost, capacity]
-triggers: ["right size cloud compute", "resize cloud instances to save cost", "cloud instance rightsizing"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: rightsizing, cost, capacity
+  triggers: right size cloud compute; resize cloud instances to save cost; cloud instance rightsizing
 ---
 
 # Resize cloud compute from measured usage so capacity matches real demand

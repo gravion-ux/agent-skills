@@ -1,9 +1,11 @@
 ---
 name: enforce-coding-standards-with-tooling
 description: Enforce coding standards automatically with configured linters formatters and focused CI checks. Use when the user wants coding standards enforced automatically instead of through review reminders.
-domain: code-quality
-tags: [linting, automation, ci-checks, code-quality]
-triggers: ["enforce code standards", "automated lint checks", "coding standard enforcement"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: linting, automation, ci-checks, code-quality
+  triggers: enforce code standards; automated lint checks; coding standard enforcement
 ---
 
 # Enforce coding standards automatically with configured linters formatters and focused CI checks

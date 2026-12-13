@@ -1,9 +1,11 @@
 ---
 name: prepare-for-a-regulatory-inspection
 description: Prepare for a regulatory inspection by assembling the evidence before the inspector arrives. Use when the user has been told an inspection, audit or visit is coming.
-domain: legal-compliance
-tags: [inspection, preparation, evidence]
-triggers: ["prepare for a regulatory inspection", "get ready for a compliance audit visit", "regulator is coming what do I need"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: inspection, preparation, evidence
+  triggers: prepare for a regulatory inspection; get ready for a compliance audit visit; regulator is coming what do I need
 ---
 
 # Prepare for a regulatory inspection by assembling the evidence before the inspector arrives

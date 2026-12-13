@@ -1,9 +1,11 @@
 ---
 name: write-a-case-study
 description: Write a case study around one customer's problem, the result and the evidence. Use when the user wants to turn a customer outcome into a reusable story.
-domain: sales-marketing
-tags: [case-study, writing, proof]
-triggers: ["write a case study", "turn a customer success into a story", "customer story with proof points"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: case-study, writing, proof
+  triggers: write a case study; turn a customer success into a story; customer story with proof points
 ---
 
 # Write a case study around one customer's problem, the result and the evidence

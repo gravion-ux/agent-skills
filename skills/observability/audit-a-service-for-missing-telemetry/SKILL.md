@@ -1,9 +1,11 @@
 ---
 name: audit-a-service-for-missing-telemetry
 description: Audit a service for blind spots and map each gap to a concrete signal to add. Use when the user needs to find missing observability coverage in an existing service.
-domain: observability
-tags: [audit, telemetry, coverage]
-triggers: ["audit a service for missing telemetry", "find observability gaps", "telemetry coverage review"]
+license: MIT
+metadata:
+  domain: observability
+  tags: audit, telemetry, coverage
+  triggers: audit a service for missing telemetry; find observability gaps; telemetry coverage review
 ---
 
 # Audit a service for blind spots and map each gap to a concrete signal to add

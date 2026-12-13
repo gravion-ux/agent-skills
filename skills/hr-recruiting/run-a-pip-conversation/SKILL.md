@@ -1,9 +1,11 @@
 ---
 name: run-a-pip-conversation
 description: Run a performance improvement conversation with specific expectations, support and a review date. Use when the user has to tell an employee their performance is below what the role requires.
-domain: hr-recruiting
-tags: [pip, performance, conversation]
-triggers: ["run a pip conversation", "performance improvement plan meeting", "tell an employee their performance is not good enough"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: pip, performance, conversation
+  triggers: run a pip conversation; performance improvement plan meeting; tell an employee their performance is not good enough
 ---
 
 # Run a performance improvement conversation with specific expectations, support and a review date

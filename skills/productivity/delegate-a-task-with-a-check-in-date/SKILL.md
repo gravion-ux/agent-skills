@@ -1,9 +1,11 @@
 ---
 name: delegate-a-task-with-a-check-in-date
 description: Hand off a task with a written outcome, owner and a dated check-in point. Use when the user needs to pass a task to someone else without losing track of it.
-domain: productivity
-tags: [delegation, handoff, check-in]
-triggers: ["delegate a task with a check-in", "hand off a task", "assign work with a follow-up date"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: delegation, handoff, check-in
+  triggers: delegate a task with a check-in; hand off a task; assign work with a follow-up date
 ---
 
 # Hand off a task with a written outcome, owner and a dated check-in point

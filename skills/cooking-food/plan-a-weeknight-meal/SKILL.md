@@ -1,9 +1,11 @@
 ---
 name: plan-a-weeknight-meal
 description: Plan a weeknight meal that fits the time, the equipment and what is already in the kitchen. Use when the user wants a dinner idea that works on a normal weeknight.
-domain: cooking-food
-tags: [weeknight, meal-plan, quick]
-triggers: ["plan a weeknight meal", "what should I cook tonight on a time limit", "quick dinner idea for tonight"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: weeknight, meal-plan, quick
+  triggers: plan a weeknight meal; what should I cook tonight on a time limit; quick dinner idea for tonight
 ---
 
 # Plan a weeknight meal that fits the time, the equipment and what is already in the kitchen

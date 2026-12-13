@@ -1,9 +1,11 @@
 ---
 name: prepare-an-image-set-for-a-release
 description: Prepare and package a release image set with approved variants, metadata, and final checks. Use when the user needs a still-image release bundle assembled from approved source assets.
-domain: image-visual
-tags: [asset-release, packaging, visual-qa]
-triggers: ["prepare an image set for release", "package approved release images", "assemble a visual asset release bundle"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: asset-release, packaging, visual-qa
+  triggers: prepare an image set for release; package approved release images; assemble a visual asset release bundle
 ---
 
 # Prepare and package a release image set with approved variants, metadata, and final checks

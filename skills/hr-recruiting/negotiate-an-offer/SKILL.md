@@ -1,9 +1,11 @@
 ---
 name: negotiate-an-offer
 description: Negotiate an offer by clarifying what the candidate wants and staying inside the approved band. Use when the user is discussing package details with a candidate who has an offer.
-domain: hr-recruiting
-tags: [negotiation, offer, compensation]
-triggers: ["negotiate an offer with a candidate", "candidate wants more than the band", "counter offer discussion"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: negotiation, offer, compensation
+  triggers: negotiate an offer with a candidate; candidate wants more than the band; counter offer discussion
 ---
 
 # Negotiate an offer by clarifying what the candidate wants and staying inside the approved band

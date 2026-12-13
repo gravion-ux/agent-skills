@@ -1,9 +1,11 @@
 ---
 name: evaluate-a-clustering-result
 description: Assess cluster usefulness, separation, stability, and actionable membership patterns. Use when the user needs to judge whether discovered clusters are useful and stable.
-domain: ml-model-training
-tags: [clustering-evaluation, model-evaluation, unsupervised-learning]
-triggers: ["evaluate clustering result", "assess cluster quality", "cluster silhouette evaluation"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: clustering-evaluation, model-evaluation, unsupervised-learning
+  triggers: evaluate clustering result; assess cluster quality; cluster silhouette evaluation
 ---
 
 # Assess cluster usefulness, separation, stability, and actionable membership patterns

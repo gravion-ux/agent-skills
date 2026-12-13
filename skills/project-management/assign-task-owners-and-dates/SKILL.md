@@ -1,9 +1,11 @@
 ---
 name: assign-task-owners-and-dates
 description: Assign every project task to one accountable owner with a due date and delivery evidence. Use when the user needs to allocate project tasks across people with clear accountability.
-domain: project-management
-tags: [ownership, task-assignment, accountability]
-triggers: ["assign project task owners", "set task owners and dates", "allocate project tasks"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: ownership, task-assignment, accountability
+  triggers: assign project task owners; set task owners and dates; allocate project tasks
 ---
 
 # Assign every project task to one accountable owner with a due date and delivery evidence

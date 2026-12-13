@@ -1,9 +1,11 @@
 ---
 name: write-error-states-for-every-input
 description: Define precise error states for every input, including how each failure resolves. Use when the user needs field-level validation messages and recovery behavior.
-domain: design-ux
-tags: [error-states, validation, forms, accessibility]
-triggers: ["input error states", "write error states for every input", "define form validation errors"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: error-states, validation, forms, accessibility
+  triggers: input error states; write error states for every input; define form validation errors
 ---
 
 # Define precise error states for every input, including how each failure resolves

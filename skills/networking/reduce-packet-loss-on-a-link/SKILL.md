@@ -1,9 +1,11 @@
 ---
 name: reduce-packet-loss-on-a-link
 description: Reduce packet loss on a link by correcting its physical, capacity, or queueing cause. Use when the user measures packet loss on a link and needs the loss mechanism corrected.
-domain: networking
-tags: [packet-loss, link-quality, capacity, troubleshooting]
-triggers: ["reduce packet loss on a link", "fix dropping packets on this connection", "diagnose interface packet loss"]
+license: MIT
+metadata:
+  domain: networking
+  tags: packet-loss, link-quality, capacity, troubleshooting
+  triggers: reduce packet loss on a link; fix dropping packets on this connection; diagnose interface packet loss
 ---
 
 # Reduce packet loss on a link by correcting its physical, capacity, or queueing cause

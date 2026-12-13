@@ -1,9 +1,11 @@
 ---
 name: build-a-personal-cash-flow-forecast
 description: Build a personal cash-flow forecast that projects income and committed spending month by month so a shortfall is visible while there is still time to act. Use when the user wants to see whether their money covers the coming months, including irregular bills and planned large expenses.
-domain: personal-finance
-tags: [cash-flow, forecast, budgeting, planning]
-triggers: ["cash flow forecast", "will my money last the year", "project my income and bills"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: cash-flow, forecast, budgeting, planning
+  triggers: cash flow forecast; will my money last the year; project my income and bills
 ---
 
 # Build a personal cash-flow forecast that projects income and committed spending month by month so a shortfall is visible while there is still time to act

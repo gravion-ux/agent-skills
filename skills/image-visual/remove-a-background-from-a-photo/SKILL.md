@@ -1,9 +1,11 @@
 ---
 name: remove-a-background-from-a-photo
 description: Remove a photo background while preserving subject edges, hair, transparency, and color. Use when the user needs a subject isolated from a photo for reuse in a new composition.
-domain: image-visual
-tags: [background-removal, photo-cutout, edge-refinement]
-triggers: ["remove a photo background", "cut a subject out of a photo", "isolate a photo subject"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: background-removal, photo-cutout, edge-refinement
+  triggers: remove a photo background; cut a subject out of a photo; isolate a photo subject
 ---
 
 # Remove a photo background while preserving subject edges, hair, transparency, and color

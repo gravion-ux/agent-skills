@@ -1,9 +1,11 @@
 ---
 name: compare-alternative-tools-or-vendors
 description: Compare alternative tools or vendors against shared requirements and total costs. Use when the user needs a consistent vendor or tool comparison for a specific decision.
-domain: research
-tags: [vendor-comparison, tool-evaluation, total-cost]
-triggers: ["research vendor comparison", "compare alternative tools or vendors"]
+license: MIT
+metadata:
+  domain: research
+  tags: vendor-comparison, tool-evaluation, total-cost
+  triggers: research vendor comparison; compare alternative tools or vendors
 ---
 
 # Compare alternative tools or vendors against shared requirements and total costs

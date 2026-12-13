@@ -1,9 +1,11 @@
 ---
 name: write-a-canary-test-for-a-risk-area
 description: Write a canary test that exercises the riskiest changed path before wider release traffic. Use when the user wants a narrow check on the riskiest part of a release.
-domain: testing-qa
-tags: [canary-testing, risk-based-testing, release-safety]
-triggers: ["canary test for a risk area", "canary check on a risky path", "shadow traffic test"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: canary-testing, risk-based-testing, release-safety
+  triggers: canary test for a risk area; canary check on a risky path; shadow traffic test
 ---
 
 # Write a canary test that exercises the riskiest changed path before wider release traffic

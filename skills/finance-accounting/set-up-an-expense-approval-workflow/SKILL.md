@@ -1,9 +1,11 @@
 ---
 name: set-up-an-expense-approval-workflow
 description: Set up an expense approval workflow with clear thresholds, evidence rules and a record. Use when the user wants a consistent process for approving expenses.
-domain: finance-accounting
-tags: [expenses, approval, workflow]
-triggers: ["set up an expense approval workflow", "expense claim approval rules", "who approves expenses and when"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: expenses, approval, workflow
+  triggers: set up an expense approval workflow; expense claim approval rules; who approves expenses and when
 ---
 
 # Set up an expense approval workflow with clear thresholds, evidence rules and a record

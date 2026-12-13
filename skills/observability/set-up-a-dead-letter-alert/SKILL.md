@@ -1,9 +1,11 @@
 ---
 name: set-up-a-dead-letter-alert
 description: Set up a dead-letter queue alert that detects failed messages before they pile up unseen. Use when the user needs visibility into messages routed to a dead-letter queue.
-domain: observability
-tags: [dead-letter, queue, alerting]
-triggers: ["set up a dead letter alert", "alert on dead letter queue growth", "monitor dead letter messages"]
+license: MIT
+metadata:
+  domain: observability
+  tags: dead-letter, queue, alerting
+  triggers: set up a dead letter alert; alert on dead letter queue growth; monitor dead letter messages
 ---
 
 # Set up a dead-letter queue alert that detects failed messages before they pile up unseen

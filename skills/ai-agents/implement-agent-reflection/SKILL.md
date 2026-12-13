@@ -1,9 +1,11 @@
 ---
 name: implement-agent-reflection
 description: Implement a reflection step where an agent critiques its own output and revises it against explicit criteria. Use when the user wants an agent to review and improve its own draft before responding.
-domain: ai-agents
-tags: [reflection, self-review, revision]
-triggers: ["agent reflection", "make an agent critique its own output", "add a self-review step to an agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: reflection, self-review, revision
+  triggers: agent reflection; make an agent critique its own output; add a self-review step to an agent
 ---
 
 # Implement a reflection step where an agent critiques its own output and revises it against explicit criteria

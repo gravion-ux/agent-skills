@@ -1,9 +1,11 @@
 ---
 name: test-a-hypothesis-with-a-significance-test
 description: Test a prespecified statistical hypothesis and report the result without overstating evidence. Use when the user needs a significance test for a prespecified hypothesis.
-domain: data-analysis
-tags: [hypothesis-testing, statistical-inference, p-value]
-triggers: ["significance test", "test a statistical hypothesis", "calculate p value and effect"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: hypothesis-testing, statistical-inference, p-value
+  triggers: significance test; test a statistical hypothesis; calculate p value and effect
 ---
 
 # Test a prespecified statistical hypothesis and report the result without overstating evidence

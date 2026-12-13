@@ -1,9 +1,11 @@
 ---
 name: rename-a-symbol-across-the-codebase
 description: Rename a symbol across every code, test, and configuration reference without changing behavior. Use when the user wants a code symbol renamed consistently across a repository.
-domain: software-engineering
-tags: [symbol-rename, refactoring, codebase]
-triggers: ["rename symbol across codebase", "change identifier everywhere", "rename API symbol safely"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: symbol-rename, refactoring, codebase
+  triggers: rename symbol across codebase; change identifier everywhere; rename API symbol safely
 ---
 
 # Rename a symbol across every code, test, and configuration reference without changing behavior

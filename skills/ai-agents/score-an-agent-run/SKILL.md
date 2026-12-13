@@ -1,9 +1,11 @@
 ---
 name: score-an-agent-run
 description: Score an agent run against the evaluation set and separate hard failures from partial outcomes. Use when the user wants to judge whether an agent run met its quality bar.
-domain: ai-agents
-tags: [scoring, quality-metrics, evaluation]
-triggers: ["score an agent run", "rate an AI agent's test results", "judge agent output quality"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: scoring, quality-metrics, evaluation
+  triggers: score an agent run; rate an AI agent's test results; judge agent output quality
 ---
 
 # Score an agent run against the evaluation set and separate hard failures from partial outcomes

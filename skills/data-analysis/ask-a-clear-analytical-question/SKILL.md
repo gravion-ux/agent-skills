@@ -1,9 +1,11 @@
 ---
 name: ask-a-clear-analytical-question
 description: Frame a decision-focused analytical question with scope, metric, and decision owner. Use when the user has a vague topic but needs a question that can guide analysis.
-domain: data-analysis
-tags: [question-framing, analysis-planning, decision-support]
-triggers: ["analytical question", "frame an analysis question", "define what the data should answer"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: question-framing, analysis-planning, decision-support
+  triggers: analytical question; frame an analysis question; define what the data should answer
 ---
 
 # Frame a decision-focused analytical question with scope, metric, and decision owner

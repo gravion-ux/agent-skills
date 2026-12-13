@@ -1,9 +1,11 @@
 ---
 name: track-a-budget-in-a-spreadsheet
 description: Track a budget in a spreadsheet with clear categories, owners, variances, and thresholds. Use when the user needs to maintain an operational budget in a spreadsheet.
-domain: business-ops
-tags: [budget-tracking, variance-analysis, spreadsheet]
-triggers: ["track budget in spreadsheet", "monitor budget variance", "update budget tracker spreadsheet"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: budget-tracking, variance-analysis, spreadsheet
+  triggers: track budget in spreadsheet; monitor budget variance; update budget tracker spreadsheet
 ---
 
 # Track a budget in a spreadsheet with clear categories, owners, variances, and thresholds

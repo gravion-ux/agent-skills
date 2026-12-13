@@ -1,9 +1,11 @@
 ---
 name: configure-ipv6-for-a-service
 description: Enable IPv6 for a service and verify dual-stack reachability without disrupting IPv4. Use when the user needs a service to accept traffic over IPv6 alongside existing IPv4 access.
-domain: networking
-tags: [ipv6, dual-stack, routing, configuration]
-triggers: ["configure ipv6 for a service", "add ipv6 support to this host", "make this service reachable over ipv6"]
+license: MIT
+metadata:
+  domain: networking
+  tags: ipv6, dual-stack, routing, configuration
+  triggers: configure ipv6 for a service; add ipv6 support to this host; make this service reachable over ipv6
 ---
 
 # Enable IPv6 for a service and verify dual-stack reachability without disrupting IPv4

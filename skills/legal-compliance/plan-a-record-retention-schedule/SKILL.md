@@ -1,9 +1,11 @@
 ---
 name: plan-a-record-retention-schedule
 description: Plan a record retention schedule that states what is kept, for how long and who disposes of it. Use when the user wants a retention policy for the records the business creates.
-domain: legal-compliance
-tags: [retention, records, policy]
-triggers: ["plan a record retention schedule", "how long should we keep these documents", "records disposal policy"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: retention, records, policy
+  triggers: plan a record retention schedule; how long should we keep these documents; records disposal policy
 ---
 
 # Plan a record retention schedule that states what is kept, for how long and who disposes of it

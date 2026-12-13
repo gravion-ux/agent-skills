@@ -1,9 +1,11 @@
 ---
 name: add-typed-function-definitions-for-tools
 description: Add typed function definitions that expose each tool's purpose, arguments, and result clearly. Use when the user wants model-facing tool definitions with explicit parameter types.
-domain: llm-engineering
-tags: [function-definitions, type-safety, tool-calling, api-design]
-triggers: ["add typed function definitions", "typed tool function schema", "define model tool parameters"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: function-definitions, type-safety, tool-calling, api-design
+  triggers: add typed function definitions; typed tool function schema; define model tool parameters
 ---
 
 # Add typed function definitions that expose each tool's purpose, arguments, and result clearly

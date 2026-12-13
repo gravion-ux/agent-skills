@@ -1,9 +1,11 @@
 ---
 name: publish-a-dataset-to-a-catalog
 description: Publish a dataset to a catalog with ownership, schema, quality results and usage notes attached. Use when the user wants a production dataset discoverable in the enterprise data catalog.
-domain: data-engineering
-tags: [data-catalog, documentation, metadata]
-triggers: ["publish dataset to catalog", "register dataset metadata", "catalog documentation for dataset"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: data-catalog, documentation, metadata
+  triggers: publish dataset to catalog; register dataset metadata; catalog documentation for dataset
 ---
 
 # Publish a dataset to a catalog with ownership, schema, quality results and usage notes attached

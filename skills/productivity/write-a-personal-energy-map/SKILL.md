@@ -1,9 +1,11 @@
 ---
 name: write-a-personal-energy-map
 description: Map attention levels across the day and assign each kind of work to its best window. Use when the user wants to learn when their focus peaks and place demanding work accordingly.
-domain: productivity
-tags: [energy-map, attention, self-assessment]
-triggers: ["personal energy map", "when am I most focused during the day", "map my daily energy levels"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: energy-map, attention, self-assessment
+  triggers: personal energy map; when am I most focused during the day; map my daily energy levels
 ---
 
 # Map attention levels across the day and assign each kind of work to its best window

@@ -1,9 +1,11 @@
 ---
 name: debug-a-port-binding-conflict
 description: Resolve a port binding conflict by identifying the process holding the listener. Use when the user cannot start a service because another process already owns its port.
-domain: networking
-tags: [port-conflict, listeners, processes, debugging]
-triggers: ["debug a port binding conflict", "address already in use on this port", "find which process is listening on the port"]
+license: MIT
+metadata:
+  domain: networking
+  tags: port-conflict, listeners, processes, debugging
+  triggers: debug a port binding conflict; address already in use on this port; find which process is listening on the port
 ---
 
 # Resolve a port binding conflict by identifying the process holding the listener

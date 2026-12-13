@@ -1,9 +1,11 @@
 ---
 name: run-a-reproducible-training-pipeline
 description: Run a training pipeline that reproduces the same model from recorded configuration. Use when the user needs a model training run that can be reproduced exactly.
-domain: ml-model-training
-tags: [reproducible-training, mlops, pipeline-automation]
-triggers: ["run reproducible training pipeline", "reproducible ml training pipeline", "rerun model training from config"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: reproducible-training, mlops, pipeline-automation
+  triggers: run reproducible training pipeline; reproducible ml training pipeline; rerun model training from config
 ---
 
 # Run a training pipeline that reproduces the same model from recorded configuration

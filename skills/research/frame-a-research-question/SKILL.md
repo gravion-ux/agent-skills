@@ -1,9 +1,11 @@
 ---
 name: frame-a-research-question
 description: Frame a research question with scope, decision context, and measurable boundaries. Use when the user needs to turn a broad interest into a bounded question for a decision.
-domain: research
-tags: [research-question, scoping, decision-support]
-triggers: ["research question", "frame a research question"]
+license: MIT
+metadata:
+  domain: research
+  tags: research-question, scoping, decision-support
+  triggers: research question; frame a research question
 ---
 
 # Frame a research question with scope, decision context, and measurable boundaries

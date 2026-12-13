@@ -1,9 +1,11 @@
 ---
 name: retry-on-a-malformed-model-response
 description: Detect malformed model responses and recover them with bounded, observable retries. Use when the user needs an integration to recover from invalid model output.
-domain: llm-engineering
-tags: [retry, malformed-output, response-validation]
-triggers: ["llm malformed response retry", "retry invalid llm json", "repair malformed model output"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: retry, malformed-output, response-validation
+  triggers: llm malformed response retry; retry invalid llm json; repair malformed model output
 ---
 
 # Detect malformed model responses and recover them with bounded, observable retries

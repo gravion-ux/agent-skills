@@ -1,9 +1,11 @@
 ---
 name: write-a-project-plan
 description: Create an actionable project plan linking milestones, owners, dependencies, risks, and acceptance criteria. Use when the user needs a shared plan for delivering a defined project outcome.
-domain: project-management
-tags: [project-plan, milestones, deliverables]
-triggers: ["project plan", "write a project plan", "deliverable project plan"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: project-plan, milestones, deliverables
+  triggers: project plan; write a project plan; deliverable project plan
 ---
 
 # Create an actionable project plan linking milestones, owners, dependencies, risks, and acceptance criteria

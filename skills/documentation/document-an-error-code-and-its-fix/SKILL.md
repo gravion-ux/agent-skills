@@ -1,9 +1,11 @@
 ---
 name: document-an-error-code-and-its-fix
 description: Explain one error code with its cause, impact, remedy, and diagnostic evidence. Use when the user needs an error code documented so customers can diagnose and fix it.
-domain: documentation
-tags: [error-code, remedy, diagnostics]
-triggers: ["error code documentation", "document an error code", "error code fix reference"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: error-code, remedy, diagnostics
+  triggers: error code documentation; document an error code; error code fix reference
 ---
 
 # Explain one error code with its cause, impact, remedy, and diagnostic evidence

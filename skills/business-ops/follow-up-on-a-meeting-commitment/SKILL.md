@@ -1,9 +1,11 @@
 ---
 name: follow-up-on-a-meeting-commitment
 description: Close a meeting commitment by confirming the owner, deliverable, and evidence of completion. Use when the user needs to ensure an agreed meeting action is completed.
-domain: business-ops
-tags: [commitments, action-tracking, reminders]
-triggers: ["follow up on meeting commitment", "close a meeting commitment", "meeting commitment follow-up"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: commitments, action-tracking, reminders
+  triggers: follow up on meeting commitment; close a meeting commitment; meeting commitment follow-up
 ---
 
 # Close a meeting commitment by confirming the owner, deliverable, and evidence of completion

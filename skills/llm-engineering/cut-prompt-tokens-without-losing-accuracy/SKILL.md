@@ -1,9 +1,11 @@
 ---
 name: cut-prompt-tokens-without-losing-accuracy
 description: Reduce prompt tokens with measured edits that preserve accuracy on a fixed evaluation set. Use when the user has an llm prompt that exceeds its token budget.
-domain: llm-engineering
-tags: [prompt-compression, token-budget, cost-optimization]
-triggers: ["cut llm prompt tokens", "reduce llm prompt cost", "llm prompt compression"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: prompt-compression, token-budget, cost-optimization
+  triggers: cut llm prompt tokens; reduce llm prompt cost; llm prompt compression
 ---
 
 # Reduce prompt tokens with measured edits that preserve accuracy on a fixed evaluation set

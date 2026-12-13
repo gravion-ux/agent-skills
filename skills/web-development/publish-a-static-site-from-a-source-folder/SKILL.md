@@ -1,9 +1,11 @@
 ---
 name: publish-a-static-site-from-a-source-folder
 description: Publish a static website by building its source folder and validating the generated artifact. Use when the user wants a source folder published as a static website.
-domain: web-development
-tags: [static-site, site-publishing, build-artifact]
-triggers: ["static website source publishing", "publish a static website from source files", "build and deploy a static site artifact"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: static-site, site-publishing, build-artifact
+  triggers: static website source publishing; publish a static website from source files; build and deploy a static site artifact
 ---
 
 # Publish a static website by building its source folder and validating the generated artifact

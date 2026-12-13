@@ -1,9 +1,11 @@
 ---
 name: design-an-upgrade-prompt
 description: Design an upgrade prompt that explains the value, limits, and next action without pressure. Use when the user needs to prompt users at a meaningful product limit or feature boundary.
-domain: design-ux
-tags: [upgrade-prompt, pricing, consent, monetization]
-triggers: ["upgrade prompt", "design an upgrade prompt", "create a plan upgrade prompt"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: upgrade-prompt, pricing, consent, monetization
+  triggers: upgrade prompt; design an upgrade prompt; create a plan upgrade prompt
 ---
 
 # Design an upgrade prompt that explains the value, limits, and next action without pressure

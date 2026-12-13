@@ -1,9 +1,11 @@
 ---
 name: implement-offline-caching-in-a-mobile-app
 description: Implement mobile offline caching with explicit freshness, storage limits, and fallback states. Use when the user needs mobile app content to remain available without a network connection.
-domain: mobile-desktop
-tags: [offline-cache, mobile-content, fallback-states]
-triggers: ["mobile offline caching", "cache mobile app content offline", "handle stale offline data"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: offline-cache, mobile-content, fallback-states
+  triggers: mobile offline caching; cache mobile app content offline; handle stale offline data
 ---
 
 # Implement mobile offline caching with explicit freshness, storage limits, and fallback states

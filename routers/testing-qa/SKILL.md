@@ -1,9 +1,11 @@
 ---
 name: router-testing-qa
 description: Route work in the Testing and quality assurance domain to the right leaf skill. Use when a task clearly belongs to testing-qa.
-domain: testing-qa
-tags: [router, routing, testing-qa]
-triggers: ["route a testing-qa task", "which testing-qa skill should I use"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: router, routing, testing-qa
+  triggers: route a testing-qa task; which testing-qa skill should I use
 ---
 
 # Testing and quality assurance router

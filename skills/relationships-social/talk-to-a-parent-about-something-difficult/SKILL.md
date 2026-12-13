@@ -1,9 +1,11 @@
 ---
 name: talk-to-a-parent-about-something-difficult
 description: Talk to a parent about something difficult by giving them context and a clear ask. Use when the user needs to raise a sensitive topic with a parent or older relative.
-domain: relationships-social
-tags: [family, conversation, sensitivity]
-triggers: ["talk to my parent about something difficult", "how to tell my parents hard news", "raise a sensitive topic with a parent"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: family, conversation, sensitivity
+  triggers: talk to my parent about something difficult; how to tell my parents hard news; raise a sensitive topic with a parent
 ---
 
 # Talk to a parent about something difficult by giving them context and a clear ask

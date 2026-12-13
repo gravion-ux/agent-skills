@@ -1,9 +1,11 @@
 ---
 name: master
 description: Select the right skills from the catalogue for any task, then run them in order. Use when a request could plausibly match more than one skill and the right chain is not obvious.
-domain: master
-tags: [routing, orchestration, master, catalogue]
-triggers: ["which skill should I use", "route this task", "pick the right agent skill"]
+license: MIT
+metadata:
+  domain: master
+  tags: routing, orchestration, master, catalogue
+  triggers: which skill should I use; route this task; pick the right agent skill
 ---
 
 # Master routing skill

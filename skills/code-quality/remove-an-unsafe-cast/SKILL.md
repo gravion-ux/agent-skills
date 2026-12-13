@@ -1,9 +1,11 @@
 ---
 name: remove-an-unsafe-cast
 description: Remove an unsafe cast by validating the value or replacing it with a sound type. Use when the user wants an unsafe type cast replaced with a provably safe alternative.
-domain: code-quality
-tags: [type-safety, casts, static-types, code-quality]
-triggers: ["remove unsafe cast", "replace unsafe type cast", "cast safety cleanup"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: type-safety, casts, static-types, code-quality
+  triggers: remove unsafe cast; replace unsafe type cast; cast safety cleanup
 ---
 
 # Remove an unsafe cast by validating the value or replacing it with a sound type

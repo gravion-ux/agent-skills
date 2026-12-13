@@ -1,9 +1,11 @@
 ---
 name: review-documentation-for-accuracy
 description: Audit documentation claims against current source, tests, and observable behavior. Use when the user wants a focused accuracy review of an existing document.
-domain: documentation
-tags: [documentation-review, accuracy, audit]
-triggers: ["documentation accuracy review", "review docs for accuracy", "audit documentation against code"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: documentation-review, accuracy, audit
+  triggers: documentation accuracy review; review docs for accuracy; audit documentation against code
 ---
 
 # Audit documentation claims against current source, tests, and observable behavior

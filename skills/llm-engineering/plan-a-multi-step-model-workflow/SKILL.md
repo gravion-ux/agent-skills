@@ -1,9 +1,11 @@
 ---
 name: plan-a-multi-step-model-workflow
 description: Plan a multi-step model workflow with explicit inputs, handoffs, and measurable completion checks. Use when the user wants to design a staged LLM workflow with several dependent model or tool steps.
-domain: llm-engineering
-tags: [workflow, orchestration, planning, llm]
-triggers: ["plan multi step model workflow", "design staged llm workflow", "map model and tool handoffs"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: workflow, orchestration, planning, llm
+  triggers: plan multi step model workflow; design staged llm workflow; map model and tool handoffs
 ---
 
 # Plan a multi-step model workflow with explicit inputs, handoffs, and measurable completion checks

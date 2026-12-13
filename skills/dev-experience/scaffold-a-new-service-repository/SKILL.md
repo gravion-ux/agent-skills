@@ -1,9 +1,11 @@
 ---
 name: scaffold-a-new-service-repository
 description: Scaffold a service repository with deployable code, tests, local configuration, and CI wiring. Use when the user is starting a new service repository that should follow team conventions.
-domain: dev-experience
-tags: [service-scaffold, repository, ci]
-triggers: ["scaffold a new service repository", "generate a service repo template", "bootstrap a new backend service repo"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: service-scaffold, repository, ci
+  triggers: scaffold a new service repository; generate a service repo template; bootstrap a new backend service repo
 ---
 
 # Scaffold a service repository with deployable code, tests, local configuration, and CI wiring

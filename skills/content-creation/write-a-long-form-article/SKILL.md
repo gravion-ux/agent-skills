@@ -1,9 +1,11 @@
 ---
 name: write-a-long-form-article
 description: Draft a complete long-form article with a title, hook, body and close. Use when the user wants a finished article draft ready for editing.
-domain: content-creation
-tags: [long-form, article-draft, writing]
-triggers: ["write a long-form article", "draft my blog article", "write the article draft"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: long-form, article-draft, writing
+  triggers: write a long-form article; draft my blog article; write the article draft
 ---
 
 # Draft a complete long-form article with a title, hook, body and close

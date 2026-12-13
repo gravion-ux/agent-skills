@@ -1,9 +1,11 @@
 ---
 name: make-a-decision-with-limited-information
 description: Make a reversible decision under incomplete information by testing assumptions and defining a checkpoint. Use when the user must choose a course of action before all information is available.
-domain: business-ops
-tags: [uncertainty, decisions, checkpoints]
-triggers: ["decision with limited information", "business decision under uncertainty", "reversible decision checkpoint"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: uncertainty, decisions, checkpoints
+  triggers: decision with limited information; business decision under uncertainty; reversible decision checkpoint
 ---
 
 # Make a reversible decision under incomplete information by testing assumptions and defining a checkpoint

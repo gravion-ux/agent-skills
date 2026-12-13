@@ -1,9 +1,11 @@
 ---
 name: tidy-a-noisy-git-history
 description: Rewrite a noisy local git history into reviewable commits while preserving the final tree. Use when the user wants a local branch history cleaned before review.
-domain: software-engineering
-tags: [git-history, commit-hygiene, history-rewrite]
-triggers: ["tidy noisy git history", "rewrite commits into logical units", "clean messy local branch history"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: git-history, commit-hygiene, history-rewrite
+  triggers: tidy noisy git history; rewrite commits into logical units; clean messy local branch history
 ---
 
 # Rewrite a noisy local git history into reviewable commits while preserving the final tree

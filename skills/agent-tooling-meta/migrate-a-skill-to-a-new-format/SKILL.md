@@ -1,9 +1,11 @@
 ---
 name: migrate-a-skill-to-a-new-format
 description: Migrate skills to a new format by transforming the source and regenerating the output. Use when the user changes the structure of the skill format and must move the existing catalogue.
-domain: agent-tooling-meta
-tags: [migration, format, conversion]
-triggers: ["migrate a skill to a new format", "convert the catalogue to the new structure", "move skills to a new schema"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: migration, format, conversion
+  triggers: migrate a skill to a new format; convert the catalogue to the new structure; move skills to a new schema
 ---
 
 # Migrate skills to a new format by transforming the source and regenerating the output

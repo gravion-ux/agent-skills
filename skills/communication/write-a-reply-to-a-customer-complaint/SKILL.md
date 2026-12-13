@@ -1,9 +1,11 @@
 ---
 name: write-a-reply-to-a-customer-complaint
 description: Reply to a customer complaint by acknowledging it, explaining it and committing to a next step. Use when the user needs to respond to an unhappy customer.
-domain: communication
-tags: [customer, complaint, reply]
-triggers: ["reply to a customer complaint", "answer an angry customer email", "respond to a customer escalation"]
+license: MIT
+metadata:
+  domain: communication
+  tags: customer, complaint, reply
+  triggers: reply to a customer complaint; answer an angry customer email; respond to a customer escalation
 ---
 
 # Reply to a customer complaint by acknowledging it, explaining it and committing to a next step

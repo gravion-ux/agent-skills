@@ -1,9 +1,11 @@
 ---
 name: write-a-hand-over-message
 description: Write a hand-over message that lets the next person continue the work without asking anything. Use when the user is passing a piece of work to someone else.
-domain: communication
-tags: [handover, continuity, writing]
-triggers: ["write a hand over message", "hand this work over to someone else", "handover note for a project"]
+license: MIT
+metadata:
+  domain: communication
+  tags: handover, continuity, writing
+  triggers: write a hand over message; hand this work over to someone else; handover note for a project
 ---
 
 # Write a hand-over message that lets the next person continue the work without asking anything

@@ -1,9 +1,11 @@
 ---
 name: research-a-market-size-estimate
 description: Research a market size estimate by triangulating demand and supply evidence. Use when the user needs a defensible market size range for a defined segment.
-domain: research
-tags: [market-size, triangulation, tam-estimates]
-triggers: ["research market size estimate", "estimate a market size"]
+license: MIT
+metadata:
+  domain: research
+  tags: market-size, triangulation, tam-estimates
+  triggers: research market size estimate; estimate a market size
 ---
 
 # Research a market size estimate by triangulating demand and supply evidence

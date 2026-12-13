@@ -1,9 +1,11 @@
 ---
 name: deep-link-into-an-app
 description: Route deep links into validated app destinations with fallback and attribution handling. Use when the user needs external links to open a specific destination inside an app.
-domain: mobile-desktop
-tags: [deep-linking, routing, link-validation]
-triggers: ["app deep link", "route a deep link into an app", "validate deep link parameters"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: deep-linking, routing, link-validation
+  triggers: app deep link; route a deep link into an app; validate deep link parameters
 ---
 
 # Route deep links into validated app destinations with fallback and attribution handling

@@ -1,9 +1,11 @@
 ---
 name: design-a-multi-tenant-data-model
 description: Design a multi-tenant data model that isolates access while supporting tenant-specific needs. Use when the user needs to store data for multiple customers in one system.
-domain: architecture-design
-tags: [multi-tenancy, data-isolation, tenant-ownership]
-triggers: ["multi tenant data model", "design tenant isolation", "tenant aware database schema"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: multi-tenancy, data-isolation, tenant-ownership
+  triggers: multi tenant data model; design tenant isolation; tenant aware database schema
 ---
 
 # Design a multi-tenant data model that isolates access while supporting tenant-specific needs

@@ -1,9 +1,11 @@
 ---
 name: plan-a-focus-heavy-project-week
 description: Shape a project week around protected focus time with dependencies and slack ordered. Use when the user needs to advance one demanding project across a constrained week.
-domain: productivity
-tags: [project-week, deep-work, scheduling]
-triggers: ["focus heavy project week", "plan a week around one project", "project week with deep work"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: project-week, deep-work, scheduling
+  triggers: focus heavy project week; plan a week around one project; project week with deep work
 ---
 
 # Shape a project week around protected focus time with dependencies and slack ordered

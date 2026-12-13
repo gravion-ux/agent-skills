@@ -1,9 +1,11 @@
 ---
 name: edit-an-image-with-a-mask
 description: Apply a masked edit to a raster image while preserving pixels outside the selected region. Use when the user wants a localized change to one part of an existing still image.
-domain: image-visual
-tags: [image-editing, masking, raster-edit]
-triggers: ["edit an image with a mask", "masked raster image edit", "change one region of an image"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: image-editing, masking, raster-edit
+  triggers: edit an image with a mask; masked raster image edit; change one region of an image
 ---
 
 # Apply a masked edit to a raster image while preserving pixels outside the selected region

@@ -1,9 +1,11 @@
 ---
 name: cache-dependencies-in-ci
 description: Cache CI dependencies with keyed, verified cache entries that speed up builds safely. Use when the user wants CI builds to reuse dependencies without producing stale artifacts.
-domain: dev-experience
-tags: [ci-cache, dependency-cache, build-speed]
-triggers: ["cache dependencies in CI", "speed up CI with dependency caching", "add a safe CI cache key"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: ci-cache, dependency-cache, build-speed
+  triggers: cache dependencies in CI; speed up CI with dependency caching; add a safe CI cache key
 ---
 
 # Cache CI dependencies with keyed, verified cache entries that speed up builds safely

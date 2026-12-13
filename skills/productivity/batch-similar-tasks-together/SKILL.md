@@ -1,9 +1,11 @@
 ---
 name: batch-similar-tasks-together
 description: Combine repeated low-effort tasks into one scheduled batch to cut context switching. Use when the user has several small similar chores that repeatedly interrupt focused work.
-domain: productivity
-tags: [batching, context-switching, scheduling]
-triggers: ["batch similar tasks", "group my small chores together", "combine repetitive tasks into one block"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: batching, context-switching, scheduling
+  triggers: batch similar tasks; group my small chores together; combine repetitive tasks into one block
 ---
 
 # Combine repeated low-effort tasks into one scheduled batch to cut context switching

@@ -1,9 +1,11 @@
 ---
 name: harden-a-kubernetes-cluster
 description: Harden a Kubernetes cluster by tightening control plane settings and pod security defaults. Use when the user wants to raise the security posture of an existing Kubernetes cluster.
-domain: security
-tags: [kubernetes, cluster, hardening]
-triggers: ["harden a kubernetes cluster", "apply pod security standards to a cluster", "tighten kubernetes control plane settings"]
+license: MIT
+metadata:
+  domain: security
+  tags: kubernetes, cluster, hardening
+  triggers: harden a kubernetes cluster; apply pod security standards to a cluster; tighten kubernetes control plane settings
 ---
 
 # Harden a Kubernetes cluster by tightening control plane settings and pod security defaults

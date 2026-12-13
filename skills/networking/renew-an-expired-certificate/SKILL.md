@@ -1,9 +1,11 @@
 ---
 name: renew-an-expired-certificate
 description: Replace an expired TLS certificate without dropping active connections. Use when the user must recover a service whose TLS certificate has expired.
-domain: networking
-tags: [tls, certificates, renewal, recovery]
-triggers: ["renew an expired certificate", "replace an expired tls certificate", "fix a certificate expiry outage"]
+license: MIT
+metadata:
+  domain: networking
+  tags: tls, certificates, renewal, recovery
+  triggers: renew an expired certificate; replace an expired tls certificate; fix a certificate expiry outage
 ---
 
 # Replace an expired TLS certificate without dropping active connections

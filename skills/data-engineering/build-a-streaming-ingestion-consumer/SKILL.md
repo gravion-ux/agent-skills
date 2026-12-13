@@ -1,9 +1,11 @@
 ---
 name: build-a-streaming-ingestion-consumer
 description: Build a streaming consumer that writes incoming events to storage as they arrive. Use when the user wants to consume a live event stream into a data store.
-domain: data-engineering
-tags: [streaming, consumer, events]
-triggers: ["streaming ingestion consumer", "consume an event stream into storage", "build a live event consumer"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: streaming, consumer, events
+  triggers: streaming ingestion consumer; consume an event stream into storage; build a live event consumer
 ---
 
 # Build a streaming consumer that writes incoming events to storage as they arrive

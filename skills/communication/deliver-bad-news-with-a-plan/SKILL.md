@@ -1,9 +1,11 @@
 ---
 name: deliver-bad-news-with-a-plan
 description: Deliver bad news by stating it clearly and attaching the plan that goes with it. Use when the user has to tell people that something has not gone as planned.
-domain: communication
-tags: [bad-news, communication, leadership]
-triggers: ["deliver bad news with a plan", "announce that we missed a deadline", "tell the team a project slipped"]
+license: MIT
+metadata:
+  domain: communication
+  tags: bad-news, communication, leadership
+  triggers: deliver bad news with a plan; announce that we missed a deadline; tell the team a project slipped
 ---
 
 # Deliver bad news by stating it clearly and attaching the plan that goes with it

@@ -1,9 +1,11 @@
 ---
 name: build-a-formative-assessment
 description: Build a formative assessment that shows what learners can do right now. Use when the user wants a quick check of understanding during or shortly after teaching.
-domain: education
-tags: [formative, assessment, checking]
-triggers: ["build a formative assessment", "quick check for understanding", "exit ticket for my lesson"]
+license: MIT
+metadata:
+  domain: education
+  tags: formative, assessment, checking
+  triggers: build a formative assessment; quick check for understanding; exit ticket for my lesson
 ---
 
 # Build a formative assessment that shows what learners can do right now

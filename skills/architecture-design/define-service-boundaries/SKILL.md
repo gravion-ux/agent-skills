@@ -1,9 +1,11 @@
 ---
 name: define-service-boundaries
 description: Define service boundaries around business capabilities, data ownership, and change cadence. Use when the user needs to split a system into cohesive, independently owned services.
-domain: architecture-design
-tags: [service-boundaries, domain-ownership, interfaces]
-triggers: ["define service boundaries", "split a system into services", "bounded context service design"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: service-boundaries, domain-ownership, interfaces
+  triggers: define service boundaries; split a system into services; bounded context service design
 ---
 
 # Define service boundaries around business capabilities, data ownership, and change cadence

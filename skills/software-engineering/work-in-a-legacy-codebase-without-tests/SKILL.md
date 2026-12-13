@@ -1,9 +1,11 @@
 ---
 name: work-in-a-legacy-codebase-without-tests
 description: Work safely in untested legacy code by capturing current behavior before changing it. Use when the user needs a change in legacy code that lacks reliable automated tests.
-domain: software-engineering
-tags: [legacy-code, characterization, regression]
-triggers: ["work in legacy code without tests", "change untested legacy module", "capture behavior before refactor"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: legacy-code, characterization, regression
+  triggers: work in legacy code without tests; change untested legacy module; capture behavior before refactor
 ---
 
 # Work safely in untested legacy code by capturing current behavior before changing it

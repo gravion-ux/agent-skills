@@ -1,9 +1,11 @@
 ---
 name: manage-a-content-backlog
 description: Triage a content backlog into priorities with owners and next actions. Use when the user has an unorganised list of content ideas to work through.
-domain: content-creation
-tags: [backlog, prioritisation, triage]
-triggers: ["manage a content backlog", "triage my content ideas", "prioritise my blog backlog"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: backlog, prioritisation, triage
+  triggers: manage a content backlog; triage my content ideas; prioritise my blog backlog
 ---
 
 # Triage a content backlog into priorities with owners and next actions

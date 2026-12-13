@@ -1,9 +1,11 @@
 ---
 name: write-an-executable-design-note
 description: Write an executable design note that links assumptions to code, checks, and a verifiable rollout plan. Use when the user wants a technical design captured in an implementation-ready repository artefact.
-domain: software-engineering
-tags: [design-note, implementation-planning, verification]
-triggers: ["write executable design note", "capture implementation ready design", "link design to code checks"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: design-note, implementation-planning, verification
+  triggers: write executable design note; capture implementation ready design; link design to code checks
 ---
 
 # Write an executable design note that links assumptions to code, checks, and a verifiable rollout plan

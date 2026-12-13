@@ -1,9 +1,11 @@
 ---
 name: router-legal-compliance
 description: Route work in the Legal and compliance domain to the right leaf skill. Use when a task clearly belongs to legal-compliance.
-domain: legal-compliance
-tags: [router, routing, legal-compliance]
-triggers: ["route a legal-compliance task", "which legal-compliance skill should I use"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: router, routing, legal-compliance
+  triggers: route a legal-compliance task; which legal-compliance skill should I use
 ---
 
 # Legal and compliance router

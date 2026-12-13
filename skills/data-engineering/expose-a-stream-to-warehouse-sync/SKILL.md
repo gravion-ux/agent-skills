@@ -1,9 +1,11 @@
 ---
 name: expose-a-stream-to-warehouse-sync
 description: Stream source events into a warehouse table with ordering, deduplication and lag monitoring. Use when the user wants events from a broker or api landed continuously in the warehouse.
-domain: data-engineering
-tags: [streaming-ingest, change-data-capture, warehouse-sync]
-triggers: ["stream to warehouse sync", "land kafka events in warehouse", "continuous ingest from source"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: streaming-ingest, change-data-capture, warehouse-sync
+  triggers: stream to warehouse sync; land kafka events in warehouse; continuous ingest from source
 ---
 
 # Stream source events into a warehouse table with ordering, deduplication and lag monitoring

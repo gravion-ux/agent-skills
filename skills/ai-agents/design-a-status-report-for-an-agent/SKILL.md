@@ -1,9 +1,11 @@
 ---
 name: design-a-status-report-for-an-agent
 description: Design a status report that summarizes an agent's objective, state, actions, blockers, and next step. Use when the user needs a concise operational report for an active or completed agent run.
-domain: ai-agents
-tags: [status-reports, operations, observability]
-triggers: ["agent status report", "summarize an agent run status", "report agent progress and blockers"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: status-reports, operations, observability
+  triggers: agent status report; summarize an agent run status; report agent progress and blockers
 ---
 
 # Design a status report that summarizes an agent's objective, state, actions, blockers, and next step

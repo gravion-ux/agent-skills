@@ -1,9 +1,11 @@
 ---
 name: serve-a-feature-set-to-a-model
 description: Serve a versioned feature set to a model with consistent values, latency limits and a null policy. Use when the user wants training and serving to read the same feature definitions.
-domain: data-engineering
-tags: [feature-store, model-serving, mlops]
-triggers: ["feature set for model", "serve features to a model", "feature store serving"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: feature-store, model-serving, mlops
+  triggers: feature set for model; serve features to a model; feature store serving
 ---
 
 # Serve a versioned feature set to a model with consistent values, latency limits and a null policy

@@ -1,9 +1,11 @@
 ---
 name: router-communication
 description: Route work in the Communication domain to the right leaf skill. Use when a task clearly belongs to communication.
-domain: communication
-tags: [router, routing, communication]
-triggers: ["route a communication task", "which communication skill should I use"]
+license: MIT
+metadata:
+  domain: communication
+  tags: router, routing, communication
+  triggers: route a communication task; which communication skill should I use
 ---
 
 # Communication router

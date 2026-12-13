@@ -1,9 +1,11 @@
 ---
 name: detect-a-silent-failure
 description: Detect a silent failure by checking expected side effects instead of relying on error counts. Use when the user needs to find a failure that logs no errors but loses work.
-domain: observability
-tags: [silent-failure, data-integrity, reconciliation]
-triggers: ["detect a silent failure", "check for missing side effects", "catch failures with no errors"]
+license: MIT
+metadata:
+  domain: observability
+  tags: silent-failure, data-integrity, reconciliation
+  triggers: detect a silent failure; check for missing side effects; catch failures with no errors
 ---
 
 # Detect a silent failure by checking expected side effects instead of relying on error counts

@@ -1,9 +1,11 @@
 ---
 name: write-an-architecture-decision-record
 description: Record an architecture decision with context, options, consequences, and explicit assumptions. Use when the user needs to document a consequential technical choice for future reviewers.
-domain: architecture-design
-tags: [decision-record, architecture-trade-offs, governance]
-triggers: ["architecture decision record", "write an adr", "record a technical decision"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: decision-record, architecture-trade-offs, governance
+  triggers: architecture decision record; write an adr; record a technical decision
 ---
 
 # Record an architecture decision with context, options, consequences, and explicit assumptions

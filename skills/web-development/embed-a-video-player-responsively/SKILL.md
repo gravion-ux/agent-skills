@@ -1,9 +1,11 @@
 ---
 name: embed-a-video-player-responsively
 description: Embed a responsive video player with stable dimensions, captions, and accessible controls. Use when the user wants a video to fit a webpage without overflow or layout shifts.
-domain: web-development
-tags: [video-embed, responsive-media, captioned-player]
-triggers: ["responsive embedded video player", "embed a responsive web video", "add a captioned responsive video iframe"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: video-embed, responsive-media, captioned-player
+  triggers: responsive embedded video player; embed a responsive web video; add a captioned responsive video iframe
 ---
 
 # Embed a responsive video player with stable dimensions, captions, and accessible controls

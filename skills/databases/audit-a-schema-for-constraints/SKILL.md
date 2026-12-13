@@ -1,9 +1,11 @@
 ---
 name: audit-a-schema-for-constraints
 description: Audit a database schema for missing keys, references, checks, and inconsistent defaults. Use when the user wants to find integrity gaps in an existing database schema.
-domain: databases
-tags: [schema-audit, constraints, data-integrity]
-triggers: ["audit schema for constraints", "review database constraints", "find missing integrity constraints"]
+license: MIT
+metadata:
+  domain: databases
+  tags: schema-audit, constraints, data-integrity
+  triggers: audit schema for constraints; review database constraints; find missing integrity constraints
 ---
 
 # Audit a database schema for missing keys, references, checks, and inconsistent defaults

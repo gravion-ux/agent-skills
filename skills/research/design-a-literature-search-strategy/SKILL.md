@@ -1,9 +1,11 @@
 ---
 name: design-a-literature-search-strategy
 description: Design a literature search strategy with databases, query terms, and inclusion criteria. Use when the user needs a reproducible search plan for finding relevant prior research.
-domain: research
-tags: [literature-search, databases, search-strategy]
-triggers: ["literature search strategy", "design a literature search"]
+license: MIT
+metadata:
+  domain: research
+  tags: literature-search, databases, search-strategy
+  triggers: literature search strategy; design a literature search
 ---
 
 # Design a literature search strategy with databases, query terms, and inclusion criteria

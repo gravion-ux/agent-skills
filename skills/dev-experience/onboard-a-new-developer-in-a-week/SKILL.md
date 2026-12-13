@@ -1,9 +1,11 @@
 ---
 name: onboard-a-new-developer-in-a-week
 description: Plan a one-week developer onboarding path that reaches a verified contribution without hidden setup steps. Use when the user wants a new developer to contribute meaningfully within one week.
-domain: dev-experience
-tags: [developer-onboarding, first-week, ramp-up]
-triggers: ["onboard a new developer in a week", "plan a first-week developer onboarding", "get a new engineer productive in seven days"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: developer-onboarding, first-week, ramp-up
+  triggers: onboard a new developer in a week; plan a first-week developer onboarding; get a new engineer productive in seven days
 ---
 
 # Plan a one-week developer onboarding path that reaches a verified contribution without hidden setup steps

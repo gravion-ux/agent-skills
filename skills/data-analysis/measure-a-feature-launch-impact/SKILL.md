@@ -1,9 +1,11 @@
 ---
 name: measure-a-feature-launch-impact
 description: Measure a feature launch impact with a defensible baseline, comparison, and rollout timeline. Use when the user needs to evaluate whether a released feature changed outcomes.
-domain: data-analysis
-tags: [feature-impact, launch-evaluation, experimentation]
-triggers: ["feature launch impact", "measure feature rollout effect", "evaluate launch performance"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: feature-impact, launch-evaluation, experimentation
+  triggers: feature launch impact; measure feature rollout effect; evaluate launch performance
 ---
 
 # Measure a feature launch impact with a defensible baseline, comparison, and rollout timeline

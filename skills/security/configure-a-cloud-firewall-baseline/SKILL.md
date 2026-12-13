@@ -1,9 +1,11 @@
 ---
 name: configure-a-cloud-firewall-baseline
 description: Set a cloud firewall baseline that blocks public access except to the ports the service needs. Use when the user wants a reviewed default deny firewall rule set for a cloud network.
-domain: security
-tags: [firewall, network, baseline]
-triggers: ["cloud firewall baseline rules", "set a default deny cloud firewall", "configure a cloud ingress baseline"]
+license: MIT
+metadata:
+  domain: security
+  tags: firewall, network, baseline
+  triggers: cloud firewall baseline rules; set a default deny cloud firewall; configure a cloud ingress baseline
 ---
 
 # Set a cloud firewall baseline that blocks public access except to the ports the service needs

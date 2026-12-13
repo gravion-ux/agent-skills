@@ -1,9 +1,11 @@
 ---
 name: choose-the-right-chart-for-a-question
 description: Choose a chart form that matches the question, comparison, and expected audience. Use when the user needs to select an appropriate chart for an analytical message.
-domain: data-analysis
-tags: [chart-selection, data-visualization, chart-design]
-triggers: ["right chart for a question", "choose chart type", "select visualization for analysis"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: chart-selection, data-visualization, chart-design
+  triggers: right chart for a question; choose chart type; select visualization for analysis
 ---
 
 # Choose a chart form that matches the question, comparison, and expected audience

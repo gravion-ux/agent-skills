@@ -1,9 +1,11 @@
 ---
 name: sanity-check-an-aggregate-number
 description: Sanity-check an aggregate against components, bounds, and independent reasonableness tests. Use when the user needs to verify that a reported total makes sense.
-domain: data-analysis
-tags: [aggregate-checking, reasonableness-tests, metric-validation]
-triggers: ["sanity check aggregate number", "validate a total", "reasonableness check metric"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: aggregate-checking, reasonableness-tests, metric-validation
+  triggers: sanity check aggregate number; validate a total; reasonableness check metric
 ---
 
 # Sanity-check an aggregate against components, bounds, and independent reasonableness tests

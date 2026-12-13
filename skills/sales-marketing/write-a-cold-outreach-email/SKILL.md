@@ -1,9 +1,11 @@
 ---
 name: write-a-cold-outreach-email
 description: Write a cold outreach email that is short, specific and easy to reply to. Use when the user wants to contact someone they have no existing relationship with.
-domain: sales-marketing
-tags: [outreach, cold-email, copywriting]
-triggers: ["write a cold outreach email", "email a prospect I have never met", "first contact email to a stranger"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: outreach, cold-email, copywriting
+  triggers: write a cold outreach email; email a prospect I have never met; first contact email to a stranger
 ---
 
 # Write a cold outreach email that is short, specific and easy to reply to

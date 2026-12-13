@@ -1,9 +1,11 @@
 ---
 name: extract-a-shared-helper
 description: Extract a shared helper only where it removes verified duplication and clarifies ownership. Use when the user wants repeated code replaced by one reusable helper.
-domain: software-engineering
-tags: [shared-helper, duplication, interface-design]
-triggers: ["extract shared helper", "consolidate repeated helper logic", "share utility across modules"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: shared-helper, duplication, interface-design
+  triggers: extract shared helper; consolidate repeated helper logic; share utility across modules
 ---
 
 # Extract a shared helper only where it removes verified duplication and clarifies ownership

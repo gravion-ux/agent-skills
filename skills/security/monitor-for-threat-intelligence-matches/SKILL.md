@@ -1,9 +1,11 @@
 ---
 name: monitor-for-threat-intelligence-matches
 description: Watch threat intelligence feeds and confirm each match against the actual estate. Use when the user wants new threat data checked against the systems they run.
-domain: security
-tags: [threat-intel, indicators, monitoring]
-triggers: ["monitor for threat intelligence matches", "match threat indicators against your estate", "watch a threat feed for real hits"]
+license: MIT
+metadata:
+  domain: security
+  tags: threat-intel, indicators, monitoring
+  triggers: monitor for threat intelligence matches; match threat indicators against your estate; watch a threat feed for real hits
 ---
 
 # Watch threat intelligence feeds and confirm each match against the actual estate

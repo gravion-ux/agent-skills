@@ -1,9 +1,11 @@
 ---
 name: track-a-request-across-services
 description: Track one request across service boundaries with propagated identifiers and shared timestamps. Use when the user needs to follow a specific request through downstream services.
-domain: observability
-tags: [request-tracking, correlation-id, distributed-tracing]
-triggers: ["track a request across services", "follow one request through services", "propagate a request identifier"]
+license: MIT
+metadata:
+  domain: observability
+  tags: request-tracking, correlation-id, distributed-tracing
+  triggers: track a request across services; follow one request through services; propagate a request identifier
 ---
 
 # Track one request across service boundaries with propagated identifiers and shared timestamps

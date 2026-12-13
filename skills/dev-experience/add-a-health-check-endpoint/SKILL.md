@@ -1,9 +1,11 @@
 ---
 name: add-a-health-check-endpoint
 description: Add a health-check endpoint that reports service readiness without exposing sensitive internals. Use when the user needs a lightweight readiness signal for a locally run or deployed service.
-domain: dev-experience
-tags: [health-check, service-readiness, observability]
-triggers: ["add a health check endpoint", "create a service readiness probe", "implement liveness and readiness endpoints"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: health-check, service-readiness, observability
+  triggers: add a health check endpoint; create a service readiness probe; implement liveness and readiness endpoints
 ---
 
 # Add a health-check endpoint that reports service readiness without exposing sensitive internals

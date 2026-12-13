@@ -1,9 +1,11 @@
 ---
 name: gate-a-deployment-on-quality-checks
 description: Block a deployment until automated tests, scans, and policy checks pass on the release artifact. Use when the user wants a ci pipeline to prevent low-quality builds from reaching production.
-domain: devops-cloud
-tags: [ci-gate, quality-check, pipeline, deployment]
-triggers: ["deployment quality gate", "gate a deploy on checks", "ci quality gate for release"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: ci-gate, quality-check, pipeline, deployment
+  triggers: deployment quality gate; gate a deploy on checks; ci quality gate for release
 ---
 
 # Block a deployment until automated tests, scans, and policy checks pass on the release artifact

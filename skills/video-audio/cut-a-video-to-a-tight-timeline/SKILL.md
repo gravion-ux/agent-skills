@@ -1,9 +1,11 @@
 ---
 name: cut-a-video-to-a-tight-timeline
 description: Cut a video to a tight timeline by removing pauses, repeats and every frame that carries no meaning. Use when the user wants a long recording trimmed to its essential moments.
-domain: video-audio
-tags: [editing, trimming, pace]
-triggers: ["cut a video to a tight timeline", "trim the dead air out of a recording", "remove pauses from a video edit"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: editing, trimming, pace
+  triggers: cut a video to a tight timeline; trim the dead air out of a recording; remove pauses from a video edit
 ---
 
 # Cut a video to a tight timeline by removing pauses, repeats and every frame that carries no meaning

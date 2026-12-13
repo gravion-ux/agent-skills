@@ -1,9 +1,11 @@
 ---
 name: plan-a-budget-travel-route
 description: Plan a low-cost route that trades a little travel time for a much lower total spend. Use when the user wants to travel on a tight budget over a longer route.
-domain: travel-lifestyle
-tags: [budget, route, transport]
-triggers: ["plan a budget travel route", "cheapest way to get there overland", "low cost multi city travel plan"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: budget, route, transport
+  triggers: plan a budget travel route; cheapest way to get there overland; low cost multi city travel plan
 ---
 
 # Plan a low-cost route that trades a little travel time for a much lower total spend

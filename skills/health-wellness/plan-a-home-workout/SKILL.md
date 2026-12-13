@@ -1,9 +1,11 @@
 ---
 name: plan-a-home-workout
 description: Plan a home workout around the space, the equipment and the time actually available. Use when the user wants a workout routine they can do at home.
-domain: health-wellness
-tags: [home-workout, equipment, planning]
-triggers: ["plan a home workout", "routine I can do in my living room", "no gym workout plan at home"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: home-workout, equipment, planning
+  triggers: plan a home workout; routine I can do in my living room; no gym workout plan at home
 ---
 
 # Plan a home workout around the space, the equipment and the time actually available

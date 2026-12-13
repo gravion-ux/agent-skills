@@ -1,9 +1,11 @@
 ---
 name: router-travel-lifestyle
 description: Route work in the Travel and lifestyle planning domain to the right leaf skill. Use when a task clearly belongs to travel-lifestyle.
-domain: travel-lifestyle
-tags: [router, routing, travel-lifestyle]
-triggers: ["route a travel-lifestyle task", "which travel-lifestyle skill should I use"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: router, routing, travel-lifestyle
+  triggers: route a travel-lifestyle task; which travel-lifestyle skill should I use
 ---
 
 # Travel and lifestyle planning router

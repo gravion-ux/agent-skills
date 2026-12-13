@@ -1,9 +1,11 @@
 ---
 name: pack-a-carry-on-bag
 description: Pack a carry-on bag that fits the airline limits without leaving anything essential behind. Use when the user wants to pack for a trip using only cabin baggage.
-domain: travel-lifestyle
-tags: [packing, luggage, cabin]
-triggers: ["pack a carry on bag", "fit everything in cabin luggage only", "carry on packing list and limits"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: packing, luggage, cabin
+  triggers: pack a carry on bag; fit everything in cabin luggage only; carry on packing list and limits
 ---
 
 # Pack a carry-on bag that fits the airline limits without leaving anything essential behind

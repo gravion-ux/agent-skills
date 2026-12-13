@@ -1,9 +1,11 @@
 ---
 name: find-the-bottleneck-in-a-process
 description: Find the process bottleneck by comparing queue time, capacity, and downstream impact. Use when the user needs to identify the constraint that limits a process.
-domain: business-ops
-tags: [bottleneck, capacity, process-efficiency]
-triggers: ["find process bottleneck", "locate the process constraint", "reduce process queue time"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: bottleneck, capacity, process-efficiency
+  triggers: find process bottleneck; locate the process constraint; reduce process queue time
 ---
 
 # Find the process bottleneck by comparing queue time, capacity, and downstream impact

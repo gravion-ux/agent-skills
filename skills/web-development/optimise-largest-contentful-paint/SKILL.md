@@ -1,9 +1,11 @@
 ---
 name: optimise-largest-contentful-paint
 description: Improve largest contentful paint by measuring the real bottleneck and changing the critical render path. Use when the user wants a web page's largest visible content to render faster.
-domain: web-development
-tags: [lcp, render-performance, web-performance]
-triggers: ["largest contentful paint optimization", "improve the lcp element on a web page", "speed up a page's largest contentful paint"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: lcp, render-performance, web-performance
+  triggers: largest contentful paint optimization; improve the lcp element on a web page; speed up a page's largest contentful paint
 ---
 
 # Improve largest contentful paint by measuring the real bottleneck and changing the critical render path

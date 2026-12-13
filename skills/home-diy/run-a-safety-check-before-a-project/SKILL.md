@@ -1,9 +1,11 @@
 ---
 name: run-a-safety-check-before-a-project
 description: Run a safety check before starting a project so the hazards are identified in advance. Use when the user is about to begin a home project and wants to check it is safe to proceed.
-domain: home-diy
-tags: [safety, checklist, preparation]
-triggers: ["safety check before a project", "check a diy job is safe to start", "pre job home safety checklist"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: safety, checklist, preparation
+  triggers: safety check before a project; check a diy job is safe to start; pre job home safety checklist
 ---
 
 # Run a safety check before starting a project so the hazards are identified in advance

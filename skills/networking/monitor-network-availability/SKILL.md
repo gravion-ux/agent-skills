@@ -1,9 +1,11 @@
 ---
 name: monitor-network-availability
 description: Monitor network availability with scheduled probes and actionable failure thresholds. Use when the user needs recurring evidence that a network path or service stays reachable.
-domain: networking
-tags: [monitoring, availability, probes, alerting]
-triggers: ["monitor network availability", "set up network uptime monitoring", "alert me when this network path goes down"]
+license: MIT
+metadata:
+  domain: networking
+  tags: monitoring, availability, probes, alerting
+  triggers: monitor network availability; set up network uptime monitoring; alert me when this network path goes down
 ---
 
 # Monitor network availability with scheduled probes and actionable failure thresholds

@@ -1,9 +1,11 @@
 ---
 name: write-a-message-for-a-time-zone-gap
 description: Write a message that works for a recipient in a different time zone without being vague. Use when the user needs to send something to someone they cannot reach synchronously.
-domain: communication
-tags: [async, time-zone, email]
-triggers: ["write a message for a time zone gap", "email a colleague in another timezone", "async update for someone asleep"]
+license: MIT
+metadata:
+  domain: communication
+  tags: async, time-zone, email
+  triggers: write a message for a time zone gap; email a colleague in another timezone; async update for someone asleep
 ---
 
 # Write a message that works for a recipient in a different time zone without being vague

@@ -1,9 +1,11 @@
 ---
 name: version-a-dataset
 description: Version a dataset with immutable snapshots so consumers can pin and reproduce a past result. Use when the user wants each dataset release to be identifiable and reproducible.
-domain: data-engineering
-tags: [data-versioning, snapshotting, reproducibility]
-triggers: ["version a dataset", "immutable dataset snapshot", "pin dataset release version"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: data-versioning, snapshotting, reproducibility
+  triggers: version a dataset; immutable dataset snapshot; pin dataset release version
 ---
 
 # Version a dataset with immutable snapshots so consumers can pin and reproduce a past result

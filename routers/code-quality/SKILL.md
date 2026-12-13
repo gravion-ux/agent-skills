@@ -1,9 +1,11 @@
 ---
 name: router-code-quality
 description: Route work in the Code quality domain to the right leaf skill. Use when a task clearly belongs to code-quality.
-domain: code-quality
-tags: [router, routing, code-quality]
-triggers: ["route a code-quality task", "which code-quality skill should I use"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: router, routing, code-quality
+  triggers: route a code-quality task; which code-quality skill should I use
 ---
 
 # Code quality router

@@ -1,9 +1,11 @@
 ---
 name: fix-an-off-by-one-error
 description: Fix an off-by-one boundary defect with a regression test for both adjacent valid values. Use when the user wants an inclusive or exclusive range boundary corrected.
-domain: software-engineering
-tags: [off-by-one, boundary, regression]
-triggers: ["fix off by one error", "correct range boundary bug", "repair inclusive exclusive limit"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: off-by-one, boundary, regression
+  triggers: fix off by one error; correct range boundary bug; repair inclusive exclusive limit
 ---
 
 # Fix an off-by-one boundary defect with a regression test for both adjacent valid values

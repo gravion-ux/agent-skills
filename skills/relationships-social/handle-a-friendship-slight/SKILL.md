@@ -1,9 +1,11 @@
 ---
 name: handle-a-friendship-slight
 description: Handle a small hurt in a friendship by naming it once and checking what it meant. Use when the user feels let down or overlooked by a friend and is deciding whether to raise it.
-domain: relationships-social
-tags: [friendship, conflict, repair]
-triggers: ["handle a friendship slight", "my friend let me down how do I raise it", "resolve a small betrayal between friends"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: friendship, conflict, repair
+  triggers: handle a friendship slight; my friend let me down how do I raise it; resolve a small betrayal between friends
 ---
 
 # Handle a small hurt in a friendship by naming it once and checking what it meant

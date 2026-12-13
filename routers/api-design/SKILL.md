@@ -1,9 +1,11 @@
 ---
 name: router-api-design
 description: Route work in the API design domain to the right leaf skill. Use when a task clearly belongs to api-design.
-domain: api-design
-tags: [router, routing, api-design]
-triggers: ["route a api-design task", "which api-design skill should I use"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: router, routing, api-design
+  triggers: route a api-design task; which api-design skill should I use
 ---
 
 # API design router

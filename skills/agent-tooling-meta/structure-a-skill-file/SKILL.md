@@ -1,9 +1,11 @@
 ---
 name: structure-a-skill-file
 description: Structure a skill file so its sections appear in the fixed order the repository expects. Use when the user is writing or repairing the layout of a skill file.
-domain: agent-tooling-meta
-tags: [structure, format, authoring]
-triggers: ["structure a skill file", "correct section order for a skill", "skill file layout and headings"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: structure, format, authoring
+  triggers: structure a skill file; correct section order for a skill; skill file layout and headings
 ---
 
 # Structure a skill file so its sections appear in the fixed order the repository expects

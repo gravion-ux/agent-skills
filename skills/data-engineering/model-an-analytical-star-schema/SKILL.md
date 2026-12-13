@@ -1,9 +1,11 @@
 ---
 name: model-an-analytical-star-schema
 description: Design a star schema that separates facts and dimensions so analysts can query it without joins. Use when the user wants to model an analytics warehouse as facts and conformed dimensions.
-domain: data-engineering
-tags: [dimensional-modeling, star-schema, warehouse-design]
-triggers: ["analytical star schema", "model a star schema warehouse", "design facts and dimensions"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: dimensional-modeling, star-schema, warehouse-design
+  triggers: analytical star schema; model a star schema warehouse; design facts and dimensions
 ---
 
 # Design a star schema that separates facts and dimensions so analysts can query it without joins

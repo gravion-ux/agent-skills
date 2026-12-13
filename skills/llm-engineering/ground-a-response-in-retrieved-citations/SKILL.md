@@ -1,9 +1,11 @@
 ---
 name: ground-a-response-in-retrieved-citations
 description: Attach verified citations to each substantive claim and reject unsupported passages. Use when the user wants a model answer that links claims to source material.
-domain: llm-engineering
-tags: [citations, grounding, attribution]
-triggers: ["cite llm sources", "ground llm answer in citations", "add citations to an llm response"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: citations, grounding, attribution
+  triggers: cite llm sources; ground llm answer in citations; add citations to an llm response
 ---
 
 # Attach verified citations to each substantive claim and reject unsupported passages

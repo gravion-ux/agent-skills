@@ -1,9 +1,11 @@
 ---
 name: write-a-visual-brief-for-a-designer
 description: Write a visual brief that gives a designer a clear deliverable, constraints, and acceptance criteria. Use when the user needs to hand a still-visual project to another designer or studio.
-domain: image-visual
-tags: [design-brief, creative-brief, visual-direction]
-triggers: ["write a visual brief for a designer", "create a brief for visual design work", "hand off a visual project brief"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: design-brief, creative-brief, visual-direction
+  triggers: write a visual brief for a designer; create a brief for visual design work; hand off a visual project brief
 ---
 
 # Write a visual brief that gives a designer a clear deliverable, constraints, and acceptance criteria

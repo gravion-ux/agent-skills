@@ -1,9 +1,11 @@
 ---
 name: sharpen-a-knife
 description: Sharpen a kitchen knife on a whetstone and keep it cutting cleanly afterwards. Use when the user wants to sharpen a blunt kitchen knife properly.
-domain: cooking-food
-tags: [knife, sharpening, tools]
-triggers: ["sharpen a kitchen knife", "how to use a whetstone", "restore the edge on my chef knife"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: knife, sharpening, tools
+  triggers: sharpen a kitchen knife; how to use a whetstone; restore the edge on my chef knife
 ---
 
 # Sharpen a kitchen knife on a whetstone and keep it cutting cleanly afterwards

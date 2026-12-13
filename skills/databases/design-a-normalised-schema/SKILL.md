@@ -1,9 +1,11 @@
 ---
 name: design-a-normalised-schema
 description: Design a normalised schema that removes duplication while preserving required queries. Use when the user needs a relational schema with consistent entities and fewer anomalies.
-domain: databases
-tags: [normalization, schema-design, relational-modeling]
-triggers: ["design a normalised schema", "normalize database schema", "review table normalization"]
+license: MIT
+metadata:
+  domain: databases
+  tags: normalization, schema-design, relational-modeling
+  triggers: design a normalised schema; normalize database schema; review table normalization
 ---
 
 # Design a normalised schema that removes duplication while preserving required queries

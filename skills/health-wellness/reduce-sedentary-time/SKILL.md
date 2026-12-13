@@ -1,9 +1,11 @@
 ---
 name: reduce-sedentary-time
 description: Reduce sedentary time by replacing long stretches of sitting with small, frequent movements. Use when the user sits for long periods and wants to move more during the day.
-domain: health-wellness
-tags: [sedentary, movement, habit]
-triggers: ["reduce my sedentary time", "break up long sitting at a desk", "move more during the workday"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: sedentary, movement, habit
+  triggers: reduce my sedentary time; break up long sitting at a desk; move more during the workday
 ---
 
 # Reduce sedentary time by replacing long stretches of sitting with small, frequent movements

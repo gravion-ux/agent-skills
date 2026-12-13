@@ -1,9 +1,11 @@
 ---
 name: design-api-key-scopes
 description: Defines scoped API keys with least-privilege permissions and safe lifecycle controls. Use when the user needs to issue API keys that expose only intended capabilities.
-domain: api-design
-tags: [api-keys, scopes, access-control]
-triggers: ["api key scopes", "define api key permissions", "scope an api access key"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: api-keys, scopes, access-control
+  triggers: api key scopes; define api key permissions; scope an api access key
 ---
 
 # Defines scoped API keys with least-privilege permissions and safe lifecycle controls

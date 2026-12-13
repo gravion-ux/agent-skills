@@ -1,9 +1,11 @@
 ---
 name: document-a-business-process
 description: Document a business process with owners, inputs, steps, exceptions, and success measures. Use when the user needs a repeatable record of how a business process runs.
-domain: business-ops
-tags: [process-documentation, ownership, service-levels]
-triggers: ["document business process", "write business process procedure", "business process owners and steps"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: process-documentation, ownership, service-levels
+  triggers: document business process; write business process procedure; business process owners and steps
 ---
 
 # Document a business process with owners, inputs, steps, exceptions, and success measures

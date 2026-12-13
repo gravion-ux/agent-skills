@@ -1,9 +1,11 @@
 ---
 name: write-a-professional-follow-up
 description: Write a follow-up that recaps the decisions and lists the actions with their owners. Use when the user wants to confirm what was agreed after a meeting or a call.
-domain: communication
-tags: [follow-up, recap, email]
-triggers: ["write a professional follow up", "email recap after our meeting", "confirm the actions we agreed"]
+license: MIT
+metadata:
+  domain: communication
+  tags: follow-up, recap, email
+  triggers: write a professional follow up; email recap after our meeting; confirm the actions we agreed
 ---
 
 # Write a follow-up that recaps the decisions and lists the actions with their owners

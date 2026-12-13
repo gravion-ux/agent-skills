@@ -1,9 +1,11 @@
 ---
 name: interpret-a-tree-based-model
 description: Explain tree-based decisions, feature influence, and representative prediction paths. Use when the user needs to explain a tree model's splits and predictions.
-domain: ml-model-training
-tags: [tree-models, model-interpretability, feature-importance]
-triggers: ["interpret tree based model", "explain tree model predictions", "inspect decision tree splits"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: tree-models, model-interpretability, feature-importance
+  triggers: interpret tree based model; explain tree model predictions; inspect decision tree splits
 ---
 
 # Explain tree-based decisions, feature influence, and representative prediction paths

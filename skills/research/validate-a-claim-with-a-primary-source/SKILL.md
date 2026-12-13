@@ -1,9 +1,11 @@
 ---
 name: validate-a-claim-with-a-primary-source
 description: Validate a claim with a primary source and preserve the evidence trail. Use when the user needs to verify a factual claim against original evidence.
-domain: research
-tags: [claim-validation, primary-sources, fact-checking]
-triggers: ["primary-source validation", "validate a claim with a primary source"]
+license: MIT
+metadata:
+  domain: research
+  tags: claim-validation, primary-sources, fact-checking
+  triggers: primary-source validation; validate a claim with a primary source
 ---
 
 # Validate a claim with a primary source and preserve the evidence trail

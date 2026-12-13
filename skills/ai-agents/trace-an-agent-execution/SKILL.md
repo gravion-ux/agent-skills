@@ -1,9 +1,11 @@
 ---
 name: trace-an-agent-execution
 description: Trace an agent execution with the prompts, tool calls, state changes and timing needed to reproduce it. Use when the user wants a detailed record of what an AI agent actually did during a run.
-domain: ai-agents
-tags: [tracing, observability, audit-log]
-triggers: ["trace an agent execution", "log what an AI agent did", "agent run audit trail"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: tracing, observability, audit-log
+  triggers: trace an agent execution; log what an AI agent did; agent run audit trail
 ---
 
 # Trace an agent execution with the prompts, tool calls, state changes and timing needed to reproduce it

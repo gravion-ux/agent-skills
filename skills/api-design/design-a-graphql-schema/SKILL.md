@@ -1,9 +1,11 @@
 ---
 name: design-a-graphql-schema
 description: Designs a GraphQL type system with queries, mutations, connections, and safe errors. Use when the user needs a GraphQL schema that exposes a coherent domain model.
-domain: api-design
-tags: [graphql, schema-design, type-system]
-triggers: ["graphql schema design", "design graphql connections", "model graphql mutations"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: graphql, schema-design, type-system
+  triggers: graphql schema design; design graphql connections; model graphql mutations
 ---
 
 # Designs a GraphQL type system with queries, mutations, connections, and safe errors

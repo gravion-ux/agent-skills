@@ -1,9 +1,11 @@
 ---
 name: set-up-a-canary-environment-for-testing
 description: Provision an isolated canary environment that mirrors production configuration for pre-release testing. Use when the user wants a temporary cloud environment for validating a release before production.
-domain: devops-cloud
-tags: [canary-environment, testing, isolation, teardown]
-triggers: ["set up a canary environment", "create an isolated canary test environment", "mirror production config for canary"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: canary-environment, testing, isolation, teardown
+  triggers: set up a canary environment; create an isolated canary test environment; mirror production config for canary
 ---
 
 # Provision an isolated canary environment that mirrors production configuration for pre-release testing

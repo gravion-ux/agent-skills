@@ -1,9 +1,11 @@
 ---
 name: book-accommodation-that-fits
 description: Book accommodation that fits the trip's budget, location needs and real sleeping requirements. Use when the user wants to choose and book a place to stay.
-domain: travel-lifestyle
-tags: [accommodation, booking, hotels]
-triggers: ["book accommodation that fits", "choose a hotel for my trip", "pick the right place to stay for my dates"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: accommodation, booking, hotels
+  triggers: book accommodation that fits; choose a hotel for my trip; pick the right place to stay for my dates
 ---
 
 # Book accommodation that fits the trip's budget, location needs and real sleeping requirements

@@ -1,9 +1,11 @@
 ---
 name: write-performance-feedback
 description: Write performance feedback that names the behaviour, the impact and the next step. Use when the user needs to give written feedback on someone's work.
-domain: hr-recruiting
-tags: [feedback, performance, writing]
-triggers: ["write performance feedback", "give written feedback on someone's work", "review notes for a team member"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: feedback, performance, writing
+  triggers: write performance feedback; give written feedback on someone's work; review notes for a team member
 ---
 
 # Write performance feedback that names the behaviour, the impact and the next step

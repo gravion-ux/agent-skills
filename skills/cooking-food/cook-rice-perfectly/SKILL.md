@@ -1,9 +1,11 @@
 ---
 name: cook-rice-perfectly
 description: Cook rice evenly with the right water ratio, a covered pot and a resting period. Use when the user wants reliably fluffy rice rather than mushy or scorched rice.
-domain: cooking-food
-tags: [rice, technique, staple]
-triggers: ["cook rice perfectly", "why is my rice mushy", "fluffy rice water ratio and method"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: rice, technique, staple
+  triggers: cook rice perfectly; why is my rice mushy; fluffy rice water ratio and method
 ---
 
 # Cook rice evenly with the right water ratio, a covered pot and a resting period

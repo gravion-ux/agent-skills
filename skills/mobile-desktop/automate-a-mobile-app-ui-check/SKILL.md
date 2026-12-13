@@ -1,9 +1,11 @@
 ---
 name: automate-a-mobile-app-ui-check
 description: Automate a repeatable mobile UI check with stable selectors, screenshots, and failure logs. Use when the user wants an agent to run a repeatable mobile app UI check.
-domain: mobile-desktop
-tags: [ui-automation, mobile-testing, agents]
-triggers: ["automate a mobile app UI check", "run an automated mobile UI check", "agent check on a mobile app"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: ui-automation, mobile-testing, agents
+  triggers: automate a mobile app UI check; run an automated mobile UI check; agent check on a mobile app
 ---
 
 # Automate a repeatable mobile UI check with stable selectors, screenshots, and failure logs

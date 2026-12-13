@@ -1,9 +1,11 @@
 ---
 name: design-a-form-that-converts
 description: Design a form that reduces friction while capturing only data needed for its purpose. Use when the user wants a form design that improves completion without deceptive pressure.
-domain: design-ux
-tags: [form-design, conversion, consent, validation]
-triggers: ["converting form design", "design a form that converts", "improve a signup form"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: form-design, conversion, consent, validation
+  triggers: converting form design; design a form that converts; improve a signup form
 ---
 
 # Design a form that reduces friction while capturing only data needed for its purpose

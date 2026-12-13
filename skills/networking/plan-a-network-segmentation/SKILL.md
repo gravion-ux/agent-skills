@@ -1,9 +1,11 @@
 ---
 name: plan-a-network-segmentation
 description: Design network segments with trust boundaries, access paths, and enforced controls. Use when the user needs to divide a flat network into controlled zones for different trust levels.
-domain: networking
-tags: [segmentation, trust-boundaries, firewall, architecture]
-triggers: ["plan a network segmentation", "design network zones and trust boundaries", "segment this flat network"]
+license: MIT
+metadata:
+  domain: networking
+  tags: segmentation, trust-boundaries, firewall, architecture
+  triggers: plan a network segmentation; design network zones and trust boundaries; segment this flat network
 ---
 
 # Design network segments with trust boundaries, access paths, and enforced controls

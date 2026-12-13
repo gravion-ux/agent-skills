@@ -1,9 +1,11 @@
 ---
 name: migrate-a-legacy-website-to-a-modern-stack
 description: Migrate a legacy website to a modern stack while preserving routes, URLs, and search visibility. Use when the user wants a legacy site rebuilt on a current framework without losing traffic.
-domain: web-development
-tags: [migration, legacy-website, seo]
-triggers: ["migrate a legacy website", "rebuild an old site on a modern stack", "move a legacy site to a new framework"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: migration, legacy-website, seo
+  triggers: migrate a legacy website; rebuild an old site on a modern stack; move a legacy site to a new framework
 ---
 
 # Migrate a legacy website to a modern stack while preserving routes, URLs, and search visibility

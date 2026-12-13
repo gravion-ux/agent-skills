@@ -1,9 +1,11 @@
 ---
 name: configure-a-load-balancer
 description: Configure a load balancer with health checks, sensible timeouts and a known drain procedure. Use when the user needs to put a load balancer in front of a service or fleet.
-domain: devops-cloud
-tags: [load-balancer, health-check, networking]
-triggers: ["configure a load balancer", "set up a load balancer for a service", "load balancer health check"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: load-balancer, health-check, networking
+  triggers: configure a load balancer; set up a load balancer for a service; load balancer health check
 ---
 
 # Configure a load balancer with health checks, sensible timeouts and a known drain procedure

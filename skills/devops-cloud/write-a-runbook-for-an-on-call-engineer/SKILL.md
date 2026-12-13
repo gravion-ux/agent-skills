@@ -1,9 +1,11 @@
 ---
 name: write-a-runbook-for-an-on-call-engineer
 description: Write a runbook that lets an on-call engineer act without the original author. Use when the user needs an operational runbook for a service someone else will maintain.
-domain: devops-cloud
-tags: [runbook, on-call, operations]
-triggers: ["write an on call runbook", "runbook for an on call engineer", "operational runbook for a service"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: runbook, on-call, operations
+  triggers: write an on call runbook; runbook for an on call engineer; operational runbook for a service
 ---
 
 # Write a runbook that lets an on-call engineer act without the original author

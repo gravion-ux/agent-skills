@@ -1,9 +1,11 @@
 ---
 name: create-a-podcast-episode-plan
 description: Plan a podcast episode with a segment order, a time budget and a clear arc for the listener. Use when the user wants to outline an episode before recording it.
-domain: video-audio
-tags: [podcast, outline, planning]
-triggers: ["create a podcast episode plan", "outline a podcast episode", "plan the segments of an episode"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: podcast, outline, planning
+  triggers: create a podcast episode plan; outline a podcast episode; plan the segments of an episode
 ---
 
 # Plan a podcast episode with a segment order, a time budget and a clear arc for the listener

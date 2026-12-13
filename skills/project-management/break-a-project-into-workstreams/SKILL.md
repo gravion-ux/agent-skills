@@ -1,9 +1,11 @@
 ---
 name: break-a-project-into-workstreams
 description: Partition a project goal into coordinated workstreams with clear interfaces and deliverables. Use when the user needs to divide a cross-functional project into manageable workstreams.
-domain: project-management
-tags: [workstreams, decomposition, coordination]
-triggers: ["project workstreams", "break a project into workstreams", "plan cross-functional workstreams"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: workstreams, decomposition, coordination
+  triggers: project workstreams; break a project into workstreams; plan cross-functional workstreams
 ---
 
 # Partition a project goal into coordinated workstreams with clear interfaces and deliverables

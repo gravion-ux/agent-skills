@@ -1,9 +1,11 @@
 ---
 name: choose-a-type-scale
 description: Choose a type scale that supports hierarchy, readable body copy, and dense interfaces. Use when the user needs a consistent set of type sizes for a product interface.
-domain: design-ux
-tags: [type-scale, typography, readability, design-tokens]
-triggers: ["type scale for a ui", "choose a type scale", "set ui typography sizes"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: type-scale, typography, readability, design-tokens
+  triggers: type scale for a ui; choose a type scale; set ui typography sizes
 ---
 
 # Choose a type scale that supports hierarchy, readable body copy, and dense interfaces

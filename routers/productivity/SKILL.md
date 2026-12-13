@@ -1,9 +1,11 @@
 ---
 name: router-productivity
 description: Route work in the Personal productivity domain to the right leaf skill. Use when a task clearly belongs to productivity.
-domain: productivity
-tags: [router, routing, productivity]
-triggers: ["route a productivity task", "which productivity skill should I use"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: router, routing, productivity
+  triggers: route a productivity task; which productivity skill should I use
 ---
 
 # Personal productivity router

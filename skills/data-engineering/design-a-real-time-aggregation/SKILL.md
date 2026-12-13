@@ -1,9 +1,11 @@
 ---
 name: design-a-real-time-aggregation
 description: Design a real-time aggregation that keeps rolling windows current without overloading the source. Use when the user wants rolling counters updated continuously over event streams.
-domain: data-engineering
-tags: [real-time-analytics, stream-processing, aggregation]
-triggers: ["real time aggregation", "rolling window stream aggregate", "live counters from events"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: real-time-analytics, stream-processing, aggregation
+  triggers: real time aggregation; rolling window stream aggregate; live counters from events
 ---
 
 # Design a real-time aggregation that keeps rolling windows current without overloading the source

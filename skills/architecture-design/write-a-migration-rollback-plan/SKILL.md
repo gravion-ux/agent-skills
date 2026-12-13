@@ -1,9 +1,11 @@
 ---
 name: write-a-migration-rollback-plan
 description: Write a migration rollback plan with triggers, checkpoints, data handling, and decision ownership. Use when the user needs a safe retreat path for a production migration or launch.
-domain: architecture-design
-tags: [rollback-plan, migration-safety, recovery-procedure]
-triggers: ["migration rollback plan", "write a rollback procedure", "production migration retreat plan"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: rollback-plan, migration-safety, recovery-procedure
+  triggers: migration rollback plan; write a rollback procedure; production migration retreat plan
 ---
 
 # Write a migration rollback plan with triggers, checkpoints, data handling, and decision ownership

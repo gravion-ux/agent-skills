@@ -1,9 +1,11 @@
 ---
 name: write-a-case-study-for-a-blog
 description: Write a case study that shows the problem, the chosen approach and the measured result. Use when the user wants a blog case study about a real customer result.
-domain: content-creation
-tags: [case-study, customer-story, blog]
-triggers: ["write a case study for a blog", "customer case study blog post", "blog case study"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: case-study, customer-story, blog
+  triggers: write a case study for a blog; customer case study blog post; blog case study
 ---
 
 # Write a case study that shows the problem, the chosen approach and the measured result

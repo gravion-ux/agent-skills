@@ -1,9 +1,11 @@
 ---
 name: simplify-a-complex-condition
 description: Simplify a complex condition with equivalent logic, named predicates, and unchanged branch behavior. Use when the user wants a deeply nested or compound condition made easier to verify.
-domain: code-quality
-tags: [complexity, conditions, readability, code-quality]
-triggers: ["complex condition simplification", "simplify nested condition", "condition readability refactor"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: complexity, conditions, readability, code-quality
+  triggers: complex condition simplification; simplify nested condition; condition readability refactor
 ---
 
 # Simplify a complex condition with equivalent logic, named predicates, and unchanged branch behavior

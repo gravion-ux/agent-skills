@@ -1,9 +1,11 @@
 ---
 name: deprecate-a-public-function
 description: Retire a public function through a warning, migration path, and measurable removal plan. Use when the user wants to deprecate a widely used public function.
-domain: software-engineering
-tags: [deprecation, migration, public-api]
-triggers: ["deprecate a public function", "add a function migration warning"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: deprecation, migration, public-api
+  triggers: deprecate a public function; add a function migration warning
 ---
 
 # Retire a public function through a warning, migration path, and measurable removal plan

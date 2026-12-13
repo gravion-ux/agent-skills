@@ -1,9 +1,11 @@
 ---
 name: design-an-agent-router
 description: Design an agent router that classifies a request, selects one qualified handler and records the routing decision. Use when the user needs to route incoming requests to the right specialised agent.
-domain: ai-agents
-tags: [routing, classification, dispatch]
-triggers: ["agent router", "route requests to the right agent", "build a request triage agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: routing, classification, dispatch
+  triggers: agent router; route requests to the right agent; build a request triage agent
 ---
 
 # Design an agent router that classifies a request, selects one qualified handler and records the routing decision

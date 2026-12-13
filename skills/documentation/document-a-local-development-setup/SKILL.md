@@ -1,9 +1,11 @@
 ---
 name: document-a-local-development-setup
 description: Set up a reproducible local development environment with verified commands and checkpoints. Use when the user wants a local development setup that another contributor can reproduce.
-domain: documentation
-tags: [local-development, environment, reproducibility]
-triggers: ["local development setup", "document a local dev setup", "reproduce the dev environment"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: local-development, environment, reproducibility
+  triggers: local development setup; document a local dev setup; reproduce the dev environment
 ---
 
 # Set up a reproducible local development environment with verified commands and checkpoints

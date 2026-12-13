@@ -1,9 +1,11 @@
 ---
 name: plan-a-proof-of-concept
 description: Plan a proof of concept with a specific hypothesis, success threshold, scope boundary, and decision date. Use when the user needs to test a technical or product idea before committing to a full project.
-domain: project-management
-tags: [proof-of-concept, hypothesis, validation]
-triggers: ["plan a proof of concept", "design a proof of concept", "scope a technical validation proof"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: proof-of-concept, hypothesis, validation
+  triggers: plan a proof of concept; design a proof of concept; scope a technical validation proof
 ---
 
 # Plan a proof of concept with a specific hypothesis, success threshold, scope boundary, and decision date

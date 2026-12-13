@@ -1,9 +1,11 @@
 ---
 name: build-a-shadow-deployment-for-a-model
 description: Build a shadow deployment that scores candidate model traffic without affecting live responses. Use when the user wants to evaluate a new LLM safely against production-shaped traffic.
-domain: llm-engineering
-tags: [shadow-deployment, production, monitoring, safety]
-triggers: ["build model shadow deployment", "shadow llm traffic", "test model without serving it"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: shadow-deployment, production, monitoring, safety
+  triggers: build model shadow deployment; shadow llm traffic; test model without serving it
 ---
 
 # Build a shadow deployment that scores candidate model traffic without affecting live responses

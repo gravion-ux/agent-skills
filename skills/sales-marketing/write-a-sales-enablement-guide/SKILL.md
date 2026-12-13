@@ -1,9 +1,11 @@
 ---
 name: write-a-sales-enablement-guide
 description: Write a sales enablement guide that a new salesperson can use on their first call. Use when the user wants to prepare the material the sales team actually works from.
-domain: sales-marketing
-tags: [enablement, sales, guide]
-triggers: ["write a sales enablement guide", "material for new salespeople", "what our sales team needs to know"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: enablement, sales, guide
+  triggers: write a sales enablement guide; material for new salespeople; what our sales team needs to know
 ---
 
 # Write a sales enablement guide that a new salesperson can use on their first call

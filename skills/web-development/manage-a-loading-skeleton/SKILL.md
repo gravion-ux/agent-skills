@@ -1,9 +1,11 @@
 ---
 name: manage-a-loading-skeleton
 description: Manage a loading skeleton that mirrors the final layout and disappears when data arrives. Use when the user wants a loading placeholder for content that is fetched asynchronously.
-domain: web-development
-tags: [loading-state, skeleton, performance]
-triggers: ["loading skeleton placeholder", "show a skeleton while data loads", "manage loading placeholders"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: loading-state, skeleton, performance
+  triggers: loading skeleton placeholder; show a skeleton while data loads; manage loading placeholders
 ---
 
 # Manage a loading skeleton that mirrors the final layout and disappears when data arrives

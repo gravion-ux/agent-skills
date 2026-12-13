@@ -1,9 +1,11 @@
 ---
 name: make-a-script-safe-to-run-twice
 description: Make a script converge to the same safe state when it is run twice without deleting user data. Use when the user wants a maintenance script to be safe across accidental reruns.
-domain: software-engineering
-tags: [idempotent-scripts, automation, state-management]
-triggers: ["make a script safe to rerun", "make a maintenance script idempotent"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: idempotent-scripts, automation, state-management
+  triggers: make a script safe to rerun; make a maintenance script idempotent
 ---
 
 # Make a script converge to the same safe state when it is run twice without deleting user data

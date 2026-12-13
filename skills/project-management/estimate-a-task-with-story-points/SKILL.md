@@ -1,9 +1,11 @@
 ---
 name: estimate-a-task-with-story-points
 description: Estimate a task with story points by comparing scope, complexity, uncertainty, and team calibration. Use when the user needs a relative estimate for a backlog task before committing to it.
-domain: project-management
-tags: [story-points, relative-estimation, complexity]
-triggers: ["estimate a task with story points", "assign story points", "story point estimation"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: story-points, relative-estimation, complexity
+  triggers: estimate a task with story points; assign story points; story point estimation
 ---
 
 # Estimate a task with story points by comparing scope, complexity, uncertainty, and team calibration

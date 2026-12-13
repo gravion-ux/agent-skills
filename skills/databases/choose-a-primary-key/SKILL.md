@@ -1,9 +1,11 @@
 ---
 name: choose-a-primary-key
 description: Choose a primary key that stays stable, unique, compact, and practical for joins. Use when the user is selecting a primary key for a new or redesigned table.
-domain: databases
-tags: [primary-key, schema-design, data-modeling]
-triggers: ["choose a primary key", "database primary key selection", "design a table primary key"]
+license: MIT
+metadata:
+  domain: databases
+  tags: primary-key, schema-design, data-modeling
+  triggers: choose a primary key; database primary key selection; design a table primary key
 ---
 
 # Choose a primary key that stays stable, unique, compact, and practical for joins

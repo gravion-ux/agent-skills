@@ -1,9 +1,11 @@
 ---
 name: write-a-recommendation-for-a-colleague
 description: Write a recommendation that makes the colleague's case with evidence rather than adjectives. Use when the user has been asked to recommend someone for a role, a course or an award.
-domain: communication
-tags: [recommendation, reference, writing]
-triggers: ["write a recommendation for a colleague", "reference letter for a job application", "support a colleague for a role"]
+license: MIT
+metadata:
+  domain: communication
+  tags: recommendation, reference, writing
+  triggers: write a recommendation for a colleague; reference letter for a job application; support a colleague for a role
 ---
 
 # Write a recommendation that makes the colleague's case with evidence rather than adjectives

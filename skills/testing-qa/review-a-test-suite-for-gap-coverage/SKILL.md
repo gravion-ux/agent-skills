@@ -1,9 +1,11 @@
 ---
 name: review-a-test-suite-for-gap-coverage
 description: Review a test suite for gap coverage by comparing behaviour contracts against the existing tests. Use when the user wants a risk-ranked list of untested behaviour in an existing suite.
-domain: testing-qa
-tags: [test-review, coverage-analysis, gap-analysis]
-triggers: ["review a test suite for gap coverage", "find untested behaviour", "coverage gap analysis"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-review, coverage-analysis, gap-analysis
+  triggers: review a test suite for gap coverage; find untested behaviour; coverage gap analysis
 ---
 
 # Review a test suite for gap coverage by comparing behaviour contracts against the existing tests

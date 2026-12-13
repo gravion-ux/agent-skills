@@ -1,9 +1,11 @@
 ---
 name: manage-environments-with-infrastructure-pipelines
 description: Promote infrastructure changes across environments through one reviewed pipeline. Use when the user wants infrastructure changes promoted from development to production.
-domain: devops-cloud
-tags: [infrastructure-pipeline, environments, promotion]
-triggers: ["manage environments with pipelines", "promote infrastructure across environments", "environment pipeline"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: infrastructure-pipeline, environments, promotion
+  triggers: manage environments with pipelines; promote infrastructure across environments; environment pipeline
 ---
 
 # Promote infrastructure changes across environments through one reviewed pipeline

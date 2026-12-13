@@ -1,9 +1,11 @@
 ---
 name: build-a-funnel-analysis
 description: Build a funnel that measures stage-to-stage conversion, drop-off, and time to progress. Use when the user needs to understand conversion through an ordered process.
-domain: data-analysis
-tags: [funnel-analysis, conversion, dropoff]
-triggers: ["funnel analysis", "build conversion funnel", "measure stage drop off"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: funnel-analysis, conversion, dropoff
+  triggers: funnel analysis; build conversion funnel; measure stage drop off
 ---
 
 # Build a funnel that measures stage-to-stage conversion, drop-off, and time to progress

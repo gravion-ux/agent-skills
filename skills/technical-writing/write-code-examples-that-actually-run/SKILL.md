@@ -1,9 +1,11 @@
 ---
 name: write-code-examples-that-actually-run
 description: Write code examples that are verified by running them before they are published. Use when the user wants examples in a document that will not be wrong when copied.
-domain: technical-writing
-tags: [code-example, verification, accuracy]
-triggers: ["write code examples that actually run", "examples in my docs are broken", "verify every snippet before publishing"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: code-example, verification, accuracy
+  triggers: write code examples that actually run; examples in my docs are broken; verify every snippet before publishing
 ---
 
 # Write code examples that are verified by running them before they are published

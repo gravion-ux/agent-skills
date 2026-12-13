@@ -1,9 +1,11 @@
 ---
 name: study-with-worked-examples
 description: Study with worked examples by analysing fully solved problems first, then fading the support through completion problems until the learner solves unaided. Use when the user is learning a procedural skill — maths, programming, a language pattern — and keeps failing problems they have only read about.
-domain: learning-skills
-tags: [worked-examples, study-technique, scaffolding]
-triggers: ["study with worked examples", "learn from solved examples", "worked example study method"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: worked-examples, study-technique, scaffolding
+  triggers: study with worked examples; learn from solved examples; worked example study method
 ---
 
 # Study with worked examples by analysing fully solved problems first, then fading the support through completion problems until the learner solves unaided

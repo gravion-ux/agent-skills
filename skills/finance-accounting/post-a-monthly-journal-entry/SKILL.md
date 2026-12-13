@@ -1,9 +1,11 @@
 ---
 name: post-a-monthly-journal-entry
 description: Post a monthly journal entry with the supporting detail and the approval attached. Use when the user wants to post a recurring journal entry at the end of a month.
-domain: finance-accounting
-tags: [journal, posting, accrual]
-triggers: ["post a monthly journal entry", "month end journal for my accounts", "post recurring monthly accrual entry"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: journal, posting, accrual
+  triggers: post a monthly journal entry; month end journal for my accounts; post recurring monthly accrual entry
 ---
 
 # Post a monthly journal entry with the supporting detail and the approval attached

@@ -1,9 +1,11 @@
 ---
 name: speed-up-the-inner-development-loop
 description: Shorten the edit-to-feedback cycle by profiling and removing delays from the local build path. Use when the user experiences slow feedback while editing code in the repository.
-domain: dev-experience
-tags: [inner-loop, developer-feedback, performance]
-triggers: ["speed up the inner development loop", "make local feedback faster", "reduce edit to feedback time"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: inner-loop, developer-feedback, performance
+  triggers: speed up the inner development loop; make local feedback faster; reduce edit to feedback time
 ---
 
 # Shorten the edit-to-feedback cycle by profiling and removing delays from the local build path

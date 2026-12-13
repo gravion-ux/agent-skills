@@ -1,9 +1,11 @@
 ---
 name: design-a-retry-and-backoff-policy
 description: Design a bounded retry policy that distinguishes transient failures and respects the caller's deadline. Use when the user wants flaky dependency failures retried without amplifying load.
-domain: software-engineering
-tags: [retries, backoff, fault-tolerance]
-triggers: ["design retry backoff", "bound retries with jitter and deadline"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: retries, backoff, fault-tolerance
+  triggers: design retry backoff; bound retries with jitter and deadline
 ---
 
 # Design a bounded retry policy that distinguishes transient failures and respects the caller's deadline

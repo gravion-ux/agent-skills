@@ -1,9 +1,11 @@
 ---
 name: set-a-sales-quota-and-review-plan
 description: Set a sales quota with the review points that let it be corrected during the period. Use when the user needs to set a quota and the plan for reviewing it.
-domain: sales-marketing
-tags: [quota, targets, planning]
-triggers: ["set a sales quota and review plan", "how much should this rep sell", "quota allocation and checkpoint plan"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: quota, targets, planning
+  triggers: set a sales quota and review plan; how much should this rep sell; quota allocation and checkpoint plan
 ---
 
 # Set a sales quota with the review points that let it be corrected during the period

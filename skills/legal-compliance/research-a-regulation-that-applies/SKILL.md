@@ -1,9 +1,11 @@
 ---
 name: research-a-regulation-that-applies
 description: Research a regulation by working from the official source and recording each obligation. Use when the user needs to know whether a regulation applies to them and what it requires.
-domain: legal-compliance
-tags: [regulation, research, obligations]
-triggers: ["research a regulation that applies", "does this law affect our business", "find the official text of a compliance rule"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: regulation, research, obligations
+  triggers: research a regulation that applies; does this law affect our business; find the official text of a compliance rule
 ---
 
 # Research a regulation by working from the official source and recording each obligation

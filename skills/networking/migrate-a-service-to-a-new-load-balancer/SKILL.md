@@ -1,9 +1,11 @@
 ---
 name: migrate-a-service-to-a-new-load-balancer
 description: Move a service to a new load balancer with reversible traffic and health verification. Use when the user must migrate live traffic from one load balancer to a replacement.
-domain: networking
-tags: [load-balancer, migration, traffic-shift, availability]
-triggers: ["migrate a service to a new load balancer", "move traffic to a replacement load balancer", "cut over this service to the new balancer"]
+license: MIT
+metadata:
+  domain: networking
+  tags: load-balancer, migration, traffic-shift, availability
+  triggers: migrate a service to a new load balancer; move traffic to a replacement load balancer; cut over this service to the new balancer
 ---
 
 # Move a service to a new load balancer with reversible traffic and health verification

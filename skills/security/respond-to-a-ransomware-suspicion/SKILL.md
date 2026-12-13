@@ -1,9 +1,11 @@
 ---
 name: respond-to-a-ransomware-suspicion
 description: Contain a suspected ransomware event by isolating affected hosts and preserving evidence first. Use when the user suspects encryption activity or destructive malware on production systems.
-domain: security
-tags: [ransomware, incident, containment]
-triggers: ["respond to a ransomware suspicion", "contain suspected ransomware activity", "handle a suspected encryption attack"]
+license: MIT
+metadata:
+  domain: security
+  tags: ransomware, incident, containment
+  triggers: respond to a ransomware suspicion; contain suspected ransomware activity; handle a suspected encryption attack
 ---
 
 # Contain a suspected ransomware event by isolating affected hosts and preserving evidence first

@@ -1,9 +1,11 @@
 ---
 name: write-a-project-charter
 description: Write a project charter that authorizes the work and defines its boundaries, outcomes, owners, and measures. Use when the user needs agreement on a project's purpose, scope, authority, and success measures.
-domain: project-management
-tags: [project-charter, authorization, scope]
-triggers: ["write a project charter", "create a project charter", "project authorization charter"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: project-charter, authorization, scope
+  triggers: write a project charter; create a project charter; project authorization charter
 ---
 
 # Write a project charter that authorizes the work and defines its boundaries, outcomes, owners, and measures

@@ -1,9 +1,11 @@
 ---
 name: keep-skill-outputs-consistent
 description: Keep skill outputs consistent by defining one shape that every skill in a group returns. Use when the user wants several skills to produce results that can be handled the same way.
-domain: agent-tooling-meta
-tags: [consistency, contract, output]
-triggers: ["keep skill outputs consistent", "same output format from every skill", "standardise the shape of skill results"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: consistency, contract, output
+  triggers: keep skill outputs consistent; same output format from every skill; standardise the shape of skill results
 ---
 
 # Keep skill outputs consistent by defining one shape that every skill in a group returns

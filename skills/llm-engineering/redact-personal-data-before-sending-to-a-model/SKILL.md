@@ -1,9 +1,11 @@
 ---
 name: redact-personal-data-before-sending-to-a-model
 description: Redact personal data before model submission while preserving task-relevant signals and audit evidence. Use when the user wants to remove personal information from text sent to an external LLM.
-domain: llm-engineering
-tags: [pii, redaction, privacy, data-protection]
-triggers: ["redact personal data for llm", "remove pii before model call", "mask sensitive prompt data"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: pii, redaction, privacy, data-protection
+  triggers: redact personal data for llm; remove pii before model call; mask sensitive prompt data
 ---
 
 # Redact personal data before model submission while preserving task-relevant signals and audit evidence

@@ -1,9 +1,11 @@
 ---
 name: design-a-notification-pattern
 description: Design notifications that match urgency, deliver context, and avoid unnecessary interruption. Use when the user needs a consistent notification system for product events and user actions.
-domain: design-ux
-tags: [notifications, messaging, alert-design, user-preferences]
-triggers: ["notification pattern", "design a notification pattern", "create a product notification system"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: notifications, messaging, alert-design, user-preferences
+  triggers: notification pattern; design a notification pattern; create a product notification system
 ---
 
 # Design notifications that match urgency, deliver context, and avoid unnecessary interruption

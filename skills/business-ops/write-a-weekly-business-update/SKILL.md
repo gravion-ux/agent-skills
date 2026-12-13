@@ -1,9 +1,11 @@
 ---
 name: write-a-weekly-business-update
 description: Compile a weekly business update with progress, risks, decisions, and next priorities. Use when the user needs a concise status update for business stakeholders.
-domain: business-ops
-tags: [weekly-reporting, business-updates, stakeholder-comms]
-triggers: ["weekly business update", "write a weekly business update", "business update for stakeholders"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: weekly-reporting, business-updates, stakeholder-comms
+  triggers: weekly business update; write a weekly business update; business update for stakeholders
 ---
 
 # Compile a weekly business update with progress, risks, decisions, and next priorities

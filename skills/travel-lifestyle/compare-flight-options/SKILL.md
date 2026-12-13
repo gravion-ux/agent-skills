@@ -1,9 +1,11 @@
 ---
 name: compare-flight-options
 description: Compare flight options on total journey time and total cost rather than the headline fare. Use when the user wants to choose between several flight options.
-domain: travel-lifestyle
-tags: [flights, comparison, journey]
-triggers: ["compare flight options", "which flight is actually faster or cheaper", "layover versus direct flight comparison"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: flights, comparison, journey
+  triggers: compare flight options; which flight is actually faster or cheaper; layover versus direct flight comparison
 ---
 
 # Compare flight options on total journey time and total cost rather than the headline fare

@@ -1,9 +1,11 @@
 ---
 name: document-a-skill-for-another-agent
 description: Document a skill for another agent so it can be loaded and applied without asking a question. Use when the user wants a skill documented for consumption by a different agent.
-domain: agent-tooling-meta
-tags: [documentation, handoff, agents]
-triggers: ["document a skill for another agent", "write a skill spec an agent can follow", "handoff instructions for a skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: documentation, handoff, agents
+  triggers: document a skill for another agent; write a skill spec an agent can follow; handoff instructions for a skill
 ---
 
 # Document a skill for another agent so it can be loaded and applied without asking a question

@@ -1,9 +1,11 @@
 ---
 name: build-a-personal-checklist-template
 description: Create a reusable checklist template that turns a recurring job into a fixed sequence. Use when the user performs the same kind of job repeatedly and wants a reusable checklist.
-domain: productivity
-tags: [checklist, template, repeatability]
-triggers: ["personal checklist template", "make a reusable checklist", "checklist for a recurring job"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: checklist, template, repeatability
+  triggers: personal checklist template; make a reusable checklist; checklist for a recurring job
 ---
 
 # Create a reusable checklist template that turns a recurring job into a fixed sequence

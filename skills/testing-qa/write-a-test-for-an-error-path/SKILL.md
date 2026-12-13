@@ -1,9 +1,11 @@
 ---
 name: write-a-test-for-an-error-path
 description: Write a test for an error path that asserts the exact error type and user-facing message. Use when the user wants the failure branch of a function covered and verified.
-domain: testing-qa
-tags: [error-path, exception-testing, negative-test]
-triggers: ["test for an error path", "test the failure branch", "assert an error is raised"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: error-path, exception-testing, negative-test
+  triggers: test for an error path; test the failure branch; assert an error is raised
 ---
 
 # Write a test for an error path that asserts the exact error type and user-facing message

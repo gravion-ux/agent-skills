@@ -1,9 +1,11 @@
 ---
 name: compare-two-models-on-your-task
 description: Compare two models on representative tasks with matched prompts, metrics, cost, and latency. Use when the user wants evidence for choosing between two LLMs for a specific workload.
-domain: llm-engineering
-tags: [model-comparison, benchmarks, cost, latency]
-triggers: ["compare two models", "llm model bakeoff", "benchmark models on my task"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: model-comparison, benchmarks, cost, latency
+  triggers: compare two models; llm model bakeoff; benchmark models on my task
 ---
 
 # Compare two models on representative tasks with matched prompts, metrics, cost, and latency

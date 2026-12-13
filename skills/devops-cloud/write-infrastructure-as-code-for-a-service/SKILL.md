@@ -1,9 +1,11 @@
 ---
 name: write-infrastructure-as-code-for-a-service
 description: Describe a service's infrastructure as reviewable code instead of console clicks. Use when the user wants a service's cloud resources defined as code.
-domain: devops-cloud
-tags: [infrastructure-as-code, terraform, provisioning]
-triggers: ["write infrastructure as code", "define cloud resources in code", "infrastructure code for a service"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: infrastructure-as-code, terraform, provisioning
+  triggers: write infrastructure as code; define cloud resources in code; infrastructure code for a service
 ---
 
 # Describe a service's infrastructure as reviewable code instead of console clicks

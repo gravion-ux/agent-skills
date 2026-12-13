@@ -1,9 +1,11 @@
 ---
 name: review-a-supplier-contract-payment-terms
 description: Review a supplier contract's payment terms for cost, risk and admin burden. Use when the user wants to check the payment terms in a supplier contract before signing.
-domain: finance-accounting
-tags: [contracts, suppliers, payment-terms]
-triggers: ["review supplier payment terms", "check a contract's payment clauses", "early settlement discount worth taking"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: contracts, suppliers, payment-terms
+  triggers: review supplier payment terms; check a contract's payment clauses; early settlement discount worth taking
 ---
 
 # Review a supplier contract's payment terms for cost, risk and admin burden

@@ -1,9 +1,11 @@
 ---
 name: review-a-skill-for-quality
 description: Review a skill for quality by checking whether its steps actually decide anything. Use when the user wants a critical review of a skill before it is published.
-domain: agent-tooling-meta
-tags: [review, quality, audit]
-triggers: ["review a skill for quality", "critique this skill before publishing", "what is weak about this skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: review, quality, audit
+  triggers: review a skill for quality; critique this skill before publishing; what is weak about this skill
 ---
 
 # Review a skill for quality by checking whether its steps actually decide anything

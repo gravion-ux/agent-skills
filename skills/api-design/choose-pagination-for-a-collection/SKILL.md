@@ -1,9 +1,11 @@
 ---
 name: choose-pagination-for-a-collection
 description: Chooses cursor or offset pagination and defines its collection contract. Use when the user needs a collection endpoint to return stable, navigable results.
-domain: api-design
-tags: [pagination, collections, api-contracts]
-triggers: ["api collection pagination", "choose cursor pagination", "paginate a rest collection"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: pagination, collections, api-contracts
+  triggers: api collection pagination; choose cursor pagination; paginate a rest collection
 ---
 
 # Chooses cursor or offset pagination and defines its collection contract

@@ -1,9 +1,11 @@
 ---
 name: add-security-headers-to-a-web-app
 description: Add and verify browser security headers that constrain framing, content, and transport. Use when the user wants a web application to send a hardened set of browser security headers.
-domain: security
-tags: [security-headers, csp, browser-security]
-triggers: ["add security headers to a web app", "configure csp and frame protection headers", "harden browser response headers"]
+license: MIT
+metadata:
+  domain: security
+  tags: security-headers, csp, browser-security
+  triggers: add security headers to a web app; configure csp and frame protection headers; harden browser response headers
 ---
 
 # Add and verify browser security headers that constrain framing, content, and transport

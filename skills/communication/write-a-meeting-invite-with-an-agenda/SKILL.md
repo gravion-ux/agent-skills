@@ -1,9 +1,11 @@
 ---
 name: write-a-meeting-invite-with-an-agenda
 description: Write a meeting invite whose agenda says what will be decided and who prepares what. Use when the user is organising a meeting and wants people to arrive prepared.
-domain: communication
-tags: [meeting, agenda, invite]
-triggers: ["write a meeting invite with an agenda", "agenda for a working meeting", "invite people to a meeting with prep"]
+license: MIT
+metadata:
+  domain: communication
+  tags: meeting, agenda, invite
+  triggers: write a meeting invite with an agenda; agenda for a working meeting; invite people to a meeting with prep
 ---
 
 # Write a meeting invite whose agenda says what will be decided and who prepares what

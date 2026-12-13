@@ -1,9 +1,11 @@
 ---
 name: write-a-network-policy
 description: Write a Kubernetes network policy that limits which pods may talk to each other. Use when the user wants to restrict pod-to-pod traffic inside a Kubernetes namespace.
-domain: security
-tags: [network-policy, kubernetes, segmentation]
-triggers: ["write a kubernetes network policy", "restrict pod to pod traffic", "limit namespace egress with a policy"]
+license: MIT
+metadata:
+  domain: security
+  tags: network-policy, kubernetes, segmentation
+  triggers: write a kubernetes network policy; restrict pod to pod traffic; limit namespace egress with a policy
 ---
 
 # Write a Kubernetes network policy that limits which pods may talk to each other

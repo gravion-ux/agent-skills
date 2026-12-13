@@ -1,9 +1,11 @@
 ---
 name: write-a-readme-for-a-project
 description: Explain what a project does, how to install it, and how to verify a successful setup. Use when the user needs a project README that gives a new reader a clear path to first success.
-domain: documentation
-tags: [readme, project-setup, entry-point]
-triggers: ["project readme", "write a project readme", "readme for a repository"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: readme, project-setup, entry-point
+  triggers: project readme; write a project readme; readme for a repository
 ---
 
 # Explain what a project does, how to install it, and how to verify a successful setup

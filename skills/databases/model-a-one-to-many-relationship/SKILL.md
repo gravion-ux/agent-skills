@@ -1,9 +1,11 @@
 ---
 name: model-a-one-to-many-relationship
 description: Model a one-to-many relationship with explicit keys, cardinality, and deletion rules. Use when the user needs to represent a parent entity that owns multiple child records.
-domain: databases
-tags: [one-to-many, relationships, schema-design]
-triggers: ["model a one-to-many relationship", "design one-to-many tables", "parent child database schema"]
+license: MIT
+metadata:
+  domain: databases
+  tags: one-to-many, relationships, schema-design
+  triggers: model a one-to-many relationship; design one-to-many tables; parent child database schema
 ---
 
 # Model a one-to-many relationship with explicit keys, cardinality, and deletion rules

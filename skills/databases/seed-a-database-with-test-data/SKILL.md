@@ -1,9 +1,11 @@
 ---
 name: seed-a-database-with-test-data
 description: Seed a test database with valid, deterministic fixtures that cover key constraints. Use when the user needs repeatable test data for development or automated checks.
-domain: databases
-tags: [test-data, database-seeding, fixtures]
-triggers: ["seed database with test data", "create deterministic test fixtures", "load sample database records"]
+license: MIT
+metadata:
+  domain: databases
+  tags: test-data, database-seeding, fixtures
+  triggers: seed database with test data; create deterministic test fixtures; load sample database records
 ---
 
 # Seed a test database with valid, deterministic fixtures that cover key constraints

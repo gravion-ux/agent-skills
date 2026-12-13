@@ -1,9 +1,11 @@
 ---
 name: hand-off-work-between-agents
 description: Hand off work between agents with a structured payload that carries context, status and the acceptance bar. Use when the user needs to pass a task from one agent to another without losing context.
-domain: ai-agents
-tags: [handoff, context-transfer, protocol]
-triggers: ["hand off work between agents", "pass context from one agent to another", "agent handoff payload"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: handoff, context-transfer, protocol
+  triggers: hand off work between agents; pass context from one agent to another; agent handoff payload
 ---
 
 # Hand off work between agents with a structured payload that carries context, status and the acceptance bar

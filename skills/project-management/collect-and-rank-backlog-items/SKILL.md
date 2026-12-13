@@ -1,9 +1,11 @@
 ---
 name: collect-and-rank-backlog-items
 description: Collect, deduplicate, and rank backlog items using value, risk, effort, and dependency evidence. Use when the user needs a repeatable process for turning incoming requests into a prioritized backlog.
-domain: project-management
-tags: [backlog, prioritization, triage]
-triggers: ["collect and rank backlog items", "prioritize the project backlog", "rank incoming backlog requests"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: backlog, prioritization, triage
+  triggers: collect and rank backlog items; prioritize the project backlog; rank incoming backlog requests
 ---
 
 # Collect, deduplicate, and rank backlog items using value, risk, effort, and dependency evidence

@@ -1,9 +1,11 @@
 ---
 name: implement-secure-session-handling
 description: Implement session handling that resists fixation, theft, and unintended privilege changes. Use when the user needs server-side or token sessions secured across authentication events.
-domain: security
-tags: [session-management, cookies, authentication]
-triggers: ["implement secure session handling", "harden session cookies", "prevent session fixation in an app"]
+license: MIT
+metadata:
+  domain: security
+  tags: session-management, cookies, authentication
+  triggers: implement secure session handling; harden session cookies; prevent session fixation in an app
 ---
 
 # Implement session handling that resists fixation, theft, and unintended privilege changes

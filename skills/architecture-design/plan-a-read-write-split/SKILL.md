@@ -1,9 +1,11 @@
 ---
 name: plan-a-read-write-split
 description: Plan a read-write split with replica selection, consistency rules, and failover behavior. Use when the user needs to offload reads from a primary database or service tier.
-domain: architecture-design
-tags: [read-write-split, replication, consistency]
-triggers: ["read write split", "route reads to replicas", "plan database read scaling"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: read-write-split, replication, consistency
+  triggers: read write split; route reads to replicas; plan database read scaling
 ---
 
 # Plan a read-write split with replica selection, consistency rules, and failover behavior

@@ -1,9 +1,11 @@
 ---
 name: track-how-your-time-actually-goes
 description: Compare logged time with planned time and correct the next plan from the gap. Use when the user wants to see where their time really went before replanning.
-domain: productivity
-tags: [time-tracking, self-review, measurement]
-triggers: ["track how my time actually goes", "log my actual work time", "compare planned and real time"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: time-tracking, self-review, measurement
+  triggers: track how my time actually goes; log my actual work time; compare planned and real time
 ---
 
 # Compare logged time with planned time and correct the next plan from the gap

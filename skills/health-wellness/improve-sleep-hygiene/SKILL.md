@@ -1,9 +1,11 @@
 ---
 name: improve-sleep-hygiene
 description: Improve sleep hygiene by fixing the specific habits that disrupt sleep. Use when the user wants practical changes that will improve the quality of their sleep.
-domain: health-wellness
-tags: [sleep, habits, hygiene]
-triggers: ["improve my sleep hygiene", "what habits are ruining my sleep", "sleep environment and habits fixes"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: sleep, habits, hygiene
+  triggers: improve my sleep hygiene; what habits are ruining my sleep; sleep environment and habits fixes
 ---
 
 # Improve sleep hygiene by fixing the specific habits that disrupt sleep

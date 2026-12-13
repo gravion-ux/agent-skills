@@ -1,9 +1,11 @@
 ---
 name: write-a-project-status-email
 description: Write a concise project status email that separates delivered results, current blockers, and requested decisions. Use when the user needs to update stakeholders on project delivery without overstating progress.
-domain: project-management
-tags: [status-email, stakeholder-update, communication]
-triggers: ["write a project status email", "send a project status update", "draft a project progress email"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: status-email, stakeholder-update, communication
+  triggers: write a project status email; send a project status update; draft a project progress email
 ---
 
 # Write a concise project status email that separates delivered results, current blockers, and requested decisions

@@ -1,9 +1,11 @@
 ---
 name: run-a-correlation-analysis
 description: Measure pairwise associations with correlation, uncertainty, and confounding cautions. Use when the user wants to quantify relationships between variables.
-domain: data-analysis
-tags: [correlation, association-analysis, confounding]
-triggers: ["correlation analysis", "measure association between variables", "check correlated columns"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: correlation, association-analysis, confounding
+  triggers: correlation analysis; measure association between variables; check correlated columns
 ---
 
 # Measure pairwise associations with correlation, uncertainty, and confounding cautions

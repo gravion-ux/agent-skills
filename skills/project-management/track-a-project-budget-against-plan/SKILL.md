@@ -1,9 +1,11 @@
 ---
 name: track-a-project-budget-against-plan
 description: Track a project budget against plan by recording commitments, actual spend, variances, and forecast outcomes. Use when the user needs to monitor project spending and forecast the final budget position.
-domain: project-management
-tags: [budget, cost-tracking, variance]
-triggers: ["track a project budget against plan", "project budget variance", "monitor project spend versus plan"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: budget, cost-tracking, variance
+  triggers: track a project budget against plan; project budget variance; monitor project spend versus plan
 ---
 
 # Track a project budget against plan by recording commitments, actual spend, variances, and forecast outcomes

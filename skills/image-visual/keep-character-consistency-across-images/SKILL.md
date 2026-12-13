@@ -1,9 +1,11 @@
 ---
 name: keep-character-consistency-across-images
 description: Build a reusable character reference set that keeps appearance consistent across still images. Use when the user needs one character to remain recognizable across several still images.
-domain: image-visual
-tags: [character-consistency, reference-sheet, image-generation]
-triggers: ["keep character consistent across images", "character consistency image set", "consistent character reference sheet"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: character-consistency, reference-sheet, image-generation
+  triggers: keep character consistent across images; character consistency image set; consistent character reference sheet
 ---
 
 # Build a reusable character reference set that keeps appearance consistent across still images

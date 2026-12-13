@@ -1,9 +1,11 @@
 ---
 name: secure-a-public-api-surface
 description: Reduce a public API's exposure with strict authentication, narrow scopes and enforced rate limits. Use when the user wants to harden an API that is reachable without a signed agreement.
-domain: security
-tags: [api, exposure, hardening]
-triggers: ["secure a public api surface", "reduce the exposure of a public api", "tighten an unauthenticated api"]
+license: MIT
+metadata:
+  domain: security
+  tags: api, exposure, hardening
+  triggers: secure a public api surface; reduce the exposure of a public api; tighten an unauthenticated api
 ---
 
 # Reduce a public API's exposure with strict authentication, narrow scopes and enforced rate limits

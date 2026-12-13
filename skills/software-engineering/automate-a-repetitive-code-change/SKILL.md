@@ -1,9 +1,11 @@
 ---
 name: automate-a-repetitive-code-change
 description: Automate a repetitive source change with a bounded codemod that reports edits and preserves verified behavior. Use when the user wants a repeated repository-wide code edit handled by an agent or script.
-domain: software-engineering
-tags: [codemod, source-transformation, automation]
-triggers: ["automate a repetitive code change", "write a bounded codemod"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: codemod, source-transformation, automation
+  triggers: automate a repetitive code change; write a bounded codemod
 ---
 
 # Automate a repetitive source change with a bounded codemod that reports edits and preserves verified behavior

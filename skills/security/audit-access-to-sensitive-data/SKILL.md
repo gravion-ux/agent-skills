@@ -1,9 +1,11 @@
 ---
 name: audit-access-to-sensitive-data
 description: Audit access to sensitive data and produce a traceable record of unusual data exposure. Use when the user wants to review who accessed sensitive records and identify risky behaviour.
-domain: security
-tags: [access-audit, data-governance, log-analysis]
-triggers: ["audit access to sensitive data", "review sensitive record access logs", "detect unusual exports of confidential data"]
+license: MIT
+metadata:
+  domain: security
+  tags: access-audit, data-governance, log-analysis
+  triggers: audit access to sensitive data; review sensitive record access logs; detect unusual exports of confidential data
 ---
 
 # Audit access to sensitive data and produce a traceable record of unusual data exposure

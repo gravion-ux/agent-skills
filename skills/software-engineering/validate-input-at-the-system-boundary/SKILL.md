@@ -1,9 +1,11 @@
 ---
 name: validate-input-at-the-system-boundary
 description: Reject malformed or unsafe input at the boundary before it reaches domain logic. Use when the user wants external requests or files validated before processing.
-domain: software-engineering
-tags: [input-validation, schema, boundary-checks]
-triggers: ["validate input at api boundary", "reject malformed request input"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: input-validation, schema, boundary-checks
+  triggers: validate input at api boundary; reject malformed request input
 ---
 
 # Reject malformed or unsafe input at the boundary before it reaches domain logic

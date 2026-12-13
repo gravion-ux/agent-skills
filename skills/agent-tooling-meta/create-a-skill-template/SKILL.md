@@ -1,9 +1,11 @@
 ---
 name: create-a-skill-template
 description: Create a skill template that produces a correctly structured skill every time. Use when the user writes many skills and wants the structure to be identical every time.
-domain: agent-tooling-meta
-tags: [template, scaffolding, consistency]
-triggers: ["create a skill template", "standardise the way skills are written", "template for new skill files"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: template, scaffolding, consistency
+  triggers: create a skill template; standardise the way skills are written; template for new skill files
 ---
 
 # Create a skill template that produces a correctly structured skill every time

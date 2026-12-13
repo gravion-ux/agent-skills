@@ -1,9 +1,11 @@
 ---
 name: write-an-end-to-end-test-for-a-web-flow
 description: Write an end-to-end test that drives a real browser through a complete user journey. Use when the user wants an end-to-end test covering a multi-step web flow.
-domain: web-development
-tags: [end-to-end, browser-testing, automation]
-triggers: ["end to end web flow test", "browser test for a user journey", "write an e2e test for the checkout flow"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: end-to-end, browser-testing, automation
+  triggers: end to end web flow test; browser test for a user journey; write an e2e test for the checkout flow
 ---
 
 # Write an end-to-end test that drives a real browser through a complete user journey

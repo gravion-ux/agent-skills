@@ -1,9 +1,11 @@
 ---
 name: check-a-video-for-accessibility
 description: Check a video for accessibility by testing the captions, the overlay contrast and the audio description need. Use when the user wants a finished video checked before it is published.
-domain: video-audio
-tags: [accessibility, captions, review]
-triggers: ["check a video for accessibility", "audit a video before publishing it", "verify a video meets accessibility rules"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: accessibility, captions, review
+  triggers: check a video for accessibility; audit a video before publishing it; verify a video meets accessibility rules
 ---
 
 # Check a video for accessibility by testing the captions, the overlay contrast and the audio description need

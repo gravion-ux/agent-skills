@@ -1,9 +1,11 @@
 ---
 name: prep-vegetables-efficiently
 description: Prep vegetables in one organised session with a clear order and minimal washing. Use when the user wants to batch-prep vegetables without wasting time or water.
-domain: cooking-food
-tags: [vegetables, prep, efficiency]
-triggers: ["prep vegetables efficiently", "batch prep vegetables quickly", "organised vegetable chopping session"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: vegetables, prep, efficiency
+  triggers: prep vegetables efficiently; batch prep vegetables quickly; organised vegetable chopping session
 ---
 
 # Prep vegetables in one organised session with a clear order and minimal washing

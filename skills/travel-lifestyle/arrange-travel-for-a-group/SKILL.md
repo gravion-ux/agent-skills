@@ -1,9 +1,11 @@
 ---
 name: arrange-travel-for-a-group
 description: Arrange travel for a group so bookings, payments and names all stay consistent. Use when the user is organising travel for several people at once.
-domain: travel-lifestyle
-tags: [group, booking, coordination]
-triggers: ["arrange travel for a group", "book trips for several people together", "group travel booking checklist"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: group, booking, coordination
+  triggers: arrange travel for a group; book trips for several people together; group travel booking checklist
 ---
 
 # Arrange travel for a group so bookings, payments and names all stay consistent

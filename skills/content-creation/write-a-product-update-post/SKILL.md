@@ -1,9 +1,11 @@
 ---
 name: write-a-product-update-post
 description: Turn release notes into a product update post that states what changed and why. Use when the user wants to announce a product change to existing users.
-domain: content-creation
-tags: [product-update, release-notes, announcement]
-triggers: ["write a product update post", "announce our product update", "product release announcement"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: product-update, release-notes, announcement
+  triggers: write a product update post; announce our product update; product release announcement
 ---
 
 # Turn release notes into a product update post that states what changed and why

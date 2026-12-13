@@ -1,9 +1,11 @@
 ---
 name: build-a-sustainable-exercise-routine
 description: Build an exercise routine that fits the user's real week and can be kept going. Use when the user wants a regular exercise habit that will not collapse after a week.
-domain: health-wellness
-tags: [exercise, routine, habit]
-triggers: ["build a sustainable exercise routine", "exercise habit that fits my week", "stick to a workout schedule"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: exercise, routine, habit
+  triggers: build a sustainable exercise routine; exercise habit that fits my week; stick to a workout schedule
 ---
 
 # Build an exercise routine that fits the user's real week and can be kept going

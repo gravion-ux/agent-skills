@@ -1,9 +1,11 @@
 ---
 name: write-an-incident-report
 description: Write a blameless incident report with timeline, contributing factors, and verified corrective actions. Use when the user wants a clear incident review document after an outage or degradation.
-domain: devops-cloud
-tags: [incident-report, postmortem, timeline, corrective-action]
-triggers: ["write an incident report", "blameless postmortem for an outage", "incident review document"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: incident-report, postmortem, timeline, corrective-action
+  triggers: write an incident report; blameless postmortem for an outage; incident review document
 ---
 
 # Write a blameless incident report with timeline, contributing factors, and verified corrective actions

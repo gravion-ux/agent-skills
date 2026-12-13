@@ -1,9 +1,11 @@
 ---
 name: write-a-benchmark-report
 description: Write a benchmark report that states the method, the environment and the limits of the result. Use when the user has performance measurements and wants to publish them.
-domain: technical-writing
-tags: [benchmark, performance, reporting]
-triggers: ["write a benchmark report", "publish these performance measurements", "performance results with methodology"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: benchmark, performance, reporting
+  triggers: write a benchmark report; publish these performance measurements; performance results with methodology
 ---
 
 # Write a benchmark report that states the method, the environment and the limits of the result

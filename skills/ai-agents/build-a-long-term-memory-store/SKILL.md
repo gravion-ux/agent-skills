@@ -1,9 +1,11 @@
 ---
 name: build-a-long-term-memory-store
 description: Build a long-term memory store with explicit schemas, retrievable records and a maintenance path for old entries. Use when the user wants an agent to retain curated knowledge across many sessions.
-domain: ai-agents
-tags: [long-term-memory, vector-store, knowledge-base]
-triggers: ["long-term memory store", "persist agent knowledge across sessions", "build an agent knowledge base"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: long-term-memory, vector-store, knowledge-base
+  triggers: long-term memory store; persist agent knowledge across sessions; build an agent knowledge base
 ---
 
 # Build a long-term memory store with explicit schemas, retrievable records and a maintenance path for old entries

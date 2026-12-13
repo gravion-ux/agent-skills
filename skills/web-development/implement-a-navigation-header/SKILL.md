@@ -1,9 +1,11 @@
 ---
 name: implement-a-navigation-header
 description: Build a site navigation header that exposes clear links, current-page state, and responsive placement. Use when the user wants a consistent navigation header across a website.
-domain: web-development
-tags: [site-header, site-navigation, responsive-ui]
-triggers: ["web navigation header", "build a responsive site header", "implement a web header navigation"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: site-header, site-navigation, responsive-ui
+  triggers: web navigation header; build a responsive site header; implement a web header navigation
 ---
 
 # Build a site navigation header that exposes clear links, current-page state, and responsive placement

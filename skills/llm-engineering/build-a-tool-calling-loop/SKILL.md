@@ -1,9 +1,11 @@
 ---
 name: build-a-tool-calling-loop
 description: Build a bounded tool-calling loop that executes model-requested tools and returns a final answer. Use when the user wants a model to call tools safely through a controlled execution loop.
-domain: llm-engineering
-tags: [tool-calling, agents, guardrails, llm]
-triggers: ["build a tool calling loop", "tool calling agent loop", "model tool execution loop"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: tool-calling, agents, guardrails, llm
+  triggers: build a tool calling loop; tool calling agent loop; model tool execution loop
 ---
 
 # Build a bounded tool-calling loop that executes model-requested tools and returns a final answer

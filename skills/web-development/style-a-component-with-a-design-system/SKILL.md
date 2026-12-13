@@ -1,9 +1,11 @@
 ---
 name: style-a-component-with-a-design-system
 description: Style a web component from design-system tokens so variants, states, and themes stay consistent. Use when the user wants a reusable web component to follow an existing design system.
-domain: web-development
-tags: [design-tokens, component-styling, design-system]
-triggers: ["design system component styling", "style a web component from design tokens", "apply a component design system in css"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: design-tokens, component-styling, design-system
+  triggers: design system component styling; style a web component from design tokens; apply a component design system in css
 ---
 
 # Style a web component from design-system tokens so variants, states, and themes stay consistent

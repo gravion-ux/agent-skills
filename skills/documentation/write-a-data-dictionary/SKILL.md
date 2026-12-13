@@ -1,9 +1,11 @@
 ---
 name: write-a-data-dictionary
 description: Describe each dataset field with meaning, type, constraints, lineage, and sensitivity. Use when the user wants a data dictionary that defines a dataset for readers and consumers.
-domain: documentation
-tags: [data-dictionary, schema, lineage]
-triggers: ["data dictionary", "write a data dictionary", "dataset field definitions"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: data-dictionary, schema, lineage
+  triggers: data dictionary; write a data dictionary; dataset field definitions
 ---
 
 # Describe each dataset field with meaning, type, constraints, lineage, and sensitivity

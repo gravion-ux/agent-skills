@@ -1,9 +1,11 @@
 ---
 name: clear-your-inbox-to-zero
 description: Empty a task inbox by processing every item into a delete, delegate or schedule action. Use when the user has a backlog of captured items and wants it processed to zero.
-domain: productivity
-tags: [inbox-zero, triage, task-capture]
-triggers: ["clear my task inbox", "empty my inbox", "process my inbox to zero"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: inbox-zero, triage, task-capture
+  triggers: clear my task inbox; empty my inbox; process my inbox to zero
 ---
 
 # Empty a task inbox by processing every item into a delete, delegate or schedule action

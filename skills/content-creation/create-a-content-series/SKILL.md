@@ -1,9 +1,11 @@
 ---
 name: create-a-content-series
 description: Plan a content series with a shared theme, episode order and release rhythm. Use when the user wants a repeatable multi-part content series.
-domain: content-creation
-tags: [series, content-strategy, planning]
-triggers: ["create a content series", "plan a multi-part content series", "series of posts"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: series, content-strategy, planning
+  triggers: create a content series; plan a multi-part content series; series of posts
 ---
 
 # Plan a content series with a shared theme, episode order and release rhythm

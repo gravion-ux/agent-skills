@@ -1,9 +1,11 @@
 ---
 name: build-a-capacity-forecast-from-metrics
 description: Forecast capacity from historical usage, growth, and headroom against a stated ceiling. Use when the user needs to estimate future resource needs from observed telemetry.
-domain: observability
-tags: [capacity, forecasting, metrics]
-triggers: ["build a capacity forecast from metrics", "forecast resource usage", "project capacity from telemetry"]
+license: MIT
+metadata:
+  domain: observability
+  tags: capacity, forecasting, metrics
+  triggers: build a capacity forecast from metrics; forecast resource usage; project capacity from telemetry
 ---
 
 # Forecast capacity from historical usage, growth, and headroom against a stated ceiling

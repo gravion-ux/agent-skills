@@ -1,9 +1,11 @@
 ---
 name: build-a-content-brief-for-a-writer
 description: Write a one-page brief that gives a writer the angle, sources and constraints. Use when the user wants to hand a writing assignment to another writer.
-domain: content-creation
-tags: [content-brief, assignment, editorial]
-triggers: ["build a content brief for a writer", "writing brief for my freelancer", "editorial brief document"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: content-brief, assignment, editorial
+  triggers: build a content brief for a writer; writing brief for my freelancer; editorial brief document
 ---
 
 # Write a one-page brief that gives a writer the angle, sources and constraints

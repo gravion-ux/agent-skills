@@ -1,9 +1,11 @@
 ---
 name: write-an-alert-that-a-human-can-act-on
 description: Turn an alert into a specific, owned action with context, severity, and a tested response. Use when the user needs to reduce alert fatigue and make notifications actionable.
-domain: observability
-tags: [alerting, runbooks, on-call]
-triggers: ["write an actionable alert", "alert with a runbook", "make alerts easier to act on"]
+license: MIT
+metadata:
+  domain: observability
+  tags: alerting, runbooks, on-call
+  triggers: write an actionable alert; alert with a runbook; make alerts easier to act on
 ---
 
 # Turn an alert into a specific, owned action with context, severity, and a tested response

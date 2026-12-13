@@ -1,9 +1,11 @@
 ---
 name: run-a-weekly-code-maintenance-session
 description: Run a bounded weekly maintenance pass that improves code quality, preserves tests, and records remaining risks. Use when the user wants to schedule recurring repository maintenance work.
-domain: software-engineering
-tags: [maintenance, code-quality, refactoring]
-triggers: ["run a weekly maintenance session", "schedule recurring code maintenance"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: maintenance, code-quality, refactoring
+  triggers: run a weekly maintenance session; schedule recurring code maintenance
 ---
 
 # Run a bounded weekly maintenance pass that improves code quality, preserves tests, and records remaining risks

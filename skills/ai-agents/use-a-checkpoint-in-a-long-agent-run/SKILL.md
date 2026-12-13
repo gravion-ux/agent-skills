@@ -1,9 +1,11 @@
 ---
 name: use-a-checkpoint-in-a-long-agent-run
 description: Use a checkpoint to bound recovery work during a long-running agent execution. Use when the user wants a long agent run to capture recoverable state at controlled intervals.
-domain: ai-agents
-tags: [checkpoints, long-running, recovery]
-triggers: ["checkpoint a long agent run", "add checkpoints to an agent execution", "snapshot a running agent task"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: checkpoints, long-running, recovery
+  triggers: checkpoint a long agent run; add checkpoints to an agent execution; snapshot a running agent task
 ---
 
 # Use a checkpoint to bound recovery work during a long-running agent execution

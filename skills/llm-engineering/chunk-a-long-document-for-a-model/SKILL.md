@@ -1,9 +1,11 @@
 ---
 name: chunk-a-long-document-for-a-model
 description: Split a long document into retrievable chunks that preserve context and fit the context budget. Use when the user needs to process a document larger than the model context window.
-domain: llm-engineering
-tags: [chunking, long-context, document-processing]
-triggers: ["chunk a long document for an llm", "llm document chunking", "long document context for an llm"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: chunking, long-context, document-processing
+  triggers: chunk a long document for an llm; llm document chunking; long document context for an llm
 ---
 
 # Split a long document into retrievable chunks that preserve context and fit the context budget

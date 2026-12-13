@@ -1,9 +1,11 @@
 ---
 name: design-an-enterprise-wide-naming-convention
 description: Define an enterprise naming convention for layers, tables and columns with enforceable validation. Use when the user wants consistent layer, table and column names across teams.
-domain: data-engineering
-tags: [naming-convention, data-standards, metadata]
-triggers: ["enterprise naming convention", "standardize table column names", "data naming lint rules"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: naming-convention, data-standards, metadata
+  triggers: enterprise naming convention; standardize table column names; data naming lint rules
 ---
 
 # Define an enterprise naming convention for layers, tables and columns with enforceable validation

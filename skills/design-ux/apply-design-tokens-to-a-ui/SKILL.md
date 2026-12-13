@@ -1,9 +1,11 @@
 ---
 name: apply-design-tokens-to-a-ui
 description: Apply existing design tokens to a UI without introducing parallel visual values. Use when the user needs to migrate an interface to consistent shared design tokens.
-domain: design-ux
-tags: [design-tokens, ui-migration, consistency, design-system]
-triggers: ["design token ui migration", "apply design tokens to a ui", "migrate a ui to design tokens"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: design-tokens, ui-migration, consistency, design-system
+  triggers: design token ui migration; apply design tokens to a ui; migrate a ui to design tokens
 ---
 
 # Apply existing design tokens to a UI without introducing parallel visual values

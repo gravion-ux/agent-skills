@@ -1,9 +1,11 @@
 ---
 name: fix-a-dns-resolution-problem
 description: Repair a DNS resolution fault and confirm the corrected answer from every resolver. Use when the user gets wrong, missing, or inconsistent DNS answers for a hostname.
-domain: networking
-tags: [dns, resolution, nameservers, troubleshooting]
-triggers: ["fix a dns resolution problem", "dns lookup returns the wrong address", "troubleshoot hostname resolution"]
+license: MIT
+metadata:
+  domain: networking
+  tags: dns, resolution, nameservers, troubleshooting
+  triggers: fix a dns resolution problem; dns lookup returns the wrong address; troubleshoot hostname resolution
 ---
 
 # Repair a DNS resolution fault and confirm the corrected answer from every resolver

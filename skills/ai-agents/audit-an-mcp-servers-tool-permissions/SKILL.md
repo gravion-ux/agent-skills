@@ -1,9 +1,11 @@
 ---
 name: audit-an-mcp-servers-tool-permissions
 description: Audit an MCP server's tool permissions by inventorying every exposed tool, classifying what each can read, write or execute, and checking the grants against what the connected agent actually needs. Use when the user connects an agent to an MCP server and wants to know what the server's tools let the agent reach before trusting it.
-domain: ai-agents
-tags: [mcp, tool-permissions, least-privilege, agent-security]
-triggers: ["audit an mcp server", "check mcp tool permissions", "what can this mcp server access"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: mcp, tool-permissions, least-privilege, agent-security
+  triggers: audit an mcp server; check mcp tool permissions; what can this mcp server access
 ---
 
 # Audit an MCP server's tool permissions by inventorying every exposed tool, classifying what each can read, write or execute, and checking the grants against what the connected agent actually needs

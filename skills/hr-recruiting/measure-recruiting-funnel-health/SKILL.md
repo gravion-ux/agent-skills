@@ -1,9 +1,11 @@
 ---
 name: measure-recruiting-funnel-health
 description: Measure recruiting funnel health from stage conversion, time in stage and drop-off reasons. Use when the user wants to know where a hiring process is losing candidates.
-domain: hr-recruiting
-tags: [funnel, metrics, recruiting]
-triggers: ["measure recruiting funnel health", "where are we losing candidates", "hiring pipeline conversion analysis"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: funnel, metrics, recruiting
+  triggers: measure recruiting funnel health; where are we losing candidates; hiring pipeline conversion analysis
 ---
 
 # Measure recruiting funnel health from stage conversion, time in stage and drop-off reasons

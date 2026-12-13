@@ -1,9 +1,11 @@
 ---
 name: build-a-skill-evaluation-harness
 description: Build an evaluation harness that runs a catalogue against labelled tasks and scores the result. Use when the user wants to measure the quality of a skill catalogue automatically.
-domain: agent-tooling-meta
-tags: [evaluation, harness, testing]
-triggers: ["build a skill evaluation harness", "automatically score my skill catalogue", "regression harness for skill routing"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: evaluation, harness, testing
+  triggers: build a skill evaluation harness; automatically score my skill catalogue; regression harness for skill routing
 ---
 
 # Build an evaluation harness that runs a catalogue against labelled tasks and scores the result

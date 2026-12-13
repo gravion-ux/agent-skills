@@ -1,9 +1,11 @@
 ---
 name: plan-a-campaign-calendar
 description: Plan a campaign calendar that sequences the messages around what the audience is doing. Use when the user wants a schedule for a campaign across several channels.
-domain: sales-marketing
-tags: [calendar, campaign, planning]
-triggers: ["plan a campaign calendar", "schedule my marketing campaign", "campaign content calendar across channels"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: calendar, campaign, planning
+  triggers: plan a campaign calendar; schedule my marketing campaign; campaign content calendar across channels
 ---
 
 # Plan a campaign calendar that sequences the messages around what the audience is doing

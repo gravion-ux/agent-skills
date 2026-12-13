@@ -1,9 +1,11 @@
 ---
 name: run-a-user-interview-for-a-design-question
 description: Run a focused interview that turns one design question into actionable evidence. Use when the user needs evidence to answer a specific design question.
-domain: design-ux
-tags: [user-interview, ux-research, evidence, discovery]
-triggers: ["user interview for a design question", "run a user interview", "interview users about a design question"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: user-interview, ux-research, evidence, discovery
+  triggers: user interview for a design question; run a user interview; interview users about a design question
 ---
 
 # Run a focused interview that turns one design question into actionable evidence

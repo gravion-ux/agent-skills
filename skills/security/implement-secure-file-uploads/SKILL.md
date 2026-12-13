@@ -1,9 +1,11 @@
 ---
 name: implement-secure-file-uploads
 description: Implement file uploads that constrain content, isolate storage, and block executable delivery. Use when the user needs an application to accept user files without exposing unsafe content.
-domain: security
-tags: [file-upload, malware-scanning, content-validation]
-triggers: ["implement secure file uploads", "harden an upload endpoint", "safely accept user uploaded files"]
+license: MIT
+metadata:
+  domain: security
+  tags: file-upload, malware-scanning, content-validation
+  triggers: implement secure file uploads; harden an upload endpoint; safely accept user uploaded files
 ---
 
 # Implement file uploads that constrain content, isolate storage, and block executable delivery

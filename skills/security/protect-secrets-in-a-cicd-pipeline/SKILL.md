@@ -1,9 +1,11 @@
 ---
 name: protect-secrets-in-a-cicd-pipeline
 description: Keep pipeline secrets out of logs and build outputs by scoping and masking them at use time. Use when the user wants to stop credentials leaking through a build pipeline.
-domain: security
-tags: [secrets, pipeline, masking]
-triggers: ["protect secrets in a ci pipeline", "mask pipeline credentials in logs", "keep build secrets out of artefacts"]
+license: MIT
+metadata:
+  domain: security
+  tags: secrets, pipeline, masking
+  triggers: protect secrets in a ci pipeline; mask pipeline credentials in logs; keep build secrets out of artefacts
 ---
 
 # Keep pipeline secrets out of logs and build outputs by scoping and masking them at use time

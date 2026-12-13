@@ -1,9 +1,11 @@
 ---
 name: unblock-a-drain
 description: Unblock a slow drain by working from the least invasive method upwards. Use when the user wants to clear a blocked sink, shower or toilet drain.
-domain: home-diy
-tags: [plumbing, drain, unblocking]
-triggers: ["unblock a drain", "slow sink drain fix", "clear a blocked shower drain"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: plumbing, drain, unblocking
+  triggers: unblock a drain; slow sink drain fix; clear a blocked shower drain
 ---
 
 # Unblock a slow drain by working from the least invasive method upwards

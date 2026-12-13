@@ -1,9 +1,11 @@
 ---
 name: write-a-technical-tutorial-for-developers
 description: Write a tutorial that takes a developer from nothing to a working result. Use when the user wants to teach a developer how to do something with the product or the library.
-domain: technical-writing
-tags: [tutorial, developers, instruction]
-triggers: ["write a technical tutorial for developers", "getting started guide for engineers", "step by step developer walkthrough"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: tutorial, developers, instruction
+  triggers: write a technical tutorial for developers; getting started guide for engineers; step by step developer walkthrough
 ---
 
 # Write a tutorial that takes a developer from nothing to a working result

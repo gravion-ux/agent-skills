@@ -1,9 +1,11 @@
 ---
 name: measure-test-suite-duration
 description: Measure test suite duration per test file to find the slowest cases and the bottleneck. Use when the user wants data on which tests make the suite slow.
-domain: testing-qa
-tags: [test-metrics, duration-profiling, performance]
-triggers: ["measure test suite duration", "find the slowest tests", "profile test runtime"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-metrics, duration-profiling, performance
+  triggers: measure test suite duration; find the slowest tests; profile test runtime
 ---
 
 # Measure test suite duration per test file to find the slowest cases and the bottleneck

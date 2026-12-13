@@ -1,9 +1,11 @@
 ---
 name: profile-a-dataset-before-analysing
 description: Profile rows, columns, types, ranges, and missingness before choosing an analysis method. Use when the user needs to assess a dataset before analysing it.
-domain: data-analysis
-tags: [data-profiling, data-quality, schema-inspection]
-triggers: ["dataset profile", "profile data before analysis", "inspect dataset quality"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: data-profiling, data-quality, schema-inspection
+  triggers: dataset profile; profile data before analysis; inspect dataset quality
 ---
 
 # Profile rows, columns, types, ranges, and missingness before choosing an analysis method

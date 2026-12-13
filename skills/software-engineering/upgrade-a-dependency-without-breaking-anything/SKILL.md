@@ -1,9 +1,11 @@
 ---
 name: upgrade-a-dependency-without-breaking-anything
 description: Upgrade a dependency with compatibility checks, pinned versions, and a tested rollback. Use when the user wants a package upgraded without breaking the application.
-domain: software-engineering
-tags: [dependencies, upgrade, compatibility]
-triggers: ["upgrade dependency without breaking", "bump package version safely", "test library upgrade compatibility"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: dependencies, upgrade, compatibility
+  triggers: upgrade dependency without breaking; bump package version safely; test library upgrade compatibility
 ---
 
 # Upgrade a dependency with compatibility checks, pinned versions, and a tested rollback

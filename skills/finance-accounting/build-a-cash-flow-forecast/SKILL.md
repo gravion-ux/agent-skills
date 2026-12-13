@@ -1,9 +1,11 @@
 ---
 name: build-a-cash-flow-forecast
 description: Build a cash flow forecast from expected receipts and payments over the coming weeks. Use when the user wants to see whether the business will run out of cash and when.
-domain: finance-accounting
-tags: [cash-flow, forecast, liquidity]
-triggers: ["build a cash flow forecast", "when will my cash run out", "thirteen week cash forecast"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: cash-flow, forecast, liquidity
+  triggers: build a cash flow forecast; when will my cash run out; thirteen week cash forecast
 ---
 
 # Build a cash flow forecast from expected receipts and payments over the coming weeks

@@ -1,9 +1,11 @@
 ---
 name: build-an-interactive-analysis-dashboard
 description: Build an interactive analysis dashboard with scoped metrics, controls, and performance checks. Use when the user wants a dashboard that supports repeatable analysis and exploration.
-domain: data-analysis
-tags: [dashboard-design, interactive-analysis, performance]
-triggers: ["interactive analysis dashboard", "build analysis dashboard", "add dashboard filters and drill down"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: dashboard-design, interactive-analysis, performance
+  triggers: interactive analysis dashboard; build analysis dashboard; add dashboard filters and drill down
 ---
 
 # Build an interactive analysis dashboard with scoped metrics, controls, and performance checks

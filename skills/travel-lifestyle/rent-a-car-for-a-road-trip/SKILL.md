@@ -1,9 +1,11 @@
 ---
 name: rent-a-car-for-a-road-trip
 description: Rent a car for a road trip with the costs, restrictions and fuel stops planned in advance. Use when the user wants to hire a car for a self-drive journey.
-domain: travel-lifestyle
-tags: [car-rental, road-trip, driving]
-triggers: ["rent a car for a road trip", "car hire costs and restrictions abroad", "self drive trip rental car checklist"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: car-rental, road-trip, driving
+  triggers: rent a car for a road trip; car hire costs and restrictions abroad; self drive trip rental car checklist
 ---
 
 # Rent a car for a road trip with the costs, restrictions and fuel stops planned in advance

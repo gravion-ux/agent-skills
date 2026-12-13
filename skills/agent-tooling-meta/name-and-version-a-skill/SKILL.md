@@ -1,9 +1,11 @@
 ---
 name: name-and-version-a-skill
 description: Name and version a skill so its identity stays stable as its behaviour changes. Use when the user wants to name a new skill and decide how its version will move.
-domain: agent-tooling-meta
-tags: [naming, versioning, hygiene]
-triggers: ["name and version a skill", "skill naming convention and semver", "how should I version this skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: naming, versioning, hygiene
+  triggers: name and version a skill; skill naming convention and semver; how should I version this skill
 ---
 
 # Name and version a skill so its identity stays stable as its behaviour changes

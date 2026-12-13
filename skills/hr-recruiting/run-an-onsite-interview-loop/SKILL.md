@@ -1,9 +1,11 @@
 ---
 name: run-an-onsite-interview-loop
 description: Run an onsite interview loop where each interviewer scores independently before the debrief. Use when the user is organising a full onsite day for a candidate.
-domain: hr-recruiting
-tags: [onsite, loop, debrief]
-triggers: ["run an onsite interview loop", "organise a candidate interview day", "interviewer debrief without group bias"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: onsite, loop, debrief
+  triggers: run an onsite interview loop; organise a candidate interview day; interviewer debrief without group bias
 ---
 
 # Run an onsite interview loop where each interviewer scores independently before the debrief

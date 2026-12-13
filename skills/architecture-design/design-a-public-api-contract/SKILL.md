@@ -1,9 +1,11 @@
 ---
 name: design-a-public-api-contract
 description: Specify a versioned public API with resources, errors, compatibility, and usage policies. Use when the user needs a stable contract for an API consumed by clients outside the team.
-domain: architecture-design
-tags: [api-contract, versioning, compatibility]
-triggers: ["public api contract", "design a versioned api", "api compatibility specification"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: api-contract, versioning, compatibility
+  triggers: public api contract; design a versioned api; api compatibility specification
 ---
 
 # Specify a versioned public API with resources, errors, compatibility, and usage policies

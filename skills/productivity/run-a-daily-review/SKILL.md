@@ -1,9 +1,11 @@
 ---
 name: run-a-daily-review
 description: Close the day in ten minutes by clearing tasks, noting progress and setting tomorrow's start. Use when the user wants a short end-of-day shutdown for their personal task list.
-domain: productivity
-tags: [daily-review, shutdown-routine, task-list]
-triggers: ["daily review", "end of day shutdown", "close out my day"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: daily-review, shutdown-routine, task-list
+  triggers: daily review; end of day shutdown; close out my day
 ---
 
 # Close the day in ten minutes by clearing tasks, noting progress and setting tomorrow's start

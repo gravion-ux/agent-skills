@@ -1,9 +1,11 @@
 ---
 name: review-an-architecture-diagram
 description: Review an architecture diagram for missing components, unclear flows, and unverifiable guarantees. Use when the user needs to check whether a diagram accurately represents a proposed architecture.
-domain: architecture-design
-tags: [diagram-review, architecture-accuracy, dependency-flow]
-triggers: ["architecture diagram review", "check a system diagram", "validate an architecture drawing"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: diagram-review, architecture-accuracy, dependency-flow
+  triggers: architecture diagram review; check a system diagram; validate an architecture drawing
 ---
 
 # Review an architecture diagram for missing components, unclear flows, and unverifiable guarantees

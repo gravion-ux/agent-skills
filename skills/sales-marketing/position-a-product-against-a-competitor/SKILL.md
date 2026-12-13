@@ -1,9 +1,11 @@
 ---
 name: position-a-product-against-a-competitor
 description: Position a product against a competitor by comparing what each one is built for. Use when the user needs to explain how the product differs from an alternative without disparaging it.
-domain: sales-marketing
-tags: [positioning, competitor, messaging]
-triggers: ["position a product against a competitor", "how do we compare to the alternative", "competitive messaging without attacking"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: positioning, competitor, messaging
+  triggers: position a product against a competitor; how do we compare to the alternative; competitive messaging without attacking
 ---
 
 # Position a product against a competitor by comparing what each one is built for

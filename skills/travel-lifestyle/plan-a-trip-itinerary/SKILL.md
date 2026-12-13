@@ -1,9 +1,11 @@
 ---
 name: plan-a-trip-itinerary
 description: Plan a trip itinerary with realistic timings, booked anchors and room to breathe. Use when the user wants a day-by-day plan for a trip they are about to take.
-domain: travel-lifestyle
-tags: [itinerary, planning, trips]
-triggers: ["plan a trip itinerary", "day by day travel plan for my dates", "build a holiday schedule"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: itinerary, planning, trips
+  triggers: plan a trip itinerary; day by day travel plan for my dates; build a holiday schedule
 ---
 
 # Plan a trip itinerary with realistic timings, booked anchors and room to breathe

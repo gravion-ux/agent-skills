@@ -1,9 +1,11 @@
 ---
 name: onboard-a-new-hire-to-the-business
 description: Onboard a new hire with role context, access, stakeholders, and first measurable work. Use when the user needs to bring a new team member into business operations safely.
-domain: business-ops
-tags: [onboarding, access-management, role-clarity]
-triggers: ["onboard new hire to business", "new hire operations onboarding", "30-day new hire plan"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: onboarding, access-management, role-clarity
+  triggers: onboard new hire to business; new hire operations onboarding; 30-day new hire plan
 ---
 
 # Onboard a new hire with role context, access, stakeholders, and first measurable work

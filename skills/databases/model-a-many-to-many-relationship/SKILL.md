@@ -1,9 +1,11 @@
 ---
 name: model-a-many-to-many-relationship
 description: Model a many-to-many relationship with a well-constrained junction table. Use when the user needs two entities to have a repeatable two-way relationship.
-domain: databases
-tags: [many-to-many, junction-table, schema-design]
-triggers: ["model a many-to-many relationship", "design many-to-many junction table", "database many-to-many mapping"]
+license: MIT
+metadata:
+  domain: databases
+  tags: many-to-many, junction-table, schema-design
+  triggers: model a many-to-many relationship; design many-to-many junction table; database many-to-many mapping
 ---
 
 # Model a many-to-many relationship with a well-constrained junction table

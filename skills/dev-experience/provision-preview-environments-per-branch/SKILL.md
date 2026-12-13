@@ -1,9 +1,11 @@
 ---
 name: provision-preview-environments-per-branch
 description: Provision an isolated preview environment for each pull-request branch with a documented lifecycle. Use when the user wants every pull-request branch to receive a disposable preview environment.
-domain: dev-experience
-tags: [preview-environments, pull-request-preview, infrastructure]
-triggers: ["provision preview environments per branch", "create a pull request preview environment", "spin up a branch preview deployment"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: preview-environments, pull-request-preview, infrastructure
+  triggers: provision preview environments per branch; create a pull request preview environment; spin up a branch preview deployment
 ---
 
 # Provision an isolated preview environment for each pull-request branch with a documented lifecycle

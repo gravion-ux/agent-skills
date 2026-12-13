@@ -1,9 +1,11 @@
 ---
 name: rotate-a-service-account-key
 description: Replace a service account key without interrupting the workloads that use it. Use when the user needs to rotate a cloud service account key safely.
-domain: devops-cloud
-tags: [key-rotation, service-account, credentials]
-triggers: ["rotate a service account key", "replace a cloud access key", "service account key rotation"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: key-rotation, service-account, credentials
+  triggers: rotate a service account key; replace a cloud access key; service account key rotation
 ---
 
 # Replace a service account key without interrupting the workloads that use it

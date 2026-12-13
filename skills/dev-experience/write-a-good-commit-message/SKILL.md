@@ -1,9 +1,11 @@
 ---
 name: write-a-good-commit-message
 description: Write a commit message that explains the change's purpose, impact, and verification. Use when the user wants a concise commit message for a completed code change.
-domain: dev-experience
-tags: [commit-message, version-control, code-review]
-triggers: ["write a good commit message", "create a commit message for this change", "format a conventional commit message"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: commit-message, version-control, code-review
+  triggers: write a good commit message; create a commit message for this change; format a conventional commit message
 ---
 
 # Write a commit message that explains the change's purpose, impact, and verification

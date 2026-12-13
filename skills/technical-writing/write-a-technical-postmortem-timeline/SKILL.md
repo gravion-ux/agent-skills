@@ -1,9 +1,11 @@
 ---
 name: write-a-technical-postmortem-timeline
 description: Write an incident timeline where every entry is timed and traceable to a source. Use when the user needs the chronological record for an incident review.
-domain: technical-writing
-tags: [timeline, incident, evidence]
-triggers: ["write a technical postmortem timeline", "chronological record of our outage", "incident event timeline with times"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: timeline, incident, evidence
+  triggers: write a technical postmortem timeline; chronological record of our outage; incident event timeline with times
 ---
 
 # Write an incident timeline where every entry is timed and traceable to a source

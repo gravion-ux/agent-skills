@@ -1,9 +1,11 @@
 ---
 name: segment-a-population-by-behaviour
 description: Create behaviour-based segments with interpretable rules, sizes, and validation checks. Use when the user wants to group a population by observed behaviour.
-domain: data-analysis
-tags: [behavioural-segmentation, customer-grouping, validation]
-triggers: ["behavioural segments", "segment population by behaviour", "create customer behaviour groups"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: behavioural-segmentation, customer-grouping, validation
+  triggers: behavioural segments; segment population by behaviour; create customer behaviour groups
 ---
 
 # Create behaviour-based segments with interpretable rules, sizes, and validation checks

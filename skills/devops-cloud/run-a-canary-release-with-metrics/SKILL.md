@@ -1,9 +1,11 @@
 ---
 name: run-a-canary-release-with-metrics
 description: Release a build to a small traffic slice and promote it only when latency and error budgets hold. Use when the user wants to validate a new build in production before a full rollout.
-domain: devops-cloud
-tags: [canary, release-metrics, slo, rollout]
-triggers: ["canary release with metrics", "run a metrics gated canary", "canary traffic rollout"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: canary, release-metrics, slo, rollout
+  triggers: canary release with metrics; run a metrics gated canary; canary traffic rollout
 ---
 
 # Release a build to a small traffic slice and promote it only when latency and error budgets hold

@@ -1,9 +1,11 @@
 ---
 name: build-a-compliance-checklist
 description: Build a compliance checklist with one actionable line per obligation and an owner for each. Use when the user wants a checklist that makes an ongoing compliance obligation manageable.
-domain: legal-compliance
-tags: [checklist, obligations, governance]
-triggers: ["build a compliance checklist", "turn compliance duties into a checklist", "ongoing compliance tasks with owners"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: checklist, obligations, governance
+  triggers: build a compliance checklist; turn compliance duties into a checklist; ongoing compliance tasks with owners
 ---
 
 # Build a compliance checklist with one actionable line per obligation and an owner for each

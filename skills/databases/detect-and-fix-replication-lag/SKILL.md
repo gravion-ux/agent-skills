@@ -1,9 +1,11 @@
 ---
 name: detect-and-fix-replication-lag
 description: Diagnose replication lag from workload, network, and replica state before applying a fix. Use when the user needs to find why a database replica is falling behind.
-domain: databases
-tags: [replication-lag, monitoring, performance]
-triggers: ["detect replication lag", "fix database replica lag", "troubleshoot replication delay"]
+license: MIT
+metadata:
+  domain: databases
+  tags: replication-lag, monitoring, performance
+  triggers: detect replication lag; fix database replica lag; troubleshoot replication delay
 ---
 
 # Diagnose replication lag from workload, network, and replica state before applying a fix

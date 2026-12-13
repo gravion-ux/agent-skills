@@ -1,9 +1,11 @@
 ---
 name: set-up-a-build-system-for-a-new-service
 description: Set up a new service build with reproducible commands, dependency locking, and CI parity. Use when the user wants a new service to have a reliable local and CI build.
-domain: software-engineering
-tags: [build-system, ci-parity, reproducibility]
-triggers: ["set up build system for service", "create reproducible service build", "bootstrap new service build"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: build-system, ci-parity, reproducibility
+  triggers: set up build system for service; create reproducible service build; bootstrap new service build
 ---
 
 # Set up a new service build with reproducible commands, dependency locking, and CI parity

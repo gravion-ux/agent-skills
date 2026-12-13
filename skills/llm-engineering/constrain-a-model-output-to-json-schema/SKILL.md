@@ -1,9 +1,11 @@
 ---
 name: constrain-a-model-output-to-json-schema
 description: Define a JSON schema, enforce it at the model boundary, and reject responses that violate it. Use when the user needs structured model output that downstream code can parse.
-domain: llm-engineering
-tags: [json-schema, structured-output, validation]
-triggers: ["llm json schema output", "llm structured output schema", "validate llm json output"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: json-schema, structured-output, validation
+  triggers: llm json schema output; llm structured output schema; validate llm json output
 ---
 
 # Define a JSON schema, enforce it at the model boundary, and reject responses that violate it

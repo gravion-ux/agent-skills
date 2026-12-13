@@ -1,9 +1,11 @@
 ---
 name: forecast-a-time-series-baseline
 description: Forecast a time series with a reproducible baseline and honest backtest error. Use when the user needs a transparent baseline forecast and error estimate.
-domain: data-analysis
-tags: [forecasting, baseline-model, backtesting]
-triggers: ["baseline time series forecast", "forecast time series baseline", "backtest a simple forecast"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: forecasting, baseline-model, backtesting
+  triggers: baseline time series forecast; forecast time series baseline; backtest a simple forecast
 ---
 
 # Forecast a time series with a reproducible baseline and honest backtest error

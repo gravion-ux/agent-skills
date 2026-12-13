@@ -1,9 +1,11 @@
 ---
 name: mock-an-external-dependency
 description: Mock an external dependency with a controlled stub so tests never call the real service. Use when the user wants to test code that calls a third-party service without network access.
-domain: testing-qa
-tags: [mocking, stubbing, test-doubles]
-triggers: ["mock an external dependency", "stub a third-party service", "replace api call with a mock"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: mocking, stubbing, test-doubles
+  triggers: mock an external dependency; stub a third-party service; replace api call with a mock
 ---
 
 # Mock an external dependency with a controlled stub so tests never call the real service

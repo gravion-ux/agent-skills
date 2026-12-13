@@ -1,9 +1,11 @@
 ---
 name: write-an-incident-response-playbook
 description: Write an incident-response playbook with decision points, containment actions, and recovery checks. Use when the user needs a repeatable response plan for a specific security incident type.
-domain: security
-tags: [incident-response, playbook, recovery]
-triggers: ["write an incident response playbook", "prepare a security incident runbook", "plan containment and recovery for a breach"]
+license: MIT
+metadata:
+  domain: security
+  tags: incident-response, playbook, recovery
+  triggers: write an incident response playbook; prepare a security incident runbook; plan containment and recovery for a breach
 ---
 
 # Write an incident-response playbook with decision points, containment actions, and recovery checks

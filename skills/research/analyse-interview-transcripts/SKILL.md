@@ -1,9 +1,11 @@
 ---
 name: analyse-interview-transcripts
 description: Analyse interview transcripts by coding themes, contradictions, and supporting quotes. Use when the user needs a defensible qualitative analysis of completed interview transcripts.
-domain: research
-tags: [transcript-analysis, qualitative-findings, participant-evidence]
-triggers: ["interview transcript analysis", "analyse interview transcripts"]
+license: MIT
+metadata:
+  domain: research
+  tags: transcript-analysis, qualitative-findings, participant-evidence
+  triggers: interview transcript analysis; analyse interview transcripts
 ---
 
 # Analyse interview transcripts by coding themes, contradictions, and supporting quotes

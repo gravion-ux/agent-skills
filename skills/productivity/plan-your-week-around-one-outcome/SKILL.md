@@ -1,9 +1,11 @@
 ---
 name: plan-your-week-around-one-outcome
 description: Choose one weekly outcome and schedule the work that can actually produce it. Use when the user wants the coming week organised around a single meaningful result.
-domain: productivity
-tags: [weekly-planning, outcomes, focus]
-triggers: ["plan my week around one outcome", "one outcome for the week", "weekly outcome plan"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: weekly-planning, outcomes, focus
+  triggers: plan my week around one outcome; one outcome for the week; weekly outcome plan
 ---
 
 # Choose one weekly outcome and schedule the work that can actually produce it

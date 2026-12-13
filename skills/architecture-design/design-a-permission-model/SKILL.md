@@ -1,9 +1,11 @@
 ---
 name: design-a-permission-model
 description: Design a permission model with roles, resource scopes, deny rules, and auditable checks. Use when the user needs to control which identities can perform actions on protected resources.
-domain: architecture-design
-tags: [permissions, authorization, access-control]
-triggers: ["permission model design", "role based access architecture", "resource authorization policy"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: permissions, authorization, access-control
+  triggers: permission model design; role based access architecture; resource authorization policy
 ---
 
 # Design a permission model with roles, resource scopes, deny rules, and auditable checks

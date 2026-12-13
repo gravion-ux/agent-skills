@@ -1,9 +1,11 @@
 ---
 name: cache-a-database-query-safely
 description: Cache database query results safely with explicit invalidation and freshness bounds. Use when the user wants to reduce repeated database reads without serving stale data.
-domain: databases
-tags: [query-cache, caching, invalidation]
-triggers: ["cache a database query safely", "database query caching", "invalidate cached query results"]
+license: MIT
+metadata:
+  domain: databases
+  tags: query-cache, caching, invalidation
+  triggers: cache a database query safely; database query caching; invalidate cached query results
 ---
 
 # Cache database query results safely with explicit invalidation and freshness bounds

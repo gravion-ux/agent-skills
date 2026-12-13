@@ -1,9 +1,11 @@
 ---
 name: reduce-coupling-between-modules
 description: Replace direct module dependencies with a narrow interface that preserves existing behavior. Use when the user wants one code module to depend less on another.
-domain: software-engineering
-tags: [coupling, interfaces, modularization]
-triggers: ["reduce module coupling", "introduce a narrow module interface"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: coupling, interfaces, modularization
+  triggers: reduce module coupling; introduce a narrow module interface
 ---
 
 # Replace direct module dependencies with a narrow interface that preserves existing behavior

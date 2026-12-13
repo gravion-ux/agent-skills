@@ -1,9 +1,11 @@
 ---
 name: write-a-release-note-for-users
 description: Explain a release's user-visible changes, impact, and required action in plain language. Use when the user wants release notes that tell customers what changed and what to do.
-domain: documentation
-tags: [release-notes, customers, upgrade-actions]
-triggers: ["user release notes", "write user release notes", "release note for customers"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: release-notes, customers, upgrade-actions
+  triggers: user release notes; write user release notes; release note for customers
 ---
 
 # Explain a release's user-visible changes, impact, and required action in plain language

@@ -1,9 +1,11 @@
 ---
 name: write-microcopy-for-a-button
 description: Write button microcopy that names the action and sets a truthful expectation. Use when the user needs concise labels for a specific interface action.
-domain: design-ux
-tags: [microcopy, button-copy, interface-writing, ux-copy]
-triggers: ["button microcopy", "write microcopy for a button", "label a ui button action"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: microcopy, button-copy, interface-writing, ux-copy
+  triggers: button microcopy; write microcopy for a button; label a ui button action
 ---
 
 # Write button microcopy that names the action and sets a truthful expectation

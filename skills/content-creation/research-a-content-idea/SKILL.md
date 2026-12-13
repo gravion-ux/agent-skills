@@ -1,9 +1,11 @@
 ---
 name: research-a-content-idea
 description: Gather sourced evidence for a content idea and turn it into an annotated research brief. Use when the user needs reliable facts and examples to support a piece about a specific idea.
-domain: content-creation
-tags: [research, source-verification, content-brief]
-triggers: ["research a content idea", "find sources for my article", "research before writing"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: research, source-verification, content-brief
+  triggers: research a content idea; find sources for my article; research before writing
 ---
 
 # Gather sourced evidence for a content idea and turn it into an annotated research brief

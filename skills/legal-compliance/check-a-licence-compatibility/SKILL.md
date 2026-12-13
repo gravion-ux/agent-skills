@@ -1,9 +1,11 @@
 ---
 name: check-a-licence-compatibility
 description: Check licence compatibility by tracing what each licence permits and forbids in combination. Use when the user wants to know whether two licences or components can legally be combined.
-domain: legal-compliance
-tags: [licensing, compatibility, compliance]
-triggers: ["check licence compatibility", "can I combine these two open source licences", "licence obligations conflict in my stack"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: licensing, compatibility, compliance
+  triggers: check licence compatibility; can I combine these two open source licences; licence obligations conflict in my stack
 ---
 
 # Check licence compatibility by tracing what each licence permits and forbids in combination

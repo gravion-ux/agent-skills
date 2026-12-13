@@ -1,9 +1,11 @@
 ---
 name: handle-touch-gestures-safely
 description: Implement touch gestures with bounded movement, conflict checks, and reversible actions. Use when the user needs to add a gesture to a mobile or desktop app.
-domain: mobile-desktop
-tags: [touch-input, gestures, interaction]
-triggers: ["touch gesture handling", "add a safe touch gesture", "test app swipe gestures"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: touch-input, gestures, interaction
+  triggers: touch gesture handling; add a safe touch gesture; test app swipe gestures
 ---
 
 # Implement touch gestures with bounded movement, conflict checks, and reversible actions

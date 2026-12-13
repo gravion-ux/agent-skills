@@ -1,9 +1,11 @@
 ---
 name: handle-a-deadlock
 description: Resolve a database deadlock from evidence, a minimal transaction fix, and a regression test. Use when the user needs to diagnose and prevent recurring database deadlocks.
-domain: databases
-tags: [deadlocks, locking, transactions]
-triggers: ["handle a database deadlock", "fix SQL deadlock", "diagnose transaction deadlock"]
+license: MIT
+metadata:
+  domain: databases
+  tags: deadlocks, locking, transactions
+  triggers: handle a database deadlock; fix SQL deadlock; diagnose transaction deadlock
 ---
 
 # Resolve a database deadlock from evidence, a minimal transaction fix, and a regression test

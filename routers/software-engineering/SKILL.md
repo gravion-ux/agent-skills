@@ -1,9 +1,11 @@
 ---
 name: router-software-engineering
 description: Route work in the Software engineering domain to the right leaf skill. Use when a task clearly belongs to software-engineering.
-domain: software-engineering
-tags: [router, routing, software-engineering]
-triggers: ["route a software-engineering task", "which software-engineering skill should I use"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: router, routing, software-engineering
+  triggers: route a software-engineering task; which software-engineering skill should I use
 ---
 
 # Software engineering router

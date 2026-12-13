@@ -1,9 +1,11 @@
 ---
 name: reduce-javascript-bundle-size
 description: Reduce a frontend JavaScript bundle by locating heavy modules and deferring noncritical code. Use when the user wants a website's JavaScript download or parse cost reduced.
-domain: web-development
-tags: [bundle-size, code-splitting, frontend-performance]
-triggers: ["javascript bundle size reduction", "shrink a frontend javascript bundle", "split a large web javascript chunk"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: bundle-size, code-splitting, frontend-performance
+  triggers: javascript bundle size reduction; shrink a frontend javascript bundle; split a large web javascript chunk
 ---
 
 # Reduce a frontend JavaScript bundle by locating heavy modules and deferring noncritical code

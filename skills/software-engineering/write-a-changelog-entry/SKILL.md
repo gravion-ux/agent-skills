@@ -1,9 +1,11 @@
 ---
 name: write-a-changelog-entry
 description: Write a concise changelog entry that explains user-visible changes and links each change to its source. Use when the user wants a release changelog entry for shipped changes.
-domain: software-engineering
-tags: [changelog, release-notes, documentation]
-triggers: ["write a changelog entry", "document user visible release changes"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: changelog, release-notes, documentation
+  triggers: write a changelog entry; document user visible release changes
 ---
 
 # Write a concise changelog entry that explains user-visible changes and links each change to its source

@@ -1,9 +1,11 @@
 ---
 name: upscale-and-clean-up-a-raster-image
 description: Upscale and clean a raster image while preserving detail and checking for generated artifacts. Use when the user needs a noisy or low-resolution still image prepared for larger display.
-domain: image-visual
-tags: [image-upscaling, restoration, raster-cleanup]
-triggers: ["upscale and clean up an image", "restore a low-resolution photo", "denoise and enlarge a raster image"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: image-upscaling, restoration, raster-cleanup
+  triggers: upscale and clean up an image; restore a low-resolution photo; denoise and enlarge a raster image
 ---
 
 # Upscale and clean a raster image while preserving detail and checking for generated artifacts

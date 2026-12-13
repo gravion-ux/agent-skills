@@ -1,9 +1,11 @@
 ---
 name: run-a-competitive-landscape-scan
 description: Run a competitive landscape scan across categories, substitutes, and positioning. Use when the user needs an up-to-date view of competitors and alternative offerings.
-domain: research
-tags: [competitive-landscape, market-scan, positioning]
-triggers: ["competitive landscape scan", "scan the competitive landscape"]
+license: MIT
+metadata:
+  domain: research
+  tags: competitive-landscape, market-scan, positioning
+  triggers: competitive landscape scan; scan the competitive landscape
 ---
 
 # Run a competitive landscape scan across categories, substitutes, and positioning

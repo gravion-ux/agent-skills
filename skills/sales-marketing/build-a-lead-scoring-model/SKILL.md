@@ -1,9 +1,11 @@
 ---
 name: build-a-lead-scoring-model
 description: Build a lead scoring model from the actions that have actually preceded a purchase. Use when the user wants to prioritise leads by likelihood to buy.
-domain: sales-marketing
-tags: [scoring, leads, model]
-triggers: ["build a lead scoring model", "score leads by likelihood to buy", "prioritise our lead list"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: scoring, leads, model
+  triggers: build a lead scoring model; score leads by likelihood to buy; prioritise our lead list
 ---
 
 # Build a lead scoring model from the actions that have actually preceded a purchase

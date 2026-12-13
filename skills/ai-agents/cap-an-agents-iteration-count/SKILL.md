@@ -1,9 +1,11 @@
 ---
 name: cap-an-agents-iteration-count
 description: Cap an agent's iterations at a fixed maximum and stop for a named reason before the loop is exhausted. Use when the user needs an agent loop to end at a predictable iteration limit.
-domain: ai-agents
-tags: [iteration-cap, loop-control, termination]
-triggers: ["cap agent iterations", "stop an AI agent loop", "limit agent loop cycles"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: iteration-cap, loop-control, termination
+  triggers: cap agent iterations; stop an AI agent loop; limit agent loop cycles
 ---
 
 # Cap an agent's iterations at a fixed maximum and stop for a named reason before the loop is exhausted

@@ -1,9 +1,11 @@
 ---
 name: clean-and-deduplicate-training-data
 description: Remove corrupt records, resolve label conflicts, and deduplicate training rows without altering valid examples. Use when the user needs to repair dirty records and remove repeated training examples.
-domain: ml-model-training
-tags: [data-cleaning, deduplication, label-quality]
-triggers: ["clean and deduplicate training data", "deduplicate ml dataset", "clean training rows"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: data-cleaning, deduplication, label-quality
+  triggers: clean and deduplicate training data; deduplicate ml dataset; clean training rows
 ---
 
 # Remove corrupt records, resolve label conflicts, and deduplicate training rows without altering valid examples

@@ -1,9 +1,11 @@
 ---
 name: improve-a-codebase-readme
 description: Improve a codebase README with verified setup usage architecture and maintenance guidance. Use when the user wants a repository README corrected or expanded for contributors.
-domain: code-quality
-tags: [readme, documentation, developer-experience, code-quality]
-triggers: ["improve codebase readme", "fix repository readme", "contributor readme review"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: readme, documentation, developer-experience, code-quality
+  triggers: improve codebase readme; fix repository readme; contributor readme review
 ---
 
 # Improve a codebase README with verified setup usage architecture and maintenance guidance

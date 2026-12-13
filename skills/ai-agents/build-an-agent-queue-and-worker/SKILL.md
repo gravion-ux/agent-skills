@@ -1,9 +1,11 @@
 ---
 name: build-an-agent-queue-and-worker
 description: Build a queue and worker system that processes agent jobs reliably without duplicate execution. Use when the user needs agent requests processed asynchronously by background workers.
-domain: ai-agents
-tags: [job-queues, workers, throughput]
-triggers: ["agent queue and worker", "queue agent jobs for background processing", "build a worker queue for agents"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: job-queues, workers, throughput
+  triggers: agent queue and worker; queue agent jobs for background processing; build a worker queue for agents
 ---
 
 # Build a queue and worker system that processes agent jobs reliably without duplicate execution

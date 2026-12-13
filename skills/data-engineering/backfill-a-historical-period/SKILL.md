@@ -1,9 +1,11 @@
 ---
 name: backfill-a-historical-period
 description: Backfill a historical period safely by isolating the run and proving the result. Use when the user wants to reload historical data into a warehouse table.
-domain: data-engineering
-tags: [backfill, history, warehouse]
-triggers: ["backfill a historical period", "reload historic warehouse data", "rewrite old table partitions"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: backfill, history, warehouse
+  triggers: backfill a historical period; reload historic warehouse data; rewrite old table partitions
 ---
 
 # Backfill a historical period safely by isolating the run and proving the result

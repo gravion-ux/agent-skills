@@ -1,9 +1,11 @@
 ---
 name: write-a-landing-page-outline
 description: Write a landing page outline that answers the objections in the order they arise. Use when the user wants the structure of a landing page before writing the copy.
-domain: sales-marketing
-tags: [landing-page, outline, structure]
-triggers: ["write a landing page outline", "structure for a landing page", "what sections a landing page needs"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: landing-page, outline, structure
+  triggers: write a landing page outline; structure for a landing page; what sections a landing page needs
 ---
 
 # Write a landing page outline that answers the objections in the order they arise

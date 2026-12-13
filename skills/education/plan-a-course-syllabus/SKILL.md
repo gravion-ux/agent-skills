@@ -1,9 +1,11 @@
 ---
 name: plan-a-course-syllabus
 description: Plan a course syllabus that maps each week to an objective and an assessed outcome. Use when the user is designing the outline for a course or a teaching block.
-domain: education
-tags: [syllabus, curriculum, planning]
-triggers: ["plan a course syllabus", "outline for a course I teach", "sequence the topics of a class"]
+license: MIT
+metadata:
+  domain: education
+  tags: syllabus, curriculum, planning
+  triggers: plan a course syllabus; outline for a course I teach; sequence the topics of a class
 ---
 
 # Plan a course syllabus that maps each week to an objective and an assessed outcome

@@ -1,9 +1,11 @@
 ---
 name: debug-a-looping-agent
 description: Debug a looping agent by finding the repeated state, the unmet exit condition and the smallest corrective change. Use when the user needs to diagnose an AI agent that repeats the same cycle.
-domain: ai-agents
-tags: [debugging, loop-analysis, diagnostics]
-triggers: ["debug a looping agent", "an AI agent keeps repeating itself", "find why an agent won't stop"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: debugging, loop-analysis, diagnostics
+  triggers: debug a looping agent; an AI agent keeps repeating itself; find why an agent won't stop
 ---
 
 # Debug a looping agent by finding the repeated state, the unmet exit condition and the smallest corrective change

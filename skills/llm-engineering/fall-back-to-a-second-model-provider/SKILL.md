@@ -1,9 +1,11 @@
 ---
 name: fall-back-to-a-second-model-provider
 description: Route failed requests to a second provider while preserving the output contract and side-effect safety. Use when the user needs provider failover for an llm application.
-domain: llm-engineering
-tags: [provider-fallback, failover, resilience]
-triggers: ["fallback llm provider", "switch llm provider on failure", "second llm provider failover"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: provider-fallback, failover, resilience
+  triggers: fallback llm provider; switch llm provider on failure; second llm provider failover
 ---
 
 # Route failed requests to a second provider while preserving the output contract and side-effect safety

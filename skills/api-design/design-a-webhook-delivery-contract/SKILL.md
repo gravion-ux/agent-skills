@@ -1,9 +1,11 @@
 ---
 name: design-a-webhook-delivery-contract
 description: Defines webhook events, signed deliveries, retries, ordering, and consumer handling. Use when the user needs an API to notify external systems about domain events.
-domain: api-design
-tags: [webhooks, event-delivery, signatures]
-triggers: ["webhook delivery contract", "design signed webhooks", "define webhook retry behavior"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: webhooks, event-delivery, signatures
+  triggers: webhook delivery contract; design signed webhooks; define webhook retry behavior
 ---
 
 # Defines webhook events, signed deliveries, retries, ordering, and consumer handling

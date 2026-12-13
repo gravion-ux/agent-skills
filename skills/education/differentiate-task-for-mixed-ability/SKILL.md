@@ -1,9 +1,11 @@
 ---
 name: differentiate-task-for-mixed-ability
 description: Differentiate a task for mixed ability by keeping the outcome shared and the support different. Use when the user is teaching one task to a group with different levels.
-domain: education
-tags: [differentiation, mixed-ability, scaffolding]
-triggers: ["differentiate a task for mixed ability", "same task for different levels", "support and extension for one worksheet"]
+license: MIT
+metadata:
+  domain: education
+  tags: differentiation, mixed-ability, scaffolding
+  triggers: differentiate a task for mixed ability; same task for different levels; support and extension for one worksheet
 ---
 
 # Differentiate a task for mixed ability by keeping the outcome shared and the support different

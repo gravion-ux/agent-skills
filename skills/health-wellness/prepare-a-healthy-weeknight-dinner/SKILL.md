@@ -1,9 +1,11 @@
 ---
 name: prepare-a-healthy-weeknight-dinner
 description: Prepare a healthy weeknight dinner in the time available without complicated techniques. Use when the user wants a healthy dinner that is quick on an ordinary evening.
-domain: health-wellness
-tags: [dinner, healthy, quick]
-triggers: ["healthy weeknight dinner", "quick healthy dinner after work", "simple healthy evening meal"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: dinner, healthy, quick
+  triggers: healthy weeknight dinner; quick healthy dinner after work; simple healthy evening meal
 ---
 
 # Prepare a healthy weeknight dinner in the time available without complicated techniques

@@ -1,9 +1,11 @@
 ---
 name: design-an-onboarding-flow
 description: Design an onboarding flow that teaches the core task while minimizing premature requests. Use when the user needs a first-run journey that creates value before asking for commitment.
-domain: design-ux
-tags: [onboarding, activation, first-run, consent]
-triggers: ["onboarding flow", "design an onboarding flow", "improve first run onboarding"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: onboarding, activation, first-run, consent
+  triggers: onboarding flow; design an onboarding flow; improve first run onboarding
 ---
 
 # Design an onboarding flow that teaches the core task while minimizing premature requests

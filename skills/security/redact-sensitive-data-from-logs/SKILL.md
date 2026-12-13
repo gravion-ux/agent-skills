@@ -1,9 +1,11 @@
 ---
 name: redact-sensitive-data-from-logs
 description: Remove secrets and personal data from log output at the point of writing it. Use when the user wants to stop sensitive values reaching a log store or a third party collector.
-domain: security
-tags: [logging, redaction, privacy]
-triggers: ["redact sensitive data from logs", "strip secrets from log output", "mask personal data before logging"]
+license: MIT
+metadata:
+  domain: security
+  tags: logging, redaction, privacy
+  triggers: redact sensitive data from logs; strip secrets from log output; mask personal data before logging
 ---
 
 # Remove secrets and personal data from log output at the point of writing it

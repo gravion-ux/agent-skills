@@ -1,9 +1,11 @@
 ---
 name: implement-a-blackboard-pattern-for-agents
 description: Implement a shared blackboard that lets agents coordinate through observable work items. Use when the user needs multiple agents to cooperate through shared state instead of direct calls.
-domain: ai-agents
-tags: [blackboard, shared-state, coordination]
-triggers: ["agent blackboard pattern", "coordinate agents with a blackboard", "shared blackboard for agents"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: blackboard, shared-state, coordination
+  triggers: agent blackboard pattern; coordinate agents with a blackboard; shared blackboard for agents
 ---
 
 # Implement a shared blackboard that lets agents coordinate through observable work items

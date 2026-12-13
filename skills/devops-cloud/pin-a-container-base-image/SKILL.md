@@ -1,9 +1,11 @@
 ---
 name: pin-a-container-base-image
 description: Pin a container base image to an immutable digest and update it through a controlled rebuild. Use when the user wants to remove mutable image tags from a container build.
-domain: devops-cloud
-tags: [base-image, digest-pinning, container, dependency]
-triggers: ["pin a container base image", "replace an image tag with a digest", "pin a docker base image digest"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: base-image, digest-pinning, container, dependency
+  triggers: pin a container base image; replace an image tag with a digest; pin a docker base image digest
 ---
 
 # Pin a container base image to an immutable digest and update it through a controlled rebuild

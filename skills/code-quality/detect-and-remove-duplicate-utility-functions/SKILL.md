@@ -1,9 +1,11 @@
 ---
 name: detect-and-remove-duplicate-utility-functions
 description: Detect duplicate utility functions and consolidate them into one tested shared helper. Use when the user wants overlapping helper functions found and merged safely.
-domain: code-quality
-tags: [utilities, duplication, helpers, code-quality]
-triggers: ["duplicate utility functions", "merge overlapping helpers", "find redundant helpers"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: utilities, duplication, helpers, code-quality
+  triggers: duplicate utility functions; merge overlapping helpers; find redundant helpers
 ---
 
 # Detect duplicate utility functions and consolidate them into one tested shared helper

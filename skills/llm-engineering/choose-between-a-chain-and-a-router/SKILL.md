@@ -1,9 +1,11 @@
 ---
 name: choose-between-a-chain-and-a-router
 description: Choose a chain or router by comparing task predictability, routing accuracy, and operating cost. Use when the user needs to select between a fixed LLM pipeline and a model-based router.
-domain: llm-engineering
-tags: [routing, architecture, model-selection, cost]
-triggers: ["chain or router", "choose llm routing architecture", "compare chain and router"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: routing, architecture, model-selection, cost
+  triggers: chain or router; choose llm routing architecture; compare chain and router
 ---
 
 # Choose a chain or router by comparing task predictability, routing accuracy, and operating cost

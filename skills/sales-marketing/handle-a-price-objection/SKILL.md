@@ -1,9 +1,11 @@
 ---
 name: handle-a-price-objection
 description: Handle a price objection by returning the conversation to the value and the alternatives. Use when the user hears that a prospect considers the price too high.
-domain: sales-marketing
-tags: [objection, pricing, sales]
-triggers: ["handle a price objection", "prospect says it is too expensive", "respond to a budget complaint"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: objection, pricing, sales
+  triggers: handle a price objection; prospect says it is too expensive; respond to a budget complaint
 ---
 
 # Handle a price objection by returning the conversation to the value and the alternatives

@@ -1,9 +1,11 @@
 ---
 name: let-an-agent-act-on-a-scheduled-check
 description: Let an agent act on a scheduled check only when a defined condition and authorization both hold. Use when the user wants periodic agent checks that act only on meaningful state changes.
-domain: ai-agents
-tags: [scheduled-checks, conditions, automation]
-triggers: ["scheduled agent check", "let an agent act on a condition", "automate a periodic agent check"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: scheduled-checks, conditions, automation
+  triggers: scheduled agent check; let an agent act on a condition; automate a periodic agent check
 ---
 
 # Let an agent act on a scheduled check only when a defined condition and authorization both hold

@@ -1,9 +1,11 @@
 ---
 name: plan-a-week-of-meals
 description: Plan a week of meals that works with the household's time, budget and preferences. Use when the user wants a meal plan for the week ahead.
-domain: health-wellness
-tags: [meal-plan, weekly, planning]
-triggers: ["plan a week of meals", "weekly meal plan for my household", "what should we eat this week"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: meal-plan, weekly, planning
+  triggers: plan a week of meals; weekly meal plan for my household; what should we eat this week
 ---
 
 # Plan a week of meals that works with the household's time, budget and preferences

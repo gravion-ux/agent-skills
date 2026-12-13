@@ -1,9 +1,11 @@
 ---
 name: cache-a-computed-result-safely
 description: Cache a computed result with explicit keys, invalidation rules, concurrency control, and eviction limits. Use when the user wants repeated computation reduced without serving stale results.
-domain: software-engineering
-tags: [caching, invalidation, concurrency]
-triggers: ["cache a computed result safely", "design a concurrent result cache"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: caching, invalidation, concurrency
+  triggers: cache a computed result safely; design a concurrent result cache
 ---
 
 # Cache a computed result with explicit keys, invalidation rules, concurrency control, and eviction limits

@@ -1,9 +1,11 @@
 ---
 name: measure-tail-latency-not-just-averages
 description: Measure tail latency with percentiles, exemplars, and enough samples to reveal rare slowness. Use when the user needs to find slow requests hidden by average latency metrics.
-domain: observability
-tags: [latency, percentiles, histogram]
-triggers: ["measure tail latency not averages", "p99 latency analysis", "find slow request tail"]
+license: MIT
+metadata:
+  domain: observability
+  tags: latency, percentiles, histogram
+  triggers: measure tail latency not averages; p99 latency analysis; find slow request tail
 ---
 
 # Measure tail latency with percentiles, exemplars, and enough samples to reveal rare slowness

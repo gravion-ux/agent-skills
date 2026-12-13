@@ -1,9 +1,11 @@
 ---
 name: prepare-data-for-a-stakeholder-review
 description: Prepare a stakeholder-ready data brief with decision context, evidence, and explicit caveats. Use when the user needs to present analytical evidence for a stakeholder decision.
-domain: data-analysis
-tags: [stakeholder-brief, decision-memo, data-communication]
-triggers: ["data for stakeholder review", "prepare stakeholder data brief", "make analysis decision ready"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: stakeholder-brief, decision-memo, data-communication
+  triggers: data for stakeholder review; prepare stakeholder data brief; make analysis decision ready
 ---
 
 # Prepare a stakeholder-ready data brief with decision context, evidence, and explicit caveats

@@ -1,9 +1,11 @@
 ---
 name: write-a-clear-email
 description: Write an email whose ask, context and next step are clear in the first three lines. Use when the user wants to send an email that will not need a follow-up question.
-domain: communication
-tags: [email, writing, clarity]
-triggers: ["write a clear email", "email that explains what I need", "draft a professional email"]
+license: MIT
+metadata:
+  domain: communication
+  tags: email, writing, clarity
+  triggers: write a clear email; email that explains what I need; draft a professional email
 ---
 
 # Write an email whose ask, context and next step are clear in the first three lines

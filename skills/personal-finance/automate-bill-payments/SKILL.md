@@ -1,9 +1,11 @@
 ---
 name: automate-bill-payments
 description: Set up automated bill payments so bills leave on time without manual effort. Use when the user wants recurring bills to be paid automatically and on schedule.
-domain: personal-finance
-tags: [bills, automation, scheduling]
-triggers: ["automate my bill payments", "set up automatic recurring payments", "schedule my bills so they always land"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: bills, automation, scheduling
+  triggers: automate my bill payments; set up automatic recurring payments; schedule my bills so they always land
 ---
 
 # Set up automated bill payments so bills leave on time without manual effort

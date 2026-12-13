@@ -1,9 +1,11 @@
 ---
 name: prepare-a-labelled-dataset
 description: Assemble a legally usable labelled dataset with consistent labels and documented sources. Use when the user needs to assemble a legally usable dataset with consistent labels.
-domain: ml-model-training
-tags: [labelled-data, data-preparation, data-provenance]
-triggers: ["prepare labelled dataset", "build labelled training data", "assemble labeled dataset"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: labelled-data, data-preparation, data-provenance
+  triggers: prepare labelled dataset; build labelled training data; assemble labeled dataset
 ---
 
 # Assemble a legally usable labelled dataset with consistent labels and documented sources

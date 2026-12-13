@@ -1,9 +1,11 @@
 ---
 name: hang-a-shelf-level
 description: Hang a shelf level by finding solid fixings and checking the level before drilling. Use when the user wants to put a shelf or a wall-mounted item on a wall.
-domain: home-diy
-tags: [shelving, drilling, levels]
-triggers: ["hang a shelf level", "fix a shelf to the wall properly", "shelf that does not sag"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: shelving, drilling, levels
+  triggers: hang a shelf level; fix a shelf to the wall properly; shelf that does not sag
 ---
 
 # Hang a shelf level by finding solid fixings and checking the level before drilling

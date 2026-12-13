@@ -1,9 +1,11 @@
 ---
 name: run-a-data-governance-review
 description: Review a dataset's ownership, retention, access and compliance evidence before production sign-off. Use when the user wants a governance review of a dataset before or after it goes live.
-domain: data-engineering
-tags: [data-governance, compliance, risk-review]
-triggers: ["data governance review", "review dataset governance", "compliance sign-off for data"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: data-governance, compliance, risk-review
+  triggers: data governance review; review dataset governance; compliance sign-off for data
 ---
 
 # Review a dataset's ownership, retention, access and compliance evidence before production sign-off

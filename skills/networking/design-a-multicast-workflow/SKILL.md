@@ -1,9 +1,11 @@
 ---
 name: design-a-multicast-workflow
 description: Design a multicast workflow with group scope, source validation, and measured delivery. Use when the user needs one-to-many distribution across a network with defined group membership.
-domain: networking
-tags: [multicast, streaming, group-traffic, network-design]
-triggers: ["design a multicast workflow", "set up multicast group delivery", "stream one to many over multicast"]
+license: MIT
+metadata:
+  domain: networking
+  tags: multicast, streaming, group-traffic, network-design
+  triggers: design a multicast workflow; set up multicast group delivery; stream one to many over multicast
 ---
 
 # Design a multicast workflow with group scope, source validation, and measured delivery

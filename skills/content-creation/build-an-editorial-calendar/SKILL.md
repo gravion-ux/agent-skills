@@ -1,9 +1,11 @@
 ---
 name: build-an-editorial-calendar
 description: Map planned posts onto a dated editorial calendar with owners and channels. Use when the user wants a publishing schedule for upcoming content.
-domain: content-creation
-tags: [editorial-calendar, planning, scheduling]
-triggers: ["build an editorial calendar", "content calendar for my blog", "plan my publishing schedule"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: editorial-calendar, planning, scheduling
+  triggers: build an editorial calendar; content calendar for my blog; plan my publishing schedule
 ---
 
 # Map planned posts onto a dated editorial calendar with owners and channels

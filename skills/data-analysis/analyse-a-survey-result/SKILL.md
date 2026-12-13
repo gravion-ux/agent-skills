@@ -1,9 +1,11 @@
 ---
 name: analyse-a-survey-result
 description: Analyze survey results with sampling caveats, subgroup checks, and question-level clarity. Use when the user needs to interpret responses collected through a survey.
-domain: data-analysis
-tags: [survey-analysis, respondent-data, subgroup-comparison]
-triggers: ["survey result analysis", "analyse survey responses", "summarize survey findings"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: survey-analysis, respondent-data, subgroup-comparison
+  triggers: survey result analysis; analyse survey responses; summarize survey findings
 ---
 
 # Analyze survey results with sampling caveats, subgroup checks, and question-level clarity

@@ -1,9 +1,11 @@
 ---
 name: set-up-an-emergency-fund
 description: Set up an emergency fund sized to the real cost of losing income for several months. Use when the user wants a buffer to cover unexpected costs or a sudden loss of income.
-domain: personal-finance
-tags: [emergency-fund, savings, safety]
-triggers: ["set up an emergency fund", "how much should my emergency buffer be", "start a cash buffer for surprises"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: emergency-fund, savings, safety
+  triggers: set up an emergency fund; how much should my emergency buffer be; start a cash buffer for surprises
 ---
 
 # Set up an emergency fund sized to the real cost of losing income for several months

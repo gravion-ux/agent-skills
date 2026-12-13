@@ -1,9 +1,11 @@
 ---
 name: plan-a-skill-catalogue-growth
 description: Plan catalogue growth by finding the repeated tasks that are missing a skill. Use when the user wants to grow a skill catalogue in a way that pays for itself.
-domain: agent-tooling-meta
-tags: [growth, planning, catalogue]
-triggers: ["plan skill catalogue growth", "which skills should we write next", "expand our skill library deliberately"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: growth, planning, catalogue
+  triggers: plan skill catalogue growth; which skills should we write next; expand our skill library deliberately
 ---
 
 # Plan catalogue growth by finding the repeated tasks that are missing a skill

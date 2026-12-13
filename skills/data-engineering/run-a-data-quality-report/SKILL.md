@@ -1,9 +1,11 @@
 ---
 name: run-a-data-quality-report
 description: Produce a data quality report covering freshness, row counts, schema drift and null rates. Use when the user wants evidence about whether a pipeline output is fit to consume.
-domain: data-engineering
-tags: [data-quality, data-observability, reporting]
-triggers: ["data quality report", "check pipeline output quality", "freshness and row count checks"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: data-quality, data-observability, reporting
+  triggers: data quality report; check pipeline output quality; freshness and row count checks
 ---
 
 # Produce a data quality report covering freshness, row counts, schema drift and null rates

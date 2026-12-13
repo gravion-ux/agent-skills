@@ -1,9 +1,11 @@
 ---
 name: write-a-code-smell-triage-list
 description: Create a code smell triage list that ranks evidence impact effort and safe first fixes. Use when the user wants code smells collected prioritized into an actionable backlog.
-domain: code-quality
-tags: [technical-debt, triage, refactoring, code-quality]
-triggers: ["code smell triage", "prioritize code smells", "technical debt smell list"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: technical-debt, triage, refactoring, code-quality
+  triggers: code smell triage; prioritize code smells; technical debt smell list
 ---
 
 # Create a code smell triage list that ranks evidence impact effort and safe first fixes

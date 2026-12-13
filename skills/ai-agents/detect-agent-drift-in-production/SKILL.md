@@ -1,9 +1,11 @@
 ---
 name: detect-agent-drift-in-production
 description: Detect production agent drift by comparing live traces, outcomes, and costs against a trusted baseline. Use when the user needs to identify behavioral or quality drift in a running agent.
-domain: ai-agents
-tags: [drift-detection, production, observability]
-triggers: ["detect agent drift in production", "monitor an agent for behavior drift", "compare live agent traces to baseline"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: drift-detection, production, observability
+  triggers: detect agent drift in production; monitor an agent for behavior drift; compare live agent traces to baseline
 ---
 
 # Detect production agent drift by comparing live traces, outcomes, and costs against a trusted baseline

@@ -1,9 +1,11 @@
 ---
 name: run-a-weekly-quality-improvement-pass
 description: Run a weekly quality pass that selects one small debt item verifies it and records the result. Use when the user wants an agent to run a repeatable weekly code quality improvement.
-domain: code-quality
-tags: [weekly-quality, automation, technical-debt, code-quality]
-triggers: ["weekly quality improvement", "automated weekly code cleanup", "recurring quality pass"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: weekly-quality, automation, technical-debt, code-quality
+  triggers: weekly quality improvement; automated weekly code cleanup; recurring quality pass
 ---
 
 # Run a weekly quality pass that selects one small debt item verifies it and records the result

@@ -1,9 +1,11 @@
 ---
 name: set-up-a-local-development-environment
 description: Create a reproducible local setup that installs prerequisites and verifies the developer toolchain. Use when the user needs a consistent local environment for a repository.
-domain: dev-experience
-tags: [environment-setup, toolchain, onboarding]
-triggers: ["set up local development environment", "configure a reproducible dev environment", "prepare my local developer setup"]
+license: MIT
+metadata:
+  domain: dev-experience
+  tags: environment-setup, toolchain, onboarding
+  triggers: set up local development environment; configure a reproducible dev environment; prepare my local developer setup
 ---
 
 # Create a reproducible local setup that installs prerequisites and verifies the developer toolchain

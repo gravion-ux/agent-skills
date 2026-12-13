@@ -1,9 +1,11 @@
 ---
 name: scale-numeric-features
 description: Standardize or normalize numeric features consistently for training and inference. Use when the user needs consistent numeric scaling between training and serving.
-domain: ml-model-training
-tags: [feature-scaling, preprocessing, numerical-features]
-triggers: ["scale numeric features", "numeric feature scaling", "standardize ml inputs"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: feature-scaling, preprocessing, numerical-features
+  triggers: scale numeric features; numeric feature scaling; standardize ml inputs
 ---
 
 # Standardize or normalize numeric features consistently for training and inference

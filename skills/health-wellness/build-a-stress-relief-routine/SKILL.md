@@ -1,9 +1,11 @@
 ---
 name: build-a-stress-relief-routine
 description: Build a stress-relief routine with a short daily practice and a heavier-day fallback. Use when the user wants a repeatable way to manage everyday stress.
-domain: health-wellness
-tags: [stress, routine, recovery]
-triggers: ["build a stress relief routine", "daily practice to manage stress", "coping routine for stressful weeks"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: stress, routine, recovery
+  triggers: build a stress relief routine; daily practice to manage stress; coping routine for stressful weeks
 ---
 
 # Build a stress-relief routine with a short daily practice and a heavier-day fallback

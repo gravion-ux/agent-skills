@@ -1,9 +1,11 @@
 ---
 name: substitute-an-ingredient-in-a-recipe
 description: Substitute an ingredient in a recipe by matching its function rather than its name. Use when the user is missing an ingredient and wants to know what to use instead.
-domain: cooking-food
-tags: [substitution, ingredients, adaptation]
-triggers: ["substitute an ingredient in a recipe", "what can I use instead of this missing ingredient", "swap an ingredient without ruining the dish"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: substitution, ingredients, adaptation
+  triggers: substitute an ingredient in a recipe; what can I use instead of this missing ingredient; swap an ingredient without ruining the dish
 ---
 
 # Substitute an ingredient in a recipe by matching its function rather than its name

@@ -1,9 +1,11 @@
 ---
 name: set-up-a-cd-pipeline-with-safe-rollouts
 description: Automate promotion from build to production with gates that stop unsafe releases. Use when the user wants a continuous delivery pipeline that deploys safely.
-domain: devops-cloud
-tags: [cd, deployment, release-gates]
-triggers: ["set up a cd pipeline", "continuous delivery with safe rollouts", "automated deployment pipeline"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: cd, deployment, release-gates
+  triggers: set up a cd pipeline; continuous delivery with safe rollouts; automated deployment pipeline
 ---
 
 # Automate promotion from build to production with gates that stop unsafe releases

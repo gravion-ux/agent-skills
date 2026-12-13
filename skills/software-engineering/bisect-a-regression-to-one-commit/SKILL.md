@@ -1,9 +1,11 @@
 ---
 name: bisect-a-regression-to-one-commit
 description: Bisect a regression to the first bad commit with a repeatable failing check. Use when the user needs a known-good and known-bad revision narrowed to one commit.
-domain: software-engineering
-tags: [git-bisect, regression, automation]
-triggers: ["bisect regression to one commit", "find first bad git commit", "narrow regression by history"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: git-bisect, regression, automation
+  triggers: bisect regression to one commit; find first bad git commit; narrow regression by history
 ---
 
 # Bisect a regression to the first bad commit with a repeatable failing check

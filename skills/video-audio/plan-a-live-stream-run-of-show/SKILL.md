@@ -1,9 +1,11 @@
 ---
 name: plan-a-live-stream-run-of-show
 description: Plan a live stream with a timed run of show, the fallback for each segment and the handover points. Use when the user wants to run a live broadcast without gaps or confusion.
-domain: video-audio
-tags: [live-stream, run-of-show, planning]
-triggers: ["plan a live stream run of show", "build a broadcast rundown", "schedule the segments of a live stream"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: live-stream, run-of-show, planning
+  triggers: plan a live stream run of show; build a broadcast rundown; schedule the segments of a live stream
 ---
 
 # Plan a live stream with a timed run of show, the fallback for each segment and the handover points

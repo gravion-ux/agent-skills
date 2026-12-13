@@ -1,9 +1,11 @@
 ---
 name: write-a-how-to-guide-for-a-blog
 description: Write a blog how-to that walks the reader from setup to a finished result. Use when the user wants a step-by-step guide published as a blog post.
-domain: content-creation
-tags: [how-to, tutorial, guide]
-triggers: ["write a how-to guide for a blog", "blog tutorial draft", "step by step blog guide"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: how-to, tutorial, guide
+  triggers: write a how-to guide for a blog; blog tutorial draft; step by step blog guide
 ---
 
 # Write a blog how-to that walks the reader from setup to a finished result

@@ -1,9 +1,11 @@
 ---
 name: choose-a-colour-system-with-contrast
 description: Choose a colour system with semantic roles and contrast-safe foreground pairs. Use when the user needs a product palette that supports states and remains accessible.
-domain: design-ux
-tags: [colour-system, contrast, accessibility, design-tokens]
-triggers: ["accessible colour system", "choose a colour system with contrast", "design an accessible product palette"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: colour-system, contrast, accessibility, design-tokens
+  triggers: accessible colour system; choose a colour system with contrast; design an accessible product palette
 ---
 
 # Choose a colour system with semantic roles and contrast-safe foreground pairs

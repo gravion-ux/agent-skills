@@ -1,9 +1,11 @@
 ---
 name: reduce-app-battery-drain
 description: Reduce app battery drain by locating background work and aligning refreshes with user needs. Use when the user needs to find and fix excessive battery use in a mobile or desktop app.
-domain: mobile-desktop
-tags: [battery-optimization, background-work, energy]
-triggers: ["app battery drain", "reduce mobile battery usage", "find desktop background power use"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: battery-optimization, background-work, energy
+  triggers: app battery drain; reduce mobile battery usage; find desktop background power use
 ---
 
 # Reduce app battery drain by locating background work and aligning refreshes with user needs

@@ -1,9 +1,11 @@
 ---
 name: test-a-web-component-in-isolation
 description: Test a web component in isolation by rendering it with controlled props and captured events. Use when the user wants a repeatable unit test for a single front-end component.
-domain: web-development
-tags: [component-testing, accessibility, test-harness]
-triggers: ["test a web component", "unit test a single ui component", "component test in isolation"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: component-testing, accessibility, test-harness
+  triggers: test a web component; unit test a single ui component; component test in isolation
 ---
 
 # Test a web component in isolation by rendering it with controlled props and captured events

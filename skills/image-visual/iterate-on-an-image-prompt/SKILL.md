@@ -1,9 +1,11 @@
 ---
 name: iterate-on-an-image-prompt
 description: Refine an image-generation prompt through controlled revisions while preserving successful details. Use when the user wants to improve a still-image prompt after reviewing generated results.
-domain: image-visual
-tags: [prompt-iteration, image-generation, revision]
-triggers: ["iterate on an image prompt", "revise an image generation prompt", "improve a still image prompt"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: prompt-iteration, image-generation, revision
+  triggers: iterate on an image prompt; revise an image generation prompt; improve a still image prompt
 ---
 
 # Refine an image-generation prompt through controlled revisions while preserving successful details

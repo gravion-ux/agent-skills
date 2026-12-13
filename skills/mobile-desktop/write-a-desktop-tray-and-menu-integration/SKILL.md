@@ -1,9 +1,11 @@
 ---
 name: write-a-desktop-tray-and-menu-integration
 description: Add a desktop tray icon and native menu with clear lifecycle and accessibility behavior. Use when the user needs a desktop application to expose status and actions from the system tray.
-domain: mobile-desktop
-tags: [system-tray, desktop-menu, native-integration]
-triggers: ["desktop tray and menu", "add a desktop tray integration", "build a native tray menu"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: system-tray, desktop-menu, native-integration
+  triggers: desktop tray and menu; add a desktop tray integration; build a native tray menu
 ---
 
 # Add a desktop tray icon and native menu with clear lifecycle and accessibility behavior

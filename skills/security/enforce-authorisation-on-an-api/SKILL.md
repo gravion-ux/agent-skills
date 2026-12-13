@@ -1,9 +1,11 @@
 ---
 name: enforce-authorisation-on-an-api
 description: Enforce resource-level authorisation across API routes with deny-by-default access tests. Use when the user needs API endpoints to enforce per-user and per-resource access.
-domain: security
-tags: [authorisation, access-control, api-security]
-triggers: ["enforce authorisation on an api", "add resource level access checks", "prevent cross-account api access"]
+license: MIT
+metadata:
+  domain: security
+  tags: authorisation, access-control, api-security
+  triggers: enforce authorisation on an api; add resource level access checks; prevent cross-account api access
 ---
 
 # Enforce resource-level authorisation across API routes with deny-by-default access tests

@@ -1,9 +1,11 @@
 ---
 name: handle-missing-values-in-an-analysis
 description: Choose and justify missing-value treatment while preserving the analysis population. Use when the user must handle missing fields in an analysis without hiding data loss.
-domain: data-analysis
-tags: [missing-data, imputation, sensitivity-analysis]
-triggers: ["missing values", "treat missing data in analysis", "impute missing fields"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: missing-data, imputation, sensitivity-analysis
+  triggers: missing values; treat missing data in analysis; impute missing fields
 ---
 
 # Choose and justify missing-value treatment while preserving the analysis population

@@ -1,9 +1,11 @@
 ---
 name: qualify-an-inbound-lead
 description: Qualify an inbound lead by checking fit, need, authority and timing before investing time. Use when the user has a new inbound enquiry and needs to decide if it is worth pursuing.
-domain: sales-marketing
-tags: [qualification, lead, pipeline]
-triggers: ["qualify an inbound lead", "should we pursue this enquiry", "decide if a lead is worth our time"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: qualification, lead, pipeline
+  triggers: qualify an inbound lead; should we pursue this enquiry; decide if a lead is worth our time
 ---
 
 # Qualify an inbound lead by checking fit, need, authority and timing before investing time

@@ -1,9 +1,11 @@
 ---
 name: handle-merge-conflicts-in-a-feature-branch
 description: Resolve feature-branch merge conflicts by preserving intended changes and validating the combined result. Use when the user has merge conflicts between a feature branch and its target.
-domain: software-engineering
-tags: [merge-conflicts, conflict-resolution, integration]
-triggers: ["resolve feature branch merge conflicts", "combine conflicting code changes", "fix git merge conflict"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: merge-conflicts, conflict-resolution, integration
+  triggers: resolve feature branch merge conflicts; combine conflicting code changes; fix git merge conflict
 ---
 
 # Resolve feature-branch merge conflicts by preserving intended changes and validating the combined result

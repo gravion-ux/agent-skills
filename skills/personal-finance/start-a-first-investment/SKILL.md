@@ -1,9 +1,11 @@
 ---
 name: start-a-first-investment
 description: Start a first investment with a clear rationale, a small stake and a stated time horizon. Use when the user wants to make their first investment and needs a safe starting point.
-domain: personal-finance
-tags: [investing, first-steps, portfolio]
-triggers: ["start my first investment", "how do I begin investing as a beginner", "make a small first investment"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: investing, first-steps, portfolio
+  triggers: start my first investment; how do I begin investing as a beginner; make a small first investment
 ---
 
 # Start a first investment with a clear rationale, a small stake and a stated time horizon

@@ -1,9 +1,11 @@
 ---
 name: design-a-multi-tenant-table
 description: Design a multi-tenant table that isolates access while preserving useful indexes. Use when the user needs one database to securely hold records for multiple customers.
-domain: databases
-tags: [multi-tenancy, row-level-security, schema-design]
-triggers: ["design a multi-tenant table", "multi tenant database schema", "tenant isolation table design"]
+license: MIT
+metadata:
+  domain: databases
+  tags: multi-tenancy, row-level-security, schema-design
+  triggers: design a multi-tenant table; multi tenant database schema; tenant isolation table design
 ---
 
 # Design a multi-tenant table that isolates access while preserving useful indexes

@@ -1,9 +1,11 @@
 ---
 name: write-a-load-test-scenario
 description: Write a load test scenario with a target rate, a latency threshold, and a duration. Use when the user wants to prove a service holds its stated throughput.
-domain: testing-qa
-tags: [load-testing, performance-testing, throughput]
-triggers: ["write a load test scenario", "load test a service endpoint", "test throughput and latency"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: load-testing, performance-testing, throughput
+  triggers: write a load test scenario; load test a service endpoint; test throughput and latency
 ---
 
 # Write a load test scenario with a target rate, a latency threshold, and a duration

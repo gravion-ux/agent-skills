@@ -1,9 +1,11 @@
 ---
 name: verify-accessibility-in-a-test
 description: Verify accessibility in an automated test that checks roles, labels, and contrast on key screens. Use when the user wants accessibility regressions caught in the automated suite.
-domain: testing-qa
-tags: [accessibility, automated-testing, a11y]
-triggers: ["verify accessibility in a test", "automated accessibility check", "catch a11y regressions in ci"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: accessibility, automated-testing, a11y
+  triggers: verify accessibility in a test; automated accessibility check; catch a11y regressions in ci
 ---
 
 # Verify accessibility in an automated test that checks roles, labels, and contrast on key screens

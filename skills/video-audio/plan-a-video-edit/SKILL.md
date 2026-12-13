@@ -1,9 +1,11 @@
 ---
 name: plan-a-video-edit
 description: Plan a video edit as an assembly list of cuts, inserts and audio changes before touching the timeline. Use when the user wants to plan how a source recording becomes a finished edit.
-domain: video-audio
-tags: [editing, assembly, planning]
-triggers: ["plan a video edit", "make an assembly plan for a video", "map the cuts before editing"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: editing, assembly, planning
+  triggers: plan a video edit; make an assembly plan for a video; map the cuts before editing
 ---
 
 # Plan a video edit as an assembly list of cuts, inserts and audio changes before touching the timeline

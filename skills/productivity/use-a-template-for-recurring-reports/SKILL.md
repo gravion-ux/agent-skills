@@ -1,9 +1,11 @@
 ---
 name: use-a-template-for-recurring-reports
 description: Turn a repeated report into a template that the agent fills and refreshes each period. Use when the user produces the same report on a schedule and wants consistent output.
-domain: productivity
-tags: [templates, reporting, automation]
-triggers: ["template for recurring reports", "automate my weekly report", "standardise my recurring report"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: templates, reporting, automation
+  triggers: template for recurring reports; automate my weekly report; standardise my recurring report
 ---
 
 # Turn a repeated report into a template that the agent fills and refreshes each period

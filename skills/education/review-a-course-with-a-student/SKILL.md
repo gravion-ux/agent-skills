@@ -1,9 +1,11 @@
 ---
 name: review-a-course-with-a-student
 description: Review a course with a student by asking what worked, what did not and what to change. Use when the user wants to gather honest feedback from a learner about a course.
-domain: education
-tags: [feedback, student, review]
-triggers: ["review a course with a student", "get honest feedback from a learner", "ask a student what worked in my class"]
+license: MIT
+metadata:
+  domain: education
+  tags: feedback, student, review
+  triggers: review a course with a student; get honest feedback from a learner; ask a student what worked in my class
 ---
 
 # Review a course with a student by asking what worked, what did not and what to change

@@ -1,9 +1,11 @@
 ---
 name: plan-an-agent-task-decomposition
 description: Split an agent objective into ordered subtasks with dependencies, budgets and a verifiable final output. Use when the user needs to break a broad agent objective into an executable plan.
-domain: ai-agents
-tags: [task-planning, decomposition, orchestration]
-triggers: ["agent task decomposition", "break an agent objective into steps", "plan subtasks for an autonomous agent"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: task-planning, decomposition, orchestration
+  triggers: agent task decomposition; break an agent objective into steps; plan subtasks for an autonomous agent
 ---
 
 # Split an agent objective into ordered subtasks with dependencies, budgets and a verifiable final output

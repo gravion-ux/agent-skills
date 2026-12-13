@@ -1,9 +1,11 @@
 ---
 name: present-a-result-to-an-executive
 description: Present a result to an executive by leading with the decision and the number behind it. Use when the user needs to present the outcome of work to a senior audience.
-domain: communication
-tags: [executive, presentation, reporting]
-triggers: ["present a result to an executive", "brief leadership on an outcome", "summarise results for the board"]
+license: MIT
+metadata:
+  domain: communication
+  tags: executive, presentation, reporting
+  triggers: present a result to an executive; brief leadership on an outcome; summarise results for the board
 ---
 
 # Present a result to an executive by leading with the decision and the number behind it

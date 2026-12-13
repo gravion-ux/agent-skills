@@ -1,9 +1,11 @@
 ---
 name: extract-evidence-from-a-source
 description: Extract evidence from a source with exact passages, context, and claim links. Use when the user needs precise support for a specific claim from a selected source.
-domain: research
-tags: [evidence-extraction, quotations, claim-linking]
-triggers: ["extract source evidence", "pull evidence from a source"]
+license: MIT
+metadata:
+  domain: research
+  tags: evidence-extraction, quotations, claim-linking
+  triggers: extract source evidence; pull evidence from a source
 ---
 
 # Extract evidence from a source with exact passages, context, and claim links

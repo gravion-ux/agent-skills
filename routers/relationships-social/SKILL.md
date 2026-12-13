@@ -1,9 +1,11 @@
 ---
 name: router-relationships-social
 description: Route work in the Relationships and social skills domain to the right leaf skill. Use when a task clearly belongs to relationships-social.
-domain: relationships-social
-tags: [router, routing, relationships-social]
-triggers: ["route a relationships-social task", "which relationships-social skill should I use"]
+license: MIT
+metadata:
+  domain: relationships-social
+  tags: router, routing, relationships-social
+  triggers: route a relationships-social task; which relationships-social skill should I use
 ---
 
 # Relationships and social skills router

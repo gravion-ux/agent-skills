@@ -1,9 +1,11 @@
 ---
 name: measure-token-usage-and-cost
 description: Attribute model tokens, latency, and monetary cost to requests and features from provider metadata. Use when the user needs visibility into llm usage and spending.
-domain: llm-engineering
-tags: [token-usage, cost-accounting, observability]
-triggers: ["measure llm token usage", "llm cost per request", "llm token budget tracking"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: token-usage, cost-accounting, observability
+  triggers: measure llm token usage; llm cost per request; llm token budget tracking
 ---
 
 # Attribute model tokens, latency, and monetary cost to requests and features from provider metadata

@@ -1,9 +1,11 @@
 ---
 name: design-api-observability-headers
 description: Defines request, rate-limit, and diagnostic headers for traceable API calls. Use when the user needs clients and operators to correlate requests across services.
-domain: api-design
-tags: [observability, request-tracing, headers]
-triggers: ["api observability headers", "propagate a request id header", "design tracing response headers"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: observability, request-tracing, headers
+  triggers: api observability headers; propagate a request id header; design tracing response headers
 ---
 
 # Defines request, rate-limit, and diagnostic headers for traceable API calls

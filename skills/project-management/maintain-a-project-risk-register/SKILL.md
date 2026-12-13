@@ -1,9 +1,11 @@
 ---
 name: maintain-a-project-risk-register
 description: Maintain a project risk register with scored exposure, owners, responses, and review dates. Use when the user needs a repeatable process for keeping project risks current.
-domain: project-management
-tags: [risk-register, risk-scoring, monitoring]
-triggers: ["maintain a project risk register", "project risk register review", "update the delivery risk log"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: risk-register, risk-scoring, monitoring
+  triggers: maintain a project risk register; project risk register review; update the delivery risk log
 ---
 
 # Maintain a project risk register with scored exposure, owners, responses, and review dates

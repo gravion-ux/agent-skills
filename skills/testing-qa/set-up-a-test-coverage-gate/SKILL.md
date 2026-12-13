@@ -1,9 +1,11 @@
 ---
 name: set-up-a-test-coverage-gate
 description: Set up a coverage gate that fails the build below a documented threshold and reports gaps. Use when the user wants coverage measured and enforced in continuous integration.
-domain: testing-qa
-tags: [coverage-gate, code-coverage, continuous-integration]
-triggers: ["set up a test coverage gate", "enforce coverage threshold in ci", "fail build on low coverage"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: coverage-gate, code-coverage, continuous-integration
+  triggers: set up a test coverage gate; enforce coverage threshold in ci; fail build on low coverage
 ---
 
 # Set up a coverage gate that fails the build below a documented threshold and reports gaps

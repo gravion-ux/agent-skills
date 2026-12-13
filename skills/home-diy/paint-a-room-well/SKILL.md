@@ -1,9 +1,11 @@
 ---
 name: paint-a-room-well
 description: Paint a room evenly by preparing the surface, cutting in first and keeping the paint wet. Use when the user wants to repaint a room properly and get a clean finish.
-domain: home-diy
-tags: [painting, finishing, technique]
-triggers: ["paint a room well", "painting without roller marks", "how to get a clean paint finish"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: painting, finishing, technique
+  triggers: paint a room well; painting without roller marks; how to get a clean paint finish
 ---
 
 # Paint a room evenly by preparing the surface, cutting in first and keeping the paint wet

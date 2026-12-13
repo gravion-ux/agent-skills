@@ -1,9 +1,11 @@
 ---
 name: capture-a-screen-recording-as-documentation
 description: Turn a product recording into a focused guide with captions, steps, and checkpoints. Use when the user wants a screen recording to serve as usable product documentation.
-domain: documentation
-tags: [screen-recording, video-guide, walkthrough]
-triggers: ["screen recording guide", "capture a screen recording as docs", "record a product walkthrough"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: screen-recording, video-guide, walkthrough
+  triggers: screen recording guide; capture a screen recording as docs; record a product walkthrough
 ---
 
 # Turn a product recording into a focused guide with captions, steps, and checkpoints

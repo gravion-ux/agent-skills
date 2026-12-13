@@ -1,9 +1,11 @@
 ---
 name: plan-a-penetration-test
 description: Plan an authorised penetration test with explicit scope, safety limits, and evidence criteria. Use when the user wants a security testing engagement scoped for safe authorised execution.
-domain: security
-tags: [penetration-testing, authorisation, test-planning]
-triggers: ["plan a penetration test", "scope an authorised security engagement", "prepare rules of engagement for red team testing"]
+license: MIT
+metadata:
+  domain: security
+  tags: penetration-testing, authorisation, test-planning
+  triggers: plan a penetration test; scope an authorised security engagement; prepare rules of engagement for red team testing
 ---
 
 # Plan an authorised penetration test with explicit scope, safety limits, and evidence criteria

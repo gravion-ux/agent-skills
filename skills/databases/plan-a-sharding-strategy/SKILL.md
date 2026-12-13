@@ -1,9 +1,11 @@
 ---
 name: plan-a-sharding-strategy
 description: Plan database sharding around access patterns, rebalancing, and operational limits. Use when the user needs to split data across multiple database nodes for scale.
-domain: databases
-tags: [sharding, scalability, data-modeling]
-triggers: ["plan a database sharding strategy", "design database shards", "shard a growing database"]
+license: MIT
+metadata:
+  domain: databases
+  tags: sharding, scalability, data-modeling
+  triggers: plan a database sharding strategy; design database shards; shard a growing database
 ---
 
 # Plan database sharding around access patterns, rebalancing, and operational limits

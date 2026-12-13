@@ -1,9 +1,11 @@
 ---
 name: build-a-tabs-component
 description: Build an accessible tabs component that links each panel to its selected trigger. Use when the user wants tabbed content with a single visible panel and clear selection state.
-domain: web-development
-tags: [tabs, tablist, accessibility]
-triggers: ["build a tabs component", "tabbed interface with keyboard support", "accessible tabs for panels"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: tabs, tablist, accessibility
+  triggers: build a tabs component; tabbed interface with keyboard support; accessible tabs for panels
 ---
 
 # Build an accessible tabs component that links each panel to its selected trigger

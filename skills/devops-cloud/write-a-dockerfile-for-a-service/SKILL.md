@@ -1,9 +1,11 @@
 ---
 name: write-a-dockerfile-for-a-service
 description: Write a lean Dockerfile with a deterministic build, a small runtime and a clear entrypoint. Use when the user needs a Dockerfile for a new or existing service.
-domain: devops-cloud
-tags: [dockerfile, container, build]
-triggers: ["write a dockerfile", "dockerfile for a service", "create a container build file"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: dockerfile, container, build
+  triggers: write a dockerfile; dockerfile for a service; create a container build file
 ---
 
 # Write a lean Dockerfile with a deterministic build, a small runtime and a clear entrypoint

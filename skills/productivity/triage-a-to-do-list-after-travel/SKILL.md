@@ -1,9 +1,11 @@
 ---
 name: triage-a-to-do-list-after-travel
 description: Rebuild a task list after travel by clearing stale items and re-timing the rest. Use when the user returns from travel with a backlog that no longer reflects their priorities.
-domain: productivity
-tags: [triage, post-travel, task-list]
-triggers: ["triage my todo list after travel", "rebuild my task list after a trip", "clear my backlog after travel"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: triage, post-travel, task-list
+  triggers: triage my todo list after travel; rebuild my task list after a trip; clear my backlog after travel
 ---
 
 # Rebuild a task list after travel by clearing stale items and re-timing the rest

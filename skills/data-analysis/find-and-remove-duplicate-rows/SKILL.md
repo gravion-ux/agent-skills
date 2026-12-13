@@ -1,9 +1,11 @@
 ---
 name: find-and-remove-duplicate-rows
 description: Identify duplicate records with stable keys, compare their content, and remove confirmed copies. Use when the user needs to deduplicate rows without losing legitimate records.
-domain: data-analysis
-tags: [duplicate-records, deduplication, data-quality]
-triggers: ["duplicate rows", "find duplicate records", "deduplicate a dataset"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: duplicate-records, deduplication, data-quality
+  triggers: duplicate rows; find duplicate records; deduplicate a dataset
 ---
 
 # Identify duplicate records with stable keys, compare their content, and remove confirmed copies

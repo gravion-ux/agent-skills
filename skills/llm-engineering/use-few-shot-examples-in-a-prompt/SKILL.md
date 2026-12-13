@@ -1,9 +1,11 @@
 ---
 name: use-few-shot-examples-in-a-prompt
 description: Add representative examples that demonstrate the inputs, reasoning pattern, and expected outputs. Use when the user wants a prompt to learn a task from demonstrations.
-domain: llm-engineering
-tags: [few-shot, examples, prompt-design]
-triggers: ["few-shot llm prompt", "llm prompt examples", "add few-shot examples to an llm prompt"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: few-shot, examples, prompt-design
+  triggers: few-shot llm prompt; llm prompt examples; add few-shot examples to an llm prompt
 ---
 
 # Add representative examples that demonstrate the inputs, reasoning pattern, and expected outputs

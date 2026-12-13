@@ -1,9 +1,11 @@
 ---
 name: build-a-raw-to-curated-data-layer
 description: Build a curated layer that turns raw ingested files into typed, deduplicated tables. Use when the user wants to shape raw ingested data into a curated layer.
-domain: data-engineering
-tags: [curated, raw, transform]
-triggers: ["raw to curated data layer", "build a curated data layer", "shape raw files into curated tables"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: curated, raw, transform
+  triggers: raw to curated data layer; build a curated data layer; shape raw files into curated tables
 ---
 
 # Build a curated layer that turns raw ingested files into typed, deduplicated tables

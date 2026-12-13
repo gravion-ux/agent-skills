@@ -1,9 +1,11 @@
 ---
 name: write-api-documentation-examples
 description: Writes copyable API examples that cover normal flows and important failures. Use when the user needs examples that help developers use an API correctly.
-domain: api-design
-tags: [api-docs, examples, reference]
-triggers: ["api documentation examples", "write copyable api examples", "document api errors and pagination"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: api-docs, examples, reference
+  triggers: api documentation examples; write copyable api examples; document api errors and pagination
 ---
 
 # Writes copyable API examples that cover normal flows and important failures

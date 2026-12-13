@@ -1,9 +1,11 @@
 ---
 name: write-a-voiceover-script
 description: Write a voiceover script that is written for the ear and fits the picture it sits over. Use when the user needs words for a voiceover track on existing footage.
-domain: video-audio
-tags: [voiceover, script, narration]
-triggers: ["write a voiceover script", "words for a voiceover track", "draft narration over existing footage"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: voiceover, script, narration
+  triggers: write a voiceover script; words for a voiceover track; draft narration over existing footage
 ---
 
 # Write a voiceover script that is written for the ear and fits the picture it sits over

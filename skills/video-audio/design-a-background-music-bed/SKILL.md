@@ -1,9 +1,11 @@
 ---
 name: design-a-background-music-bed
 description: Design a background music bed that follows the pace of the edit without drawing attention to itself. Use when the user wants music placed under a longer piece of video.
-domain: video-audio
-tags: [music, bed, editing]
-triggers: ["design a background music bed", "score a video with a music bed", "place music under a long edit"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: music, bed, editing
+  triggers: design a background music bed; score a video with a music bed; place music under a long edit
 ---
 
 # Design a background music bed that follows the pace of the edit without drawing attention to itself

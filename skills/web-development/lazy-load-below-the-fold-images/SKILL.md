@@ -1,9 +1,11 @@
 ---
 name: lazy-load-below-the-fold-images
 description: Lazy-load below-the-fold images while preserving dimensions and avoiding delays to primary content. Use when the user wants a webpage to defer images that appear below the initial viewport.
-domain: web-development
-tags: [lazy-loading, image-performance, layout-stability]
-triggers: ["lazy-loaded below-fold images", "defer below-the-fold web images", "implement lazy image loading in the browser"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: lazy-loading, image-performance, layout-stability
+  triggers: lazy-loaded below-fold images; defer below-the-fold web images; implement lazy image loading in the browser
 ---
 
 # Lazy-load below-the-fold images while preserving dimensions and avoiding delays to primary content

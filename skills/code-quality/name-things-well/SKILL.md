@@ -1,9 +1,11 @@
 ---
 name: name-things-well
 description: Rename misleading identifiers so their names state purpose, scope, and ownership clearly. Use when the user wants variables functions or types renamed for clearer intent.
-domain: code-quality
-tags: [naming, readability, maintainability, code-quality]
-triggers: ["better code names", "rename unclear identifiers", "identifier naming review"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: naming, readability, maintainability, code-quality
+  triggers: better code names; rename unclear identifiers; identifier naming review
 ---
 
 # Rename misleading identifiers so their names state purpose, scope, and ownership clearly

@@ -1,9 +1,11 @@
 ---
 name: index-a-slow-query
 description: Add a targeted index to a slow database query and prove the latency improvement. Use when the user has a slow SQL query and needs a safe indexing fix.
-domain: databases
-tags: [indexing, query-performance, sql]
-triggers: ["index a slow query", "database query indexing", "speed up a slow SQL query"]
+license: MIT
+metadata:
+  domain: databases
+  tags: indexing, query-performance, sql
+  triggers: index a slow query; database query indexing; speed up a slow SQL query
 ---
 
 # Add a targeted index to a slow database query and prove the latency improvement

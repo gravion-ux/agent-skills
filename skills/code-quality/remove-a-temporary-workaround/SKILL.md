@@ -1,9 +1,11 @@
 ---
 name: remove-a-temporary-workaround
 description: Remove a temporary workaround after proving the underlying cause is fixed and covered. Use when the user wants an old workaround removed because its root cause has been fixed.
-domain: code-quality
-tags: [workarounds, technical-debt, cleanup, code-quality]
-triggers: ["remove temporary workaround", "delete stale workaround", "workaround cleanup review"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: workarounds, technical-debt, cleanup, code-quality
+  triggers: remove temporary workaround; delete stale workaround; workaround cleanup review
 ---
 
 # Remove a temporary workaround after proving the underlying cause is fixed and covered

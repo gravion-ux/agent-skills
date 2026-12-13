@@ -1,9 +1,11 @@
 ---
 name: write-a-two-week-experiment
 description: Design a two-week test of one habit or workflow with a baseline and a pass mark. Use when the user wants to try a small change to how they work for a fixed fortnight.
-domain: productivity
-tags: [experiments, habit-change, measurement]
-triggers: ["two week experiment", "test a habit for a fortnight", "run a two week workflow trial"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: experiments, habit-change, measurement
+  triggers: two week experiment; test a habit for a fortnight; run a two week workflow trial
 ---
 
 # Design a two-week test of one habit or workflow with a baseline and a pass mark

@@ -1,9 +1,11 @@
 ---
 name: build-a-sleep-routine
 description: Build a sleep routine anchored on a consistent wake time and a wind-down sequence. Use when the user wants to improve their sleep by changing their evening and morning routine.
-domain: health-wellness
-tags: [sleep, routine, habit]
-triggers: ["build a sleep routine", "fix my sleep schedule and wind down", "consistent sleep times"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: sleep, routine, habit
+  triggers: build a sleep routine; fix my sleep schedule and wind down; consistent sleep times
 ---
 
 # Build a sleep routine anchored on a consistent wake time and a wind-down sequence

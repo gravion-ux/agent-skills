@@ -1,9 +1,11 @@
 ---
 name: use-a-test-double-for-slow-io
 description: Use a test double for slow IO so the suite runs fast without skipping real behaviour checks. Use when the user has tests that take too long because of slow network or disk access.
-domain: testing-qa
-tags: [test-doubles, slow-io, test-speed]
-triggers: ["test double for slow io", "speed up a slow test", "replace slow network call in test"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-doubles, slow-io, test-speed
+  triggers: test double for slow io; speed up a slow test; replace slow network call in test
 ---
 
 # Use a test double for slow IO so the suite runs fast without skipping real behaviour checks

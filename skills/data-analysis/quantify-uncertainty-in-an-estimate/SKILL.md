@@ -1,9 +1,11 @@
 ---
 name: quantify-uncertainty-in-an-estimate
 description: Quantify uncertainty around an estimate with intervals, assumptions, and sensitivity checks. Use when the user needs to communicate the uncertainty behind an estimate.
-domain: data-analysis
-tags: [uncertainty-quantification, confidence-interval, sensitivity-analysis]
-triggers: ["uncertainty in estimate", "quantify estimate uncertainty", "add confidence interval to estimate"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: uncertainty-quantification, confidence-interval, sensitivity-analysis
+  triggers: uncertainty in estimate; quantify estimate uncertainty; add confidence interval to estimate
 ---
 
 # Quantify uncertainty around an estimate with intervals, assumptions, and sensitivity checks

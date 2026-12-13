@@ -1,9 +1,11 @@
 ---
 name: add-structured-logging-to-a-code-path
 description: Add structured logging to a code path with consistent fields, safe values, and testable output. Use when the user wants a code path to emit searchable logs without exposing sensitive data.
-domain: software-engineering
-tags: [structured-logging, observability, redaction]
-triggers: ["add structured logging to code path", "emit searchable application logs", "instrument path with log fields"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: structured-logging, observability, redaction
+  triggers: add structured logging to code path; emit searchable application logs; instrument path with log fields
 ---
 
 # Add structured logging to a code path with consistent fields, safe values, and testable output

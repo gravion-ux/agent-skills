@@ -1,9 +1,11 @@
 ---
 name: cross-validate-a-model
 description: Cross-validate a model with folds that match the data-generating process. Use when the user needs a robust validation estimate across appropriate folds.
-domain: ml-model-training
-tags: [cross-validation, model-evaluation, resampling]
-triggers: ["cross validate model", "k fold cross validation", "validate model across folds"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: cross-validation, model-evaluation, resampling
+  triggers: cross validate model; k fold cross validation; validate model across folds
 ---
 
 # Cross-validate a model with folds that match the data-generating process

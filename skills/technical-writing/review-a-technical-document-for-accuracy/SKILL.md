@@ -1,9 +1,11 @@
 ---
 name: review-a-technical-document-for-accuracy
 description: Review a technical document for accuracy by checking every claim against its source. Use when the user wants a technical document checked before it is published or circulated.
-domain: technical-writing
-tags: [review, accuracy, verification]
-triggers: ["review a technical document for accuracy", "fact check this technical doc", "verify the claims in my write up"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: review, accuracy, verification
+  triggers: review a technical document for accuracy; fact check this technical doc; verify the claims in my write up
 ---
 
 # Review a technical document for accuracy by checking every claim against its source

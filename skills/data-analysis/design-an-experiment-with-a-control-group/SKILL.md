@@ -1,9 +1,11 @@
 ---
 name: design-an-experiment-with-a-control-group
 description: Design a controlled experiment with explicit hypotheses, assignment, metrics, and stopping rules. Use when the user wants to test a treatment using a control group.
-domain: data-analysis
-tags: [experiment-design, control-group, randomization]
-triggers: ["experiment with control group", "design a controlled experiment", "plan treatment and control"]
+license: MIT
+metadata:
+  domain: data-analysis
+  tags: experiment-design, control-group, randomization
+  triggers: experiment with control group; design a controlled experiment; plan treatment and control
 ---
 
 # Design a controlled experiment with explicit hypotheses, assignment, metrics, and stopping rules

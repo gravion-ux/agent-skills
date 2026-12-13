@@ -1,9 +1,11 @@
 ---
 name: router-education
 description: Route work in the Teaching and curriculum domain to the right leaf skill. Use when a task clearly belongs to education.
-domain: education
-tags: [router, routing, education]
-triggers: ["route a education task", "which education skill should I use"]
+license: MIT
+metadata:
+  domain: education
+  tags: router, routing, education
+  triggers: route a education task; which education skill should I use
 ---
 
 # Teaching and curriculum router

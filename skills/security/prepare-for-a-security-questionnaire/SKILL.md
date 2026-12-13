@@ -1,9 +1,11 @@
 ---
 name: prepare-for-a-security-questionnaire
 description: Answer a customer security questionnaire from evidence and record every gap you cannot close. Use when the user must complete a customer's security assessment questionnaire.
-domain: security
-tags: [questionnaire, compliance, evidence]
-triggers: ["prepare for a security questionnaire", "complete a customer security assessment", "answer a vendor security questionnaire"]
+license: MIT
+metadata:
+  domain: security
+  tags: questionnaire, compliance, evidence
+  triggers: prepare for a security questionnaire; complete a customer security assessment; answer a vendor security questionnaire
 ---
 
 # Answer a customer security questionnaire from evidence and record every gap you cannot close

@@ -1,9 +1,11 @@
 ---
 name: seal-a-drafty-window
 description: Seal a drafty window by closing the gap with the right material for the frame type. Use when the user wants to stop draughts and heat loss around a window.
-domain: home-diy
-tags: [drafting, insulation, windows]
-triggers: ["seal a drafty window", "stop draughts around my windows", "window draught excluder guide"]
+license: MIT
+metadata:
+  domain: home-diy
+  tags: drafting, insulation, windows
+  triggers: seal a drafty window; stop draughts around my windows; window draught excluder guide
 ---
 
 # Seal a drafty window by closing the gap with the right material for the frame type

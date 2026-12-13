@@ -1,9 +1,11 @@
 ---
 name: write-a-short-form-post
 description: Write a short social post that opens with a hook and ends with one clear call to action. Use when the user needs a concise post for a social feed.
-domain: content-creation
-tags: [social-post, short-form, copywriting]
-triggers: ["write a short-form post", "draft a social post", "short post for social media"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: social-post, short-form, copywriting
+  triggers: write a short-form post; draft a social post; short post for social media
 ---
 
 # Write a short social post that opens with a hook and ends with one clear call to action

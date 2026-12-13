@@ -1,9 +1,11 @@
 ---
 name: plan-a-referral-programme
 description: Plan a referral programme that gives both sides a reason and a simple way to act. Use when the user wants to set up a customer referral scheme.
-domain: sales-marketing
-tags: [referral, programme, growth]
-triggers: ["plan a referral programme", "customer referral scheme design", "reward structure for referrals"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: referral, programme, growth
+  triggers: plan a referral programme; customer referral scheme design; reward structure for referrals
 ---
 
 # Plan a referral programme that gives both sides a reason and a simple way to act

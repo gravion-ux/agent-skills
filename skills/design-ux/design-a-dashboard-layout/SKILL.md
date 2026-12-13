@@ -1,9 +1,11 @@
 ---
 name: design-a-dashboard-layout
 description: Design a dashboard layout that prioritizes decisions, exceptions, and meaningful drill-downs. Use when the user needs a monitoring or analytics screen with multiple data regions.
-domain: design-ux
-tags: [dashboard, data-visualization, information-architecture, monitoring]
-triggers: ["dashboard layout", "design a dashboard layout", "create an analytics dashboard layout"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: dashboard, data-visualization, information-architecture, monitoring
+  triggers: dashboard layout; design a dashboard layout; create an analytics dashboard layout
 ---
 
 # Design a dashboard layout that prioritizes decisions, exceptions, and meaningful drill-downs

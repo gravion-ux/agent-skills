@@ -1,9 +1,11 @@
 ---
 name: write-revision-notes
 description: Write revision notes that connect key ideas to questions and practice tasks. Use when the user needs concise notes for revisiting a topic before an assessment.
-domain: learning-skills
-tags: [revision, notes, recall]
-triggers: ["revision notes", "write revision notes", "revision notes for an exam"]
+license: MIT
+metadata:
+  domain: learning-skills
+  tags: revision, notes, recall
+  triggers: revision notes; write revision notes; revision notes for an exam
 ---
 
 # Write revision notes that connect key ideas to questions and practice tasks

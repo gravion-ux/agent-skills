@@ -1,9 +1,11 @@
 ---
 name: make-a-diagram-from-a-description
 description: Convert a written system description into a labelled diagram with unambiguous relationships. Use when the user has a process or architecture description that must become a static diagram.
-domain: image-visual
-tags: [diagram, system-mapping, information-design]
-triggers: ["make a diagram from a description", "turn a system description into a diagram", "draw a process diagram from text"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: diagram, system-mapping, information-design
+  triggers: make a diagram from a description; turn a system description into a diagram; draw a process diagram from text
 ---
 
 # Convert a written system description into a labelled diagram with unambiguous relationships

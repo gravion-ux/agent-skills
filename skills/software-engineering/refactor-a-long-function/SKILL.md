@@ -1,9 +1,11 @@
 ---
 name: refactor-a-long-function
 description: Refactor a long function into named units without changing behavior or widening the change. Use when the user wants an existing function simplified while its behavior stays compatible.
-domain: software-engineering
-tags: [refactoring, function-design, regression-safety]
-triggers: ["refactor long function", "break up oversized function", "simplify procedural function"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: refactoring, function-design, regression-safety
+  triggers: refactor long function; break up oversized function; simplify procedural function
 ---
 
 # Refactor a long function into named units without changing behavior or widening the change

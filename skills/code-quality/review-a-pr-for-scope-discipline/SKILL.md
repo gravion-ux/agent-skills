@@ -1,9 +1,11 @@
 ---
 name: review-a-pr-for-scope-discipline
 description: Review a pull request for scope discipline by separating behavior fixes from unrelated changes. Use when the user wants a pull request checked for focus size and mixed concerns.
-domain: code-quality
-tags: [pull-request, scope-control, review, code-quality]
-triggers: ["pull request scope review", "review pr for scope", "scope discipline check"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: pull-request, scope-control, review, code-quality
+  triggers: pull request scope review; review pr for scope; scope discipline check
 ---
 
 # Review a pull request for scope discipline by separating behavior fixes from unrelated changes

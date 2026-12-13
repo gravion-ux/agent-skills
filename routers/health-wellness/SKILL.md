@@ -1,9 +1,11 @@
 ---
 name: router-health-wellness
 description: Route work in the Health and wellness domain to the right leaf skill. Use when a task clearly belongs to health-wellness.
-domain: health-wellness
-tags: [router, routing, health-wellness]
-triggers: ["route a health-wellness task", "which health-wellness skill should I use"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: router, routing, health-wellness
+  triggers: route a health-wellness task; which health-wellness skill should I use
 ---
 
 # Health and wellness router

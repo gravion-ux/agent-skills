@@ -1,9 +1,11 @@
 ---
 name: write-a-runbook-for-an-operational-task
 description: Write a runbook that lets someone carry out an operational task under pressure. Use when the user wants a runbook for a recurring or risky operational task.
-domain: technical-writing
-tags: [runbook, operations, procedure]
-triggers: ["write a runbook for an operational task", "procedure for handling this production task", "step by step ops runbook"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: runbook, operations, procedure
+  triggers: write a runbook for an operational task; procedure for handling this production task; step by step ops runbook
 ---
 
 # Write a runbook that lets someone carry out an operational task under pressure

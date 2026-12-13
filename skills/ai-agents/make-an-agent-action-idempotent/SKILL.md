@@ -1,9 +1,11 @@
 ---
 name: make-an-agent-action-idempotent
 description: Make an agent action idempotent with a stable key so retries cannot duplicate external effects. Use when the user needs a repeated agent action to stay safe after a retry.
-domain: ai-agents
-tags: [idempotency, retry-safety, deduplication]
-triggers: ["idempotent agent action", "stop duplicate agent writes", "make agent tool calls safe to retry"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: idempotency, retry-safety, deduplication
+  triggers: idempotent agent action; stop duplicate agent writes; make agent tool calls safe to retry
 ---
 
 # Make an agent action idempotent with a stable key so retries cannot duplicate external effects

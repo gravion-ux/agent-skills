@@ -1,9 +1,11 @@
 ---
 name: research-a-prospective-account
 description: Research a prospective account using public sources before the first conversation. Use when the user wants to prepare to speak to an organisation they have not worked with before.
-domain: sales-marketing
-tags: [research, account, preparation]
-triggers: ["research a prospective account", "brief me on a company before a call", "what should I know about this prospect"]
+license: MIT
+metadata:
+  domain: sales-marketing
+  tags: research, account, preparation
+  triggers: research a prospective account; brief me on a company before a call; what should I know about this prospect
 ---
 
 # Research a prospective account using public sources before the first conversation

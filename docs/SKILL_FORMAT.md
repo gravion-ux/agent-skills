@@ -9,9 +9,11 @@ It has YAML-subset frontmatter and exactly nine body sections, in a fixed order.
 ---
 name: review-a-pull-request
 description: Review a pull request for correctness, scope and risk. Use when the user wants a change reviewed before merge.
-domain: software-engineering
-tags: [code-review, pull-request, quality]
-triggers: ["review this pull request", "check my changes before merge"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: code-review, pull-request, quality
+  triggers: review this pull request; check my changes before merge
 ---
 ```
 
@@ -19,13 +21,17 @@ triggers: ["review this pull request", "check my changes before merge"]
 |---|---|
 | `name` | Must equal the directory name. Lowercase ASCII letters, digits and hyphens only. |
 | `description` | Derived as `"{summary} Use when {when}."` — never authored directly. Must stay under 1,024 characters and must contain `Use when`. |
-| `domain` | The hyphenated domain slug. Must match the router directory. |
-| `tags` | Lowercase, hyphen-separated. Used for BM25 scoring at weight 2. |
-| `triggers` | Natural phrases a user might type. Must be unique across the whole catalogue. Used for BM25 scoring at weight 3. |
+| `metadata.domain` | The hyphenated domain slug. Must match the router directory. |
+| `metadata.tags` | Lowercase, hyphen-separated. Used for BM25 scoring at weight 2. |
+| `metadata.triggers` | Natural phrases a user might type. Must be unique across the whole catalogue. Used for BM25 scoring at weight 3. |
 
+Frontmatter follows the open Agent Skills spec (agentskills.io): only `name`,
+`description`, `license`, `compatibility`, `metadata` and `allowed-tools` may
+appear at the top level, so strict validators and skill uploads accept every
+file. Catalogue-specific fields live under `metadata:` as string values.
 The frontmatter parser (`src/agentskills/frontmatter.py`) supports exactly
-`key: value` and `key: [a, b, c]`. It is not a general YAML parser, and it must not
-grow into one.
+`key: value`, `key: [a, b, c]` and one indented mapping level. It is not a
+general YAML parser, and it must not grow into one.
 
 ## The nine sections
 
@@ -115,13 +121,13 @@ spec(
 | `summary` | One sentence, third person, no trailing "This skill". Unique across the catalogue (the derived description inherits this). |
 | `when` | A situation clause starting with "the user wants to" or similar. |
 | `steps` | 3–7 steps, imperative mood, each ending in a period. |
-| `tags` | 3–5 lowercase hyphenated tags. |
-| `triggers` | 3 natural-language phrases. Each one unique across the whole catalogue. |
+| `metadata.tags` | 3–5 lowercase hyphenated tags. |
+| `metadata.triggers` | 3 natural-language phrases. Each one unique across the whole catalogue. |
 | `related` | Optional. Leave empty; the generator fills same-domain siblings. |
 
 ## Uniqueness
 
-Two things must be unique across all 1,209 skills, and the validator fails the build
+Two things must be unique across all 1,224 skills, and the validator fails the build
 if they are not:
 
 - **Skill names.** Two skills may not share a name, even in different domains.

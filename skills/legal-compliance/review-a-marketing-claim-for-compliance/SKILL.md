@@ -1,9 +1,11 @@
 ---
 name: review-a-marketing-claim-for-compliance
 description: Review a marketing claim by testing the evidence behind every factual statement it makes. Use when the user wants to check that a marketing or advertising claim will stand up to scrutiny.
-domain: legal-compliance
-tags: [marketing, claims, substantiation]
-triggers: ["review a marketing claim for compliance", "is this advert claim safe to run", "substantiate an advertising claim"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: marketing, claims, substantiation
+  triggers: review a marketing claim for compliance; is this advert claim safe to run; substantiate an advertising claim
 ---
 
 # Review a marketing claim by testing the evidence behind every factual statement it makes

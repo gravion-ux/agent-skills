@@ -1,9 +1,11 @@
 ---
 name: plan-a-fallback-model-strategy
 description: Plan a fallback model strategy with health signals, routing rules, budget limits, and recovery tests. Use when the user wants an LLM workflow to remain available when its primary model fails.
-domain: llm-engineering
-tags: [fallbacks, resilience, routing, cost]
-triggers: ["fallback model strategy", "plan llm failover", "route around model failures"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: fallbacks, resilience, routing, cost
+  triggers: fallback model strategy; plan llm failover; route around model failures
 ---
 
 # Plan a fallback model strategy with health signals, routing rules, budget limits, and recovery tests

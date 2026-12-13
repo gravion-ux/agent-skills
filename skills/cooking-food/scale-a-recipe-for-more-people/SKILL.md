@@ -1,9 +1,11 @@
 ---
 name: scale-a-recipe-for-more-people
 description: Scale a recipe up or down for a different number of people without breaking the ratios. Use when the user wants to cook a recipe for a different number of servings.
-domain: cooking-food
-tags: [scaling, servings, quantities]
-triggers: ["scale a recipe for more people", "double this recipe quantities", "make this recipe for a different number of servings"]
+license: MIT
+metadata:
+  domain: cooking-food
+  tags: scaling, servings, quantities
+  triggers: scale a recipe for more people; double this recipe quantities; make this recipe for a different number of servings
 ---
 
 # Scale a recipe up or down for a different number of people without breaking the ratios

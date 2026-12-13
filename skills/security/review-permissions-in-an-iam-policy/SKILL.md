@@ -1,9 +1,11 @@
 ---
 name: review-permissions-in-an-iam-policy
 description: Review an IAM policy for unsafe actions, resource scope, and missing conditions. Use when the user wants an identity policy checked for excessive permissions before deployment.
-domain: security
-tags: [iam-policy, policy-review, cloud-security]
-triggers: ["review permissions in an iam policy", "audit wildcard permissions in a cloud policy", "find unsafe iam actions and resource scopes"]
+license: MIT
+metadata:
+  domain: security
+  tags: iam-policy, policy-review, cloud-security
+  triggers: review permissions in an iam policy; audit wildcard permissions in a cloud policy; find unsafe iam actions and resource scopes
 ---
 
 # Review an IAM policy for unsafe actions, resource scope, and missing conditions

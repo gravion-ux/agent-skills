@@ -1,9 +1,11 @@
 ---
 name: triage-a-legal-question-without-counsel
 description: Triage a legal question into what is known, what is urgent and what needs a qualified opinion. Use when the user has a legal question and needs to know how to act before counsel is available.
-domain: legal-compliance
-tags: [triage, legal-question, urgent]
-triggers: ["triage a legal question without counsel", "we have a legal question and no lawyer yet", "what should we do while waiting for advice"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: triage, legal-question, urgent
+  triggers: triage a legal question without counsel; we have a legal question and no lawyer yet; what should we do while waiting for advice
 ---
 
 # Triage a legal question into what is known, what is urgent and what needs a qualified opinion

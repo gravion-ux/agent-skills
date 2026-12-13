@@ -1,9 +1,11 @@
 ---
 name: find-local-food-and-markets
 description: Find the local food and markets that are worth the trip without relying on tourist lists. Use when the user wants to find somewhere genuine to eat or shop in a new place.
-domain: travel-lifestyle
-tags: [food, markets, local]
-triggers: ["find local food and markets", "where do locals eat in this city", "authentic market to visit"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: food, markets, local
+  triggers: find local food and markets; where do locals eat in this city; authentic market to visit
 ---
 
 # Find the local food and markets that are worth the trip without relying on tourist lists

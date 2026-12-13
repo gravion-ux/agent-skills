@@ -1,9 +1,11 @@
 ---
 name: edit-a-draft-for-clarity
 description: Edit a draft so each sentence states one idea in plain, concrete language. Use when the user wants an existing draft tightened for clarity.
-domain: content-creation
-tags: [editing, clarity, copyediting]
-triggers: ["edit a draft for clarity", "tighten my article draft", "copyedit my article"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: editing, clarity, copyediting
+  triggers: edit a draft for clarity; tighten my article draft; copyedit my article
 ---
 
 # Edit a draft so each sentence states one idea in plain, concrete language

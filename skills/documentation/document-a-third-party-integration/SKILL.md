@@ -1,9 +1,11 @@
 ---
 name: document-a-third-party-integration
 description: Document an integration's setup, data flow, limits, failures, and ownership boundaries. Use when the user wants documentation for a product that connects to a third-party service.
-domain: documentation
-tags: [integration, third-party, data-flow]
-triggers: ["third-party integration guide", "document a third-party integration", "integration setup and limits"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: integration, third-party, data-flow
+  triggers: third-party integration guide; document a third-party integration; integration setup and limits
 ---
 
 # Document an integration's setup, data flow, limits, failures, and ownership boundaries

@@ -1,9 +1,11 @@
 ---
 name: plan-a-screencast-recording
 description: Plan a screencast by scripting each screen change, the narration and the zoom level. Use when the user wants to record a software walkthrough.
-domain: video-audio
-tags: [screencast, tutorial, planning]
-triggers: ["plan a screencast recording", "script a software walkthrough", "prepare the screens for a demo capture"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: screencast, tutorial, planning
+  triggers: plan a screencast recording; script a software walkthrough; prepare the screens for a demo capture
 ---
 
 # Plan a screencast by scripting each screen change, the narration and the zoom level

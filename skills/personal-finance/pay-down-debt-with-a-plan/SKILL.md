@@ -1,9 +1,11 @@
 ---
 name: pay-down-debt-with-a-plan
 description: Pay down debt with an ordered plan that targets the highest cost first. Use when the user wants a concrete schedule for clearing credit card or other debts.
-domain: personal-finance
-tags: [debt, repayment, interest]
-triggers: ["pay down my debt with a plan", "clear my credit card debt fastest", "debt repayment schedule by interest rate"]
+license: MIT
+metadata:
+  domain: personal-finance
+  tags: debt, repayment, interest
+  triggers: pay down my debt with a plan; clear my credit card debt fastest; debt repayment schedule by interest rate
 ---
 
 # Pay down debt with an ordered plan that targets the highest cost first

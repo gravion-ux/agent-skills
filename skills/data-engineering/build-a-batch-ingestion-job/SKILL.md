@@ -1,9 +1,11 @@
 ---
 name: build-a-batch-ingestion-job
 description: Build a scheduled batch job that loads a source table into a warehouse target. Use when the user wants a batch job that pulls data from a source into a warehouse.
-domain: data-engineering
-tags: [batch, etl, ingestion]
-triggers: ["batch ingestion job", "build a scheduled batch load", "nightly warehouse load job"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: batch, etl, ingestion
+  triggers: batch ingestion job; build a scheduled batch load; nightly warehouse load job
 ---
 
 # Build a scheduled batch job that loads a source table into a warehouse target

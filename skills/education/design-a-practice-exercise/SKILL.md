@@ -1,9 +1,11 @@
 ---
 name: design-a-practice-exercise
 description: Design a practice exercise that isolates one skill and gives feedback on it. Use when the user wants an exercise for learners to practise a specific thing.
-domain: education
-tags: [practice, exercise, learning]
-triggers: ["design a practice exercise", "worksheet for practising one skill", "drill for a specific learning objective"]
+license: MIT
+metadata:
+  domain: education
+  tags: practice, exercise, learning
+  triggers: design a practice exercise; worksheet for practising one skill; drill for a specific learning objective
 ---
 
 # Design a practice exercise that isolates one skill and gives feedback on it

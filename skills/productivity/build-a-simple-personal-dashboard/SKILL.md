@@ -1,9 +1,11 @@
 ---
 name: build-a-simple-personal-dashboard
 description: Assemble a one-page dashboard of active commitments, time budget and current focus. Use when the user wants a single view of commitments, priorities and available time.
-domain: productivity
-tags: [dashboard, overview, weekly-review]
-triggers: ["simple personal dashboard", "one page view of my commitments", "build my personal review dashboard"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: dashboard, overview, weekly-review
+  triggers: simple personal dashboard; one page view of my commitments; build my personal review dashboard
 ---
 
 # Assemble a one-page dashboard of active commitments, time budget and current focus

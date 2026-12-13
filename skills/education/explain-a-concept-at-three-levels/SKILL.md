@@ -1,9 +1,11 @@
 ---
 name: explain-a-concept-at-three-levels
 description: Explain a concept three times, at a simple level, a working level and a precise level. Use when the user wants an explanation of one idea that works for different audiences.
-domain: education
-tags: [explanation, scaffolding, clarity]
-triggers: ["explain a concept at three levels", "same idea in simple and technical terms", "three versions of an explanation"]
+license: MIT
+metadata:
+  domain: education
+  tags: explanation, scaffolding, clarity
+  triggers: explain a concept at three levels; same idea in simple and technical terms; three versions of an explanation
 ---
 
 # Explain a concept three times, at a simple level, a working level and a precise level

@@ -1,9 +1,11 @@
 ---
 name: trace-a-slow-third-party-call
 description: Trace a slow third-party call to separate client delay, network delay, and provider delay. Use when the user needs to find where time is lost in an external dependency call.
-domain: observability
-tags: [third-party, dependency, latency]
-triggers: ["trace a slow third party call", "diagnose slow external api", "provider call latency breakdown"]
+license: MIT
+metadata:
+  domain: observability
+  tags: third-party, dependency, latency
+  triggers: trace a slow third party call; diagnose slow external api; provider call latency breakdown
 ---
 
 # Trace a slow third-party call to separate client delay, network delay, and provider delay

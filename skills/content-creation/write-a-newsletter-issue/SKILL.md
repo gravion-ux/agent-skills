@@ -1,9 +1,11 @@
 ---
 name: write-a-newsletter-issue
 description: Write a newsletter issue with a subject line, sections and a single primary action. Use when the user wants an email issue for subscribers.
-domain: content-creation
-tags: [newsletter, email, subscriber-update]
-triggers: ["write a newsletter issue", "draft an email newsletter", "newsletter for subscribers"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: newsletter, email, subscriber-update
+  triggers: write a newsletter issue; draft an email newsletter; newsletter for subscribers
 ---
 
 # Write a newsletter issue with a subject line, sections and a single primary action

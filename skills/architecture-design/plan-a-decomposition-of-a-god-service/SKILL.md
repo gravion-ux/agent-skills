@@ -1,9 +1,11 @@
 ---
 name: plan-a-decomposition-of-a-god-service
 description: Plan a decomposition of a god service into owned capabilities with incremental extraction. Use when the user needs to split a large service that has unclear or excessive responsibilities.
-domain: architecture-design
-tags: [god-service, decomposition, incremental-extraction]
-triggers: ["god service decomposition", "split a monolith by domain", "extract a capability from a large service"]
+license: MIT
+metadata:
+  domain: architecture-design
+  tags: god-service, decomposition, incremental-extraction
+  triggers: god service decomposition; split a monolith by domain; extract a capability from a large service
 ---
 
 # Plan a decomposition of a god service into owned capabilities with incremental extraction

@@ -1,9 +1,11 @@
 ---
 name: scan-preprint-servers-for-recent-work
 description: Scan preprint servers for recent work and label each result's review status. Use when the user needs an early view of new research that may not yet be peer reviewed.
-domain: research
-tags: [preprints, recent-research, review-status]
-triggers: ["recent research preprints", "scan preprint servers"]
+license: MIT
+metadata:
+  domain: research
+  tags: preprints, recent-research, review-status
+  triggers: recent research preprints; scan preprint servers
 ---
 
 # Scan preprint servers for recent work and label each result's review status

@@ -1,9 +1,11 @@
 ---
 name: migrate-a-site-to-a-modern-framework
 description: Migrate a legacy website to a modern framework while preserving routes, assets, and behaviour. Use when the user wants an existing website moved to a modern frontend framework.
-domain: web-development
-tags: [framework-migration, legacy-website, route-parity]
-triggers: ["modern web framework migration", "migrate a website to a modern frontend framework", "move a legacy site to a component framework"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: framework-migration, legacy-website, route-parity
+  triggers: modern web framework migration; migrate a website to a modern frontend framework; move a legacy site to a component framework
 ---
 
 # Migrate a legacy website to a modern framework while preserving routes, assets, and behaviour

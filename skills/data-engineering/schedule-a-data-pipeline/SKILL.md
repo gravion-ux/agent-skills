@@ -1,9 +1,11 @@
 ---
 name: schedule-a-data-pipeline
 description: Schedule a pipeline on a schedule that respects its dependencies and its load window. Use when the user wants to put a data pipeline on a recurring schedule.
-domain: data-engineering
-tags: [scheduling, orchestration, slate]
-triggers: ["schedule a data pipeline", "set a cron schedule for a pipeline", "orchestrate pipeline dependencies"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: scheduling, orchestration, slate
+  triggers: schedule a data pipeline; set a cron schedule for a pipeline; orchestrate pipeline dependencies
 ---
 
 # Schedule a pipeline on a schedule that respects its dependencies and its load window

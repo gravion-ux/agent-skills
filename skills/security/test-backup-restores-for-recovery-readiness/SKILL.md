@@ -1,9 +1,11 @@
 ---
 name: test-backup-restores-for-recovery-readiness
 description: Prove the backups restore by restoring one into an isolated environment and measuring the recovery time. Use when the user wants evidence that the backup set can be restored in practice.
-domain: security
-tags: [backup, restore, recovery]
-triggers: ["test backup restores for recovery readiness", "prove a backup can actually be restored", "run a disaster recovery restore test"]
+license: MIT
+metadata:
+  domain: security
+  tags: backup, restore, recovery
+  triggers: test backup restores for recovery readiness; prove a backup can actually be restored; run a disaster recovery restore test
 ---
 
 # Prove the backups restore by restoring one into an isolated environment and measuring the recovery time

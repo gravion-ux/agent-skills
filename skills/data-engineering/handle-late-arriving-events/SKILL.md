@@ -1,9 +1,11 @@
 ---
 name: handle-late-arriving-events
 description: Handle events that arrive after their window closed by defining a correction policy. Use when the user wants a pipeline to cope with events that arrive late.
-domain: data-engineering
-tags: [late-data, events, windows]
-triggers: ["handle late arriving events", "process events that arrive out of window", "apply late data corrections"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: late-data, events, windows
+  triggers: handle late arriving events; process events that arrive out of window; apply late data corrections
 ---
 
 # Handle events that arrive after their window closed by defining a correction policy

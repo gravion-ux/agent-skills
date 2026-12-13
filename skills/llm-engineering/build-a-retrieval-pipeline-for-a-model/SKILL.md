@@ -1,9 +1,11 @@
 ---
 name: build-a-retrieval-pipeline-for-a-model
 description: Build a repeatable pipeline that ingests documents, retrieves evidence, and supplies grounded context. Use when the user wants to connect a document corpus to a model application.
-domain: llm-engineering
-tags: [retrieval, rag, pipeline]
-triggers: ["llm retrieval pipeline", "build an llm rag pipeline", "retrieve context for an llm"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: retrieval, rag, pipeline
+  triggers: llm retrieval pipeline; build an llm rag pipeline; retrieve context for an llm
 ---
 
 # Build a repeatable pipeline that ingests documents, retrieves evidence, and supplies grounded context

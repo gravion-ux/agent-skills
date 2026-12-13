@@ -1,9 +1,11 @@
 ---
 name: teach-a-concept-through-a-worked-example
 description: Teach a concept with a worked example that shows every step and then asks for a new one. Use when the user wants to teach a procedure or a process by demonstration.
-domain: education
-tags: [worked-example, demonstration, teaching]
-triggers: ["teach through a worked example", "show the steps then have them try", "worked problem for teaching a process"]
+license: MIT
+metadata:
+  domain: education
+  tags: worked-example, demonstration, teaching
+  triggers: teach through a worked example; show the steps then have them try; worked problem for teaching a process
 ---
 
 # Teach a concept with a worked example that shows every step and then asks for a new one

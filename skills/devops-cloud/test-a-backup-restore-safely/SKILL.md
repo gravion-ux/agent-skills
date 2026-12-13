@@ -1,9 +1,11 @@
 ---
 name: test-a-backup-restore-safely
 description: Test a backup restore in an isolated sandbox without touching production data or access. Use when the user wants proof that backups restore cleanly without risking the live environment.
-domain: devops-cloud
-tags: [restore-test, sandbox, data-integrity, recovery]
-triggers: ["test a backup restore safely", "sandbox restore rehearsal", "prove backup recoverability"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: restore-test, sandbox, data-integrity, recovery
+  triggers: test a backup restore safely; sandbox restore rehearsal; prove backup recoverability
 ---
 
 # Test a backup restore in an isolated sandbox without touching production data or access

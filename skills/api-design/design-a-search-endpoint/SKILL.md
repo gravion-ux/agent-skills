@@ -1,9 +1,11 @@
 ---
 name: design-a-search-endpoint
 description: Defines a searchable collection with query filters, ordering, and bounded results. Use when the user needs an endpoint that finds resources by user-supplied criteria.
-domain: api-design
-tags: [search, filtering, query-parameters]
-triggers: ["api search endpoint", "design a filtered search api", "specify api search pagination"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: search, filtering, query-parameters
+  triggers: api search endpoint; design a filtered search api; specify api search pagination
 ---
 
 # Defines a searchable collection with query filters, ordering, and bounded results

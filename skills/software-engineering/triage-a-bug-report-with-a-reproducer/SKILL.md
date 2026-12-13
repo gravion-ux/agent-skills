@@ -1,9 +1,11 @@
 ---
 name: triage-a-bug-report-with-a-reproducer
 description: Turn a bug report into a minimal reproducer, a severity decision, and an automated regression test. Use when the user wants a defect report converted into actionable engineering work.
-domain: software-engineering
-tags: [bug-triage, reproducer, regression-testing]
-triggers: ["triage a bug with a reproducer", "minimize a defect reproduction"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: bug-triage, reproducer, regression-testing
+  triggers: triage a bug with a reproducer; minimize a defect reproduction
 ---
 
 # Turn a bug report into a minimal reproducer, a severity decision, and an automated regression test

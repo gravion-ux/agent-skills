@@ -1,9 +1,11 @@
 ---
 name: router-web-development
 description: Route work in the Web development domain to the right leaf skill. Use when a task clearly belongs to web-development.
-domain: web-development
-tags: [router, routing, web-development]
-triggers: ["route a web-development task", "which web-development skill should I use"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: router, routing, web-development
+  triggers: route a web-development task; which web-development skill should I use
 ---
 
 # Web development router

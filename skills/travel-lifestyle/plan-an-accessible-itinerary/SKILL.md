@@ -1,9 +1,11 @@
 ---
 name: plan-an-accessible-itinerary
 description: Plan an accessible itinerary around step-free routes, timing and real accessibility information. Use when the user needs a trip plan that works for someone with mobility or sensory needs.
-domain: travel-lifestyle
-tags: [accessibility, itinerary, planning]
-triggers: ["plan an accessible itinerary", "step free travel plan for someone with mobility needs", "accessible route planning"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: accessibility, itinerary, planning
+  triggers: plan an accessible itinerary; step free travel plan for someone with mobility needs; accessible route planning
 ---
 
 # Plan an accessible itinerary around step-free routes, timing and real accessibility information

@@ -1,9 +1,11 @@
 ---
 name: evaluate-a-model-with-precision-and-recall
 description: Assess classifier errors with precision, recall, and their underlying counts. Use when the user needs to compare classifier error rates for a business decision.
-domain: ml-model-training
-tags: [precision-recall, classification, model-evaluation]
-triggers: ["evaluate model with precision and recall", "precision recall evaluation", "classifier precision and recall"]
+license: MIT
+metadata:
+  domain: ml-model-training
+  tags: precision-recall, classification, model-evaluation
+  triggers: evaluate model with precision and recall; precision recall evaluation; classifier precision and recall
 ---
 
 # Assess classifier errors with precision, recall, and their underlying counts

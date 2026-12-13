@@ -1,9 +1,11 @@
 ---
 name: write-a-video-script
 description: Write a video script that fits the target duration, with each scene timed against the narration. Use when the user wants a script for a video of a known length.
-domain: video-audio
-tags: [script, video, writing]
-triggers: ["write a video script", "script for a video with timing", "draft the narration for a video"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: script, video, writing
+  triggers: write a video script; script for a video with timing; draft the narration for a video
 ---
 
 # Write a video script that fits the target duration, with each scene timed against the narration

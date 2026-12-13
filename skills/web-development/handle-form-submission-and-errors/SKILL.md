@@ -1,9 +1,11 @@
 ---
 name: handle-form-submission-and-errors
 description: Handle browser form submission states so pending, successful, and failed requests stay understandable. Use when the user wants a web form to report submission progress and failure clearly.
-domain: web-development
-tags: [form-submission, error-states, browser-forms]
-triggers: ["web form submission errors", "handle a browser form submit failure", "show an error after form submission"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: form-submission, error-states, browser-forms
+  triggers: web form submission errors; handle a browser form submit failure; show an error after form submission
 ---
 
 # Handle browser form submission states so pending, successful, and failed requests stay understandable

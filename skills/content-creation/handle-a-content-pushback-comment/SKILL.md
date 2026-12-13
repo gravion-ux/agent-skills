@@ -1,9 +1,11 @@
 ---
 name: handle-a-content-pushback-comment
 description: Reply to a critical comment accurately, calmly and with a clear resolution. Use when the user wants a reply to a critical comment on their content.
-domain: content-creation
-tags: [comment-reply, community, feedback]
-triggers: ["handle a content pushback comment", "reply to a critical comment", "answer a negative comment on my post"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: comment-reply, community, feedback
+  triggers: handle a content pushback comment; reply to a critical comment; answer a negative comment on my post
 ---
 
 # Reply to a critical comment accurately, calmly and with a clear resolution

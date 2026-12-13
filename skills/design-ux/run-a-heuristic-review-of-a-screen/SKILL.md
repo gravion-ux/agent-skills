@@ -1,9 +1,11 @@
 ---
 name: run-a-heuristic-review-of-a-screen
 description: Run a heuristic screen review and document concrete findings with severity and evidence. Use when the user wants an expert critique of an existing interface.
-domain: design-ux
-tags: [heuristic-review, usability-review, ux-audit, screen-critique]
-triggers: ["heuristic screen review", "run a heuristic review", "conduct a ux heuristic review"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: heuristic-review, usability-review, ux-audit, screen-critique
+  triggers: heuristic screen review; run a heuristic review; conduct a ux heuristic review
 ---
 
 # Run a heuristic screen review and document concrete findings with severity and evidence

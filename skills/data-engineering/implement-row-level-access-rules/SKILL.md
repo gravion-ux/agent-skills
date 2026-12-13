@@ -1,9 +1,11 @@
 ---
 name: implement-row-level-access-rules
 description: Apply row-level security so each user sees only the records their role permits in shared tables. Use when the user needs shared warehouse rows restricted by region, tenant or team.
-domain: data-engineering
-tags: [row-level-security, authorization, access-control]
-triggers: ["row level access rules", "restrict rows by role", "apply row level security"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: row-level-security, authorization, access-control
+  triggers: row level access rules; restrict rows by role; apply row level security
 ---
 
 # Apply row-level security so each user sees only the records their role permits in shared tables

@@ -1,9 +1,11 @@
 ---
 name: build-a-responsive-page-layout
 description: Build a responsive page layout that reflows cleanly from the smallest supported width to desktop. Use when the user wants a web page to adapt across supported viewport widths.
-domain: web-development
-tags: [responsive-layout, css-grid, frontend-ui]
-triggers: ["responsive web page layout", "build a breakpoint-based web layout", "make a web page adapt to mobile widths"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: responsive-layout, css-grid, frontend-ui
+  triggers: responsive web page layout; build a breakpoint-based web layout; make a web page adapt to mobile widths
 ---
 
 # Build a responsive page layout that reflows cleanly from the smallest supported width to desktop

@@ -1,9 +1,11 @@
 ---
 name: set-up-a-vpn-for-remote-access
 description: Establish a secure remote-access VPN and verify tunnel reachability from a client. Use when the user needs authorised remote users to reach private network resources.
-domain: networking
-tags: [vpn, remote-access, tunneling, security]
-triggers: ["set up a vpn for remote access", "configure vpn client connectivity", "give remote users access to the private network"]
+license: MIT
+metadata:
+  domain: networking
+  tags: vpn, remote-access, tunneling, security
+  triggers: set up a vpn for remote access; configure vpn client connectivity; give remote users access to the private network
 ---
 
 # Establish a secure remote-access VPN and verify tunnel reachability from a client

@@ -1,9 +1,11 @@
 ---
 name: review-an-api-for-consistency
 description: Reviews an API contract for inconsistent naming, payloads, and response behavior. Use when the user wants an existing API checked for contract consistency.
-domain: api-design
-tags: [api-review, consistency, contracts]
-triggers: ["review api consistency", "check api contract conventions", "audit api endpoint consistency"]
+license: MIT
+metadata:
+  domain: api-design
+  tags: api-review, consistency, contracts
+  triggers: review api consistency; check api contract conventions; audit api endpoint consistency
 ---
 
 # Reviews an API contract for inconsistent naming, payloads, and response behavior

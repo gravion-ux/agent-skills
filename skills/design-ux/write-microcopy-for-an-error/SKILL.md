@@ -1,9 +1,11 @@
 ---
 name: write-microcopy-for-an-error
 description: Write error microcopy that states what failed, why, and how to recover. Use when the user needs clear corrective text for a failed interface action.
-domain: design-ux
-tags: [microcopy, error-copy, recovery-guidance, interface-writing]
-triggers: ["error microcopy", "write microcopy for an error", "message a failed ui action"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: microcopy, error-copy, recovery-guidance, interface-writing
+  triggers: error microcopy; write microcopy for an error; message a failed ui action
 ---
 
 # Write error microcopy that states what failed, why, and how to recover

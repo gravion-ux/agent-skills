@@ -1,9 +1,11 @@
 ---
 name: plan-a-network-capacity-upgrade
 description: Plan a network capacity upgrade using measured demand, bottlenecks, and staged thresholds. Use when the user needs to size and sequence an upgrade before links or devices reach their limits.
-domain: networking
-tags: [capacity, upgrade, scaling, planning]
-triggers: ["plan a network capacity upgrade", "size an upgrade for link utilisation", "our network needs more bandwidth capacity"]
+license: MIT
+metadata:
+  domain: networking
+  tags: capacity, upgrade, scaling, planning
+  triggers: plan a network capacity upgrade; size an upgrade for link utilisation; our network needs more bandwidth capacity
 ---
 
 # Plan a network capacity upgrade using measured demand, bottlenecks, and staged thresholds

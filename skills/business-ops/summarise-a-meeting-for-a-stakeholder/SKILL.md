@@ -1,9 +1,11 @@
 ---
 name: summarise-a-meeting-for-a-stakeholder
 description: Summarize a meeting for a stakeholder with decisions, impact, actions, and open risks. Use when the user needs a stakeholder-focused summary rather than full meeting minutes.
-domain: business-ops
-tags: [stakeholder-comms, meeting-summary, decisions]
-triggers: ["stakeholder meeting summary", "summarize meeting for stakeholder", "stakeholder decision digest"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: stakeholder-comms, meeting-summary, decisions
+  triggers: stakeholder meeting summary; summarize meeting for stakeholder; stakeholder decision digest
 ---
 
 # Summarize a meeting for a stakeholder with decisions, impact, actions, and open risks

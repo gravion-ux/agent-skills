@@ -1,9 +1,11 @@
 ---
 name: respond-to-a-service-outage
 description: Restore a failed cloud service using the prepared rollback path while keeping an incident timeline. Use when the user needs to coordinate recovery from an active production service outage.
-domain: devops-cloud
-tags: [incident-response, outage, recovery, rollback]
-triggers: ["respond to a cloud service outage", "service outage recovery runbook", "restore a failed service"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: incident-response, outage, recovery, rollback
+  triggers: respond to a cloud service outage; service outage recovery runbook; restore a failed service
 ---
 
 # Restore a failed cloud service using the prepared rollback path while keeping an incident timeline

@@ -1,9 +1,11 @@
 ---
 name: push-notification-permission-flow
 description: Build a push notification permission flow that asks at the point of relevant user intent. Use when the user wants to request push notification access in a mobile or desktop app.
-domain: mobile-desktop
-tags: [push-notifications, permissions, user-consent]
-triggers: ["push notification permission", "request notification permission", "add a push opt-in flow"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: push-notifications, permissions, user-consent
+  triggers: push notification permission; request notification permission; add a push opt-in flow
 ---
 
 # Build a push notification permission flow that asks at the point of relevant user intent

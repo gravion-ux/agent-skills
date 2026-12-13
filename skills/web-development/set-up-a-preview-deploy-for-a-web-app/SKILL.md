@@ -1,9 +1,11 @@
 ---
 name: set-up-a-preview-deploy-for-a-web-app
 description: Set up a preview deploy that builds the front end, serves it, and announces the resulting URL. Use when the user wants each web change to get a shareable preview build.
-domain: web-development
-tags: [preview-deploy, ci, release]
-triggers: ["preview deploy for a web app", "share a preview build url", "set up per branch previews"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: preview-deploy, ci, release
+  triggers: preview deploy for a web app; share a preview build url; set up per branch previews
 ---
 
 # Set up a preview deploy that builds the front end, serves it, and announces the resulting URL

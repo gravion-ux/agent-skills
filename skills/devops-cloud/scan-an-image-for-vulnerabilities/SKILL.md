@@ -1,9 +1,11 @@
 ---
 name: scan-an-image-for-vulnerabilities
 description: Scan a container image for known vulnerabilities and produce a severity-ranked remediation list. Use when the user wants a container image checked for vulnerabilities before it ships.
-domain: devops-cloud
-tags: [container-scan, vulnerability, image, sbom]
-triggers: ["scan a container image for vulnerabilities", "image vulnerability scan report", "rank container image findings"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: container-scan, vulnerability, image, sbom
+  triggers: scan a container image for vulnerabilities; image vulnerability scan report; rank container image findings
 ---
 
 # Scan a container image for known vulnerabilities and produce a severity-ranked remediation list

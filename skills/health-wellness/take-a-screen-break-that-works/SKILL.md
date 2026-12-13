@@ -1,9 +1,11 @@
 ---
 name: take-a-screen-break-that-works
 description: Take a screen break that actually restores attention rather than scrolling through another feed. Use when the user wants a break from screen work that reduces fatigue instead of adding to it.
-domain: health-wellness
-tags: [breaks, eyes, focus]
-triggers: ["take a screen break that works", "rest my eyes during computer work", "break from the screen without scrolling"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: breaks, eyes, focus
+  triggers: take a screen break that works; rest my eyes during computer work; break from the screen without scrolling
 ---
 
 # Take a screen break that actually restores attention rather than scrolling through another feed

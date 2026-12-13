@@ -1,9 +1,11 @@
 ---
 name: refactor-for-testability
 description: Refactor code for testability by injecting dependencies without changing observable behavior. Use when the user wants difficult code refactored so its behavior can be tested reliably.
-domain: code-quality
-tags: [testability, dependency-injection, testing, code-quality]
-triggers: ["refactor for testability", "make code easier to test", "inject dependencies for tests"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: testability, dependency-injection, testing, code-quality
+  triggers: refactor for testability; make code easier to test; inject dependencies for tests
 ---
 
 # Refactor code for testability by injecting dependencies without changing observable behavior

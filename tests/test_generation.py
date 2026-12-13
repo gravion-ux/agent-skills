@@ -93,8 +93,9 @@ def test_rendered_router_lists_every_leaf_skill() -> None:
 
 def test_rendered_router_frontmatter_declares_triggers() -> None:
     fields, _ = parse_frontmatter(render_router_markdown("data-engineering", (SKILL,), PROFILE))
-    assert "triggers" in fields
-    assert "trigiggers" not in fields
+    assert "metadata" in fields
+    assert "triggers" not in fields
+    assert "domain" not in fields
 
 
 def test_rendered_index_is_valid_json_with_the_skill() -> None:

@@ -1,9 +1,11 @@
 ---
 name: add-a-citation-to-a-skill
 description: Add a citation to a skill so the claims in it can be traced back to their source. Use when the user wants a skill to record where its guidance came from.
-domain: agent-tooling-meta
-tags: [citation, sources, provenance]
-triggers: ["add a citation to a skill", "record where my skill guidance came from", "reference sources inside a skill"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: citation, sources, provenance
+  triggers: add a citation to a skill; record where my skill guidance came from; reference sources inside a skill
 ---
 
 # Add a citation to a skill so the claims in it can be traced back to their source

@@ -1,9 +1,11 @@
 ---
 name: router-video-audio
 description: Route work in the Video and audio production domain to the right leaf skill. Use when a task clearly belongs to video-audio.
-domain: video-audio
-tags: [router, routing, video-audio]
-triggers: ["route a video-audio task", "which video-audio skill should I use"]
+license: MIT
+metadata:
+  domain: video-audio
+  tags: router, routing, video-audio
+  triggers: route a video-audio task; which video-audio skill should I use
 ---
 
 # Video and audio production router

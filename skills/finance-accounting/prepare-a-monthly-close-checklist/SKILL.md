@@ -1,9 +1,11 @@
 ---
 name: prepare-a-monthly-close-checklist
 description: Prepare a monthly close checklist that lists every step, owner and dependency in order. Use when the user needs a repeatable checklist for closing the books each month.
-domain: finance-accounting
-tags: [close, checklist, monthly]
-triggers: ["monthly close checklist", "tasks to close the books each month", "period end checklist for finance"]
+license: MIT
+metadata:
+  domain: finance-accounting
+  tags: close, checklist, monthly
+  triggers: monthly close checklist; tasks to close the books each month; period end checklist for finance
 ---
 
 # Prepare a monthly close checklist that lists every step, owner and dependency in order

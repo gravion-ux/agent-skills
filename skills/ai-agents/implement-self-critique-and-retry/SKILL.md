@@ -1,9 +1,11 @@
 ---
 name: implement-self-critique-and-retry
 description: Implement a self-critique and retry loop that reruns failed agent work only when the failure is judged fixable. Use when the user needs an agent to recover from a bad result instead of returning it unchanged.
-domain: ai-agents
-tags: [retry, failure-handling, critique]
-triggers: ["self-critique and retry", "retry a failed agent run", "recover from a bad agent result"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: retry, failure-handling, critique
+  triggers: self-critique and retry; retry a failed agent run; recover from a bad agent result
 ---
 
 # Implement a self-critique and retry loop that reruns failed agent work only when the failure is judged fixable

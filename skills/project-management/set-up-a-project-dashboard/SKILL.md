@@ -1,9 +1,11 @@
 ---
 name: set-up-a-project-dashboard
 description: Set up a project dashboard that shows owners, dependencies, milestone health, and evidence-backed status. Use when the user needs a live, shared view of project delivery status.
-domain: project-management
-tags: [project-dashboard, visibility, status-tracking]
-triggers: ["set up a project dashboard", "project delivery dashboard", "build a milestone status dashboard"]
+license: MIT
+metadata:
+  domain: project-management
+  tags: project-dashboard, visibility, status-tracking
+  triggers: set up a project dashboard; project delivery dashboard; build a milestone status dashboard
 ---
 
 # Set up a project dashboard that shows owners, dependencies, milestone health, and evidence-backed status

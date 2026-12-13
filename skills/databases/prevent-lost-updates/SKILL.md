@@ -1,9 +1,11 @@
 ---
 name: prevent-lost-updates
 description: Prevent lost updates with atomic writes, row versions, or explicit transaction locks. Use when the user needs concurrent changes to one record without overwriting each other.
-domain: databases
-tags: [concurrency, lost-updates, transactions]
-triggers: ["prevent lost updates", "database concurrent write conflict", "avoid overwrite race condition"]
+license: MIT
+metadata:
+  domain: databases
+  tags: concurrency, lost-updates, transactions
+  triggers: prevent lost updates; database concurrent write conflict; avoid overwrite race condition
 ---
 
 # Prevent lost updates with atomic writes, row versions, or explicit transaction locks

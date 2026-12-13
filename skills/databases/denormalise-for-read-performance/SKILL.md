@@ -1,9 +1,11 @@
 ---
 name: denormalise-for-read-performance
 description: Denormalise selected database fields to remove costly joins on measured read paths. Use when the user needs a faster read model but can tolerate controlled data duplication.
-domain: databases
-tags: [denormalization, read-performance, data-modeling]
-triggers: ["denormalise for read performance", "denormalize database tables", "reduce joins on reads"]
+license: MIT
+metadata:
+  domain: databases
+  tags: denormalization, read-performance, data-modeling
+  triggers: denormalise for read performance; denormalize database tables; reduce joins on reads
 ---
 
 # Denormalise selected database fields to remove costly joins on measured read paths

@@ -1,9 +1,11 @@
 ---
 name: test-a-pipeline-with-synthetic-events
 description: Test a pipeline with synthetic events that reproduce the cases real data misses. Use when the user wants to prove a pipeline behaves correctly before real data arrives.
-domain: data-engineering
-tags: [testing, synthetic, fixtures]
-triggers: ["test a pipeline with synthetic events", "generate synthetic test events for a pipeline", "use a fixed seed to test a data job"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: testing, synthetic, fixtures
+  triggers: test a pipeline with synthetic events; generate synthetic test events for a pipeline; use a fixed seed to test a data job
 ---
 
 # Test a pipeline with synthetic events that reproduce the cases real data misses

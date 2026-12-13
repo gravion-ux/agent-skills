@@ -1,9 +1,11 @@
 ---
 name: remove-a-feature-flag-left-behind
 description: Remove a retired feature flag after confirming every branch and configuration key is dead. Use when the user wants a feature flag deleted after its rollout has finished.
-domain: code-quality
-tags: [feature-flags, cleanup, rollout, code-quality]
-triggers: ["remove retired feature flag", "delete stale flag branch", "feature flag cleanup"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: feature-flags, cleanup, rollout, code-quality
+  triggers: remove retired feature flag; delete stale flag branch; feature flag cleanup
 ---
 
 # Remove a retired feature flag after confirming every branch and configuration key is dead

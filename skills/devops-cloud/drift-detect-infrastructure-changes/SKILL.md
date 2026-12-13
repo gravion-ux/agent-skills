@@ -1,9 +1,11 @@
 ---
 name: drift-detect-infrastructure-changes
 description: Detect unmanaged changes between declared infrastructure code and the live cloud state. Use when the user wants scheduled or on-demand detection of cloud configuration drift.
-domain: devops-cloud
-tags: [drift-detection, infrastructure-as-code, reconciliation, audit]
-triggers: ["detect infrastructure drift", "compare cloud state to terraform code", "infrastructure drift report"]
+license: MIT
+metadata:
+  domain: devops-cloud
+  tags: drift-detection, infrastructure-as-code, reconciliation, audit
+  triggers: detect infrastructure drift; compare cloud state to terraform code; infrastructure drift report
 ---
 
 # Detect unmanaged changes between declared infrastructure code and the live cloud state

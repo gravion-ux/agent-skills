@@ -1,9 +1,11 @@
 ---
 name: travel-overnight-by-train
 description: Take an overnight train with the booking, packing and arrival details planned for comfort. Use when the user wants to travel overnight by train and save a night's accommodation.
-domain: travel-lifestyle
-tags: [train, overnight, rail]
-triggers: ["travel overnight by train", "sleeper train booking and packing", "night train berth versus seat"]
+license: MIT
+metadata:
+  domain: travel-lifestyle
+  tags: train, overnight, rail
+  triggers: travel overnight by train; sleeper train booking and packing; night train berth versus seat
 ---
 
 # Take an overnight train with the booking, packing and arrival details planned for comfort

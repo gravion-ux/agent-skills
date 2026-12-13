@@ -1,9 +1,11 @@
 ---
 name: router-mobile-desktop
 description: Route work in the Mobile and desktop applications domain to the right leaf skill. Use when a task clearly belongs to mobile-desktop.
-domain: mobile-desktop
-tags: [router, routing, mobile-desktop]
-triggers: ["route a mobile-desktop task", "which mobile-desktop skill should I use"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: router, routing, mobile-desktop
+  triggers: route a mobile-desktop task; which mobile-desktop skill should I use
 ---
 
 # Mobile and desktop applications router

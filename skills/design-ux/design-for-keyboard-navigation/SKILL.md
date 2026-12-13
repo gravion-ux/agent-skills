@@ -1,9 +1,11 @@
 ---
 name: design-for-keyboard-navigation
 description: Design a keyboard path with predictable focus order, visible focus, and useful shortcuts. Use when the user needs an interface to be fully operable without a pointer.
-domain: design-ux
-tags: [keyboard-navigation, focus-management, wcag, interaction-design]
-triggers: ["keyboard navigation design", "design for keyboard navigation", "make a ui keyboard accessible"]
+license: MIT
+metadata:
+  domain: design-ux
+  tags: keyboard-navigation, focus-management, wcag, interaction-design
+  triggers: keyboard navigation design; design for keyboard navigation; make a ui keyboard accessible
 ---
 
 # Design a keyboard path with predictable focus order, visible focus, and useful shortcuts

@@ -1,9 +1,11 @@
 ---
 name: block-harmful-agent-actions
 description: Block harmful agent actions through scoped policies, confirmation gates, and auditable denials. Use when the user needs an agent prevented from performing unsafe or unauthorized actions.
-domain: ai-agents
-tags: [action-safety, policy-enforcement, guardrails]
-triggers: ["block harmful agent actions", "deny unsafe agent tool calls", "gate dangerous agent operations"]
+license: MIT
+metadata:
+  domain: ai-agents
+  tags: action-safety, policy-enforcement, guardrails
+  triggers: block harmful agent actions; deny unsafe agent tool calls; gate dangerous agent operations
 ---
 
 # Block harmful agent actions through scoped policies, confirmation gates, and auditable denials

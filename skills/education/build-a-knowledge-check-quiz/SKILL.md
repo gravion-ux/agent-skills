@@ -1,9 +1,11 @@
 ---
 name: build-a-knowledge-check-quiz
 description: Build a knowledge check that tests recall quickly and points to what to review. Use when the user wants a short quiz to check what has been retained.
-domain: education
-tags: [quiz, knowledge-check, review]
-triggers: ["build a knowledge check quiz", "short recall quiz for my class", "quick facts test with review steps"]
+license: MIT
+metadata:
+  domain: education
+  tags: quiz, knowledge-check, review
+  triggers: build a knowledge check quiz; short recall quiz for my class; quick facts test with review steps
 ---
 
 # Build a knowledge check that tests recall quickly and points to what to review

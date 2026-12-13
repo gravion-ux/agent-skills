@@ -1,9 +1,11 @@
 ---
 name: warm-up-before-exercise
 description: Warm up before exercise with movements that prepare the specific activity. Use when the user wants a warm-up routine before a workout or a sport.
-domain: health-wellness
-tags: [warm-up, preparation, mobility]
-triggers: ["warm up before exercise", "dynamic warm up for my workout", "pre session warm up routine"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: warm-up, preparation, mobility
+  triggers: warm up before exercise; dynamic warm up for my workout; pre session warm up routine
 ---
 
 # Warm up before exercise with movements that prepare the specific activity

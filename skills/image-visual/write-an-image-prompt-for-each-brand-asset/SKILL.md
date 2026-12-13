@@ -1,9 +1,11 @@
 ---
 name: write-an-image-prompt-for-each-brand-asset
 description: Produce a prompt matrix that adapts one visual brief to every required brand asset. Use when the user needs generation prompts for a defined set of brand deliverables.
-domain: image-visual
-tags: [brand-prompts, asset-matrix, image-generation]
-triggers: ["write an image prompt for each brand asset", "create a brand asset prompt matrix", "prompt every planned brand image"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: brand-prompts, asset-matrix, image-generation
+  triggers: write an image prompt for each brand asset; create a brand asset prompt matrix; prompt every planned brand image
 ---
 
 # Produce a prompt matrix that adapts one visual brief to every required brand asset

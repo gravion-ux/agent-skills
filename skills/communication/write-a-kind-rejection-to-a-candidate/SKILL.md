@@ -1,9 +1,11 @@
 ---
 name: write-a-kind-rejection-to-a-candidate
 description: Reject a candidate kindly with a clear decision, respect and something concrete to take away. Use when the user needs to tell an unsuccessful candidate that they were not selected.
-domain: communication
-tags: [candidate, rejection, email]
-triggers: ["write a kind rejection to a candidate", "email a job applicant who was not selected", "respond to an unsuccessful interview candidate"]
+license: MIT
+metadata:
+  domain: communication
+  tags: candidate, rejection, email
+  triggers: write a kind rejection to a candidate; email a job applicant who was not selected; respond to an unsuccessful interview candidate
 ---
 
 # Reject a candidate kindly with a clear decision, respect and something concrete to take away

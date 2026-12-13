@@ -1,9 +1,11 @@
 ---
 name: remove-a-hot-path-allocation
 description: Remove repeated allocations from a hot path without changing observable behavior or ownership semantics. Use when the user wants to lower allocation pressure in a frequently executed path.
-domain: software-engineering
-tags: [allocations, hot-path, latency]
-triggers: ["remove hot path allocations", "optimize repeated object allocation"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: allocations, hot-path, latency
+  triggers: remove hot path allocations; optimize repeated object allocation
 ---
 
 # Remove repeated allocations from a hot path without changing observable behavior or ownership semantics

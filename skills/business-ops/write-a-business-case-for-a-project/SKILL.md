@@ -1,9 +1,11 @@
 ---
 name: write-a-business-case-for-a-project
 description: Build a business case for a project with value, costs, risks, and approval criteria. Use when the user needs to justify a project investment before a funding decision.
-domain: business-ops
-tags: [business-case, project-justification, investment]
-triggers: ["business case for project", "justify project investment", "project benefits and costs"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: business-case, project-justification, investment
+  triggers: business case for project; justify project investment; project benefits and costs
 ---
 
 # Build a business case for a project with value, costs, risks, and approval criteria

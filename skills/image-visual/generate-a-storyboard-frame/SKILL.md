@@ -1,9 +1,11 @@
 ---
 name: generate-a-storyboard-frame
 description: Generate a storyboard frame that communicates a scene's action, framing, and shot intent. Use when the user needs a still storyboard frame for planning a sequence or production.
-domain: image-visual
-tags: [storyboard, shot-planning, visual-development]
-triggers: ["generate a storyboard frame", "draw a still storyboard shot", "create a shot planning image"]
+license: MIT
+metadata:
+  domain: image-visual
+  tags: storyboard, shot-planning, visual-development
+  triggers: generate a storyboard frame; draw a still storyboard shot; create a shot planning image
 ---
 
 # Generate a storyboard frame that communicates a scene's action, framing, and shot intent

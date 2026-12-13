@@ -1,9 +1,11 @@
 ---
 name: measure-a-background-job-success-rate
 description: Measure background job success by counting terminal outcomes against attempted runs. Use when the user needs a reliable success rate for scheduled or asynchronous jobs.
-domain: observability
-tags: [jobs, success-rate, batch]
-triggers: ["measure background job success rate", "job completion percentage", "scheduled job failure rate"]
+license: MIT
+metadata:
+  domain: observability
+  tags: jobs, success-rate, batch
+  triggers: measure background job success rate; job completion percentage; scheduled job failure rate
 ---
 
 # Measure background job success by counting terminal outcomes against attempted runs

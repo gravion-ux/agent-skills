@@ -1,9 +1,11 @@
 ---
 name: write-a-quickstart-guide
 description: Give a new user a verified shortest path from installation to a working example. Use when the user wants a quickstart that reaches a useful result in minutes.
-domain: documentation
-tags: [quickstart, setup, first-success]
-triggers: ["quickstart guide", "write a quickstart guide", "quickstart for a tool"]
+license: MIT
+metadata:
+  domain: documentation
+  tags: quickstart, setup, first-success
+  triggers: quickstart guide; write a quickstart guide; quickstart for a tool
 ---
 
 # Give a new user a verified shortest path from installation to a working example

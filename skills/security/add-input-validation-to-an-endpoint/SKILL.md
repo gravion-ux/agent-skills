@@ -1,9 +1,11 @@
 ---
 name: add-input-validation-to-an-endpoint
 description: Add layered input validation to an endpoint before untrusted data reaches business logic. Use when the user wants an API endpoint to reject malformed or out-of-range input.
-domain: security
-tags: [input-validation, api-security, schema-validation]
-triggers: ["add input validation to an endpoint", "validate api request parameters", "reject malformed endpoint input"]
+license: MIT
+metadata:
+  domain: security
+  tags: input-validation, api-security, schema-validation
+  triggers: add input validation to an endpoint; validate api request parameters; reject malformed endpoint input
 ---
 
 # Add layered input validation to an endpoint before untrusted data reaches business logic

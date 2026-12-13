@@ -1,9 +1,11 @@
 ---
 name: prepare-a-data-processing-agreement
 description: Prepare a data processing agreement that covers the processor's duties and the audit rights. Use when the user needs a data processing agreement for a vendor that handles personal data.
-domain: legal-compliance
-tags: [dpa, privacy, contracts]
-triggers: ["prepare a data processing agreement", "processor terms for a vendor", "dpa clauses for personal data"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: dpa, privacy, contracts
+  triggers: prepare a data processing agreement; processor terms for a vendor; dpa clauses for personal data
 ---
 
 # Prepare a data processing agreement that covers the processor's duties and the audit rights

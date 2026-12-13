@@ -1,9 +1,11 @@
 ---
 name: document-a-data-pipeline
 description: Document a pipeline so another engineer can run, debug and extend it without help. Use when the user wants a data pipeline explained for other engineers.
-domain: data-engineering
-tags: [documentation, runbook, onboarding]
-triggers: ["document a data pipeline", "write a pipeline runbook", "explain an etl job for other engineers"]
+license: MIT
+metadata:
+  domain: data-engineering
+  tags: documentation, runbook, onboarding
+  triggers: document a data pipeline; write a pipeline runbook; explain an etl job for other engineers
 ---
 
 # Document a pipeline so another engineer can run, debug and extend it without help

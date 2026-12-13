@@ -1,9 +1,11 @@
 ---
 name: run-a-personal-goal-review
 description: Review personal goals against evidence, reset stale ones and choose the next measure. Use when the user wants to assess whether their personal goals still reflect what matters.
-domain: productivity
-tags: [goal-review, reflection, accountability]
-triggers: ["personal goal review", "review my goals", "check progress on my goals"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: goal-review, reflection, accountability
+  triggers: personal goal review; review my goals; check progress on my goals
 ---
 
 # Review personal goals against evidence, reset stale ones and choose the next measure

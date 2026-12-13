@@ -1,9 +1,11 @@
 ---
 name: review-code-for-injection-risks
 description: Review code for injection paths and document reproducible fixes for each finding. Use when the user wants untrusted input paths reviewed for injection vulnerabilities.
-domain: security
-tags: [code-review, injection, taint-analysis]
-triggers: ["review code for injection risks", "scan source code for injection", "find injection vulnerabilities in code"]
+license: MIT
+metadata:
+  domain: security
+  tags: code-review, injection, taint-analysis
+  triggers: review code for injection risks; scan source code for injection; find injection vulnerabilities in code
 ---
 
 # Review code for injection paths and document reproducible fixes for each finding

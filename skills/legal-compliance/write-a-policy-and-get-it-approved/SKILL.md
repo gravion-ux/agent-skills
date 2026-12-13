@@ -1,9 +1,11 @@
 ---
 name: write-a-policy-and-get-it-approved
 description: Write a policy that people can follow and route it through the approval it actually needs. Use when the user wants to draft an internal policy and have it adopted.
-domain: legal-compliance
-tags: [policy, writing, approval]
-triggers: ["write a policy and get it approved", "draft an internal policy document", "who signs off a new policy"]
+license: MIT
+metadata:
+  domain: legal-compliance
+  tags: policy, writing, approval
+  triggers: write a policy and get it approved; draft an internal policy document; who signs off a new policy
 ---
 
 # Write a policy that people can follow and route it through the approval it actually needs

@@ -1,9 +1,11 @@
 ---
 name: build-an-accessible-navigation-menu
 description: Build an accessible navigation menu with semantic controls, focus handling, and predictable keyboard behavior. Use when the user wants a website menu to be usable by keyboard and assistive technology.
-domain: web-development
-tags: [accessible-menu, focus-management, keyboard-navigation]
-triggers: ["accessible web navigation menu", "build a keyboard-friendly navigation menu", "add accessible menu semantics to a site"]
+license: MIT
+metadata:
+  domain: web-development
+  tags: accessible-menu, focus-management, keyboard-navigation
+  triggers: accessible web navigation menu; build a keyboard-friendly navigation menu; add accessible menu semantics to a site
 ---
 
 # Build an accessible navigation menu with semantic controls, focus handling, and predictable keyboard behavior

@@ -1,9 +1,11 @@
 ---
 name: plan-a-lesson-for-a-substitute-teacher
 description: Plan a lesson a substitute can teach without knowing the class, with the class in order. Use when the user needs to leave a lesson for someone who does not know the students.
-domain: education
-tags: [substitute, lesson-plan, handover]
-triggers: ["plan a lesson for a substitute teacher", "cover work for my class", "leave a lesson for someone else to teach"]
+license: MIT
+metadata:
+  domain: education
+  tags: substitute, lesson-plan, handover
+  triggers: plan a lesson for a substitute teacher; cover work for my class; leave a lesson for someone else to teach
 ---
 
 # Plan a lesson a substitute can teach without knowing the class, with the class in order

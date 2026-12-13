@@ -1,9 +1,11 @@
 ---
 name: introduce-a-feature-flag
 description: Introduce a feature flag with a default state, cleanup owner, and tests for both branches. Use when the user wants new behavior released gradually through a controlled code flag.
-domain: software-engineering
-tags: [feature-flags, rollout, safe-release]
-triggers: ["introduce feature flag", "roll out behavior with flag", "add controlled code switch"]
+license: MIT
+metadata:
+  domain: software-engineering
+  tags: feature-flags, rollout, safe-release
+  triggers: introduce feature flag; roll out behavior with flag; add controlled code switch
 ---
 
 # Introduce a feature flag with a default state, cleanup owner, and tests for both branches

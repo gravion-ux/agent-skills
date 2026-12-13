@@ -1,9 +1,11 @@
 ---
 name: build-a-system-prompt-with-guardrails
 description: Build a system prompt with explicit behavior boundaries, escalation rules, and adversarial checks. Use when the user needs a system prompt that constrains model behavior in production.
-domain: llm-engineering
-tags: [system-prompt, guardrails, safety]
-triggers: ["llm system prompt guardrails", "guardrails for an llm system prompt", "llm policy system prompt"]
+license: MIT
+metadata:
+  domain: llm-engineering
+  tags: system-prompt, guardrails, safety
+  triggers: llm system prompt guardrails; guardrails for an llm system prompt; llm policy system prompt
 ---
 
 # Build a system prompt with explicit behavior boundaries, escalation rules, and adversarial checks

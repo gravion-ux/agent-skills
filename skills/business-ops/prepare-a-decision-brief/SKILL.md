@@ -1,9 +1,11 @@
 ---
 name: prepare-a-decision-brief
 description: Prepare a decision brief with options, evidence, trade-offs, risks, and a clear recommendation. Use when the user needs decision-makers to evaluate a consequential business choice.
-domain: business-ops
-tags: [decision-brief, options-analysis, risk-assessment]
-triggers: ["business decision brief", "prepare a business decision brief", "options and recommendation brief"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: decision-brief, options-analysis, risk-assessment
+  triggers: business decision brief; prepare a business decision brief; options and recommendation brief
 ---
 
 # Prepare a decision brief with options, evidence, trade-offs, risks, and a clear recommendation

@@ -1,9 +1,11 @@
 ---
 name: create-a-project-based-unit
 description: Create a project-based unit with a driving question, a deliverable and a clear assessment. Use when the user wants to teach a topic through an extended project.
-domain: education
-tags: [project-based, unit, planning]
-triggers: ["create a project based unit", "teach this topic through a project", "long term project for a class"]
+license: MIT
+metadata:
+  domain: education
+  tags: project-based, unit, planning
+  triggers: create a project based unit; teach this topic through a project; long term project for a class
 ---
 
 # Create a project-based unit with a driving question, a deliverable and a clear assessment

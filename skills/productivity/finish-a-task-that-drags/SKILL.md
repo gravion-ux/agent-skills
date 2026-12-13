@@ -1,9 +1,11 @@
 ---
 name: finish-a-task-that-drags
 description: Break a stalled task into a first action, a size limit and a defined stopping point. Use when the user keeps postponing one task and needs a way to move it to done.
-domain: productivity
-tags: [procrastination, task-breakdown, focus]
-triggers: ["finish a task that drags", "task I keep avoiding", "help me finish a stalled task"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: procrastination, task-breakdown, focus
+  triggers: finish a task that drags; task I keep avoiding; help me finish a stalled task
 ---
 
 # Break a stalled task into a first action, a size limit and a defined stopping point

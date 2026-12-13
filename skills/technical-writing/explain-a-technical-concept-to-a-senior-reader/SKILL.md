@@ -1,9 +1,11 @@
 ---
 name: explain-a-technical-concept-to-a-senior-reader
 description: Explain a technical concept to a senior reader in terms of decision and risk. Use when the user needs to explain a technical subject to someone who will decide about it.
-domain: technical-writing
-tags: [explainer, senior, decision]
-triggers: ["explain a technical concept to a senior reader", "brief an exec on this design", "technical summary for leadership"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: explainer, senior, decision
+  triggers: explain a technical concept to a senior reader; brief an exec on this design; technical summary for leadership
 ---
 
 # Explain a technical concept to a senior reader in terms of decision and risk

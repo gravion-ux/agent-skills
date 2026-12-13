@@ -1,9 +1,11 @@
 ---
 name: write-an-integration-test-for-an-api
 description: Write an integration test for an API that exercises a real request against a disposable server. Use when the user wants an API request tested end to end against a running service.
-domain: testing-qa
-tags: [integration-test, api, end-to-end]
-triggers: ["integration test for an api", "test an api endpoint", "api integration test request"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: integration-test, api, end-to-end
+  triggers: integration test for an api; test an api endpoint; api integration test request
 ---
 
 # Write an integration test for an API that exercises a real request against a disposable server

@@ -1,9 +1,11 @@
 ---
 name: measure-content-roi
 description: Measure content return by tying production cost to traffic, leads and revenue. Use when the user wants to judge whether content spending paid off.
-domain: content-creation
-tags: [roi, attribution, cost-analysis]
-triggers: ["measure content roi", "content return on investment", "is our content profitable"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: roi, attribution, cost-analysis
+  triggers: measure content roi; content return on investment; is our content profitable
 ---
 
 # Measure content return by tying production cost to traffic, leads and revenue

@@ -1,9 +1,11 @@
 ---
 name: router-agent-tooling-meta
 description: Route work in the Agent tooling and meta-skills domain to the right leaf skill. Use when a task clearly belongs to agent-tooling-meta.
-domain: agent-tooling-meta
-tags: [router, routing, agent-tooling-meta]
-triggers: ["route a agent-tooling-meta task", "which agent-tooling-meta skill should I use"]
+license: MIT
+metadata:
+  domain: agent-tooling-meta
+  tags: router, routing, agent-tooling-meta
+  triggers: route a agent-tooling-meta task; which agent-tooling-meta skill should I use
 ---
 
 # Agent tooling and meta-skills router

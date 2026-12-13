@@ -1,9 +1,11 @@
 ---
 name: run-a-group-activity
 description: Run a group activity where every member has a role and the output is collected on time. Use when the user is leading a group task in a class or a workshop.
-domain: education
-tags: [group-work, activity, facilitation]
-triggers: ["run a group activity", "manage group work in a class", "structure a team task with roles"]
+license: MIT
+metadata:
+  domain: education
+  tags: group-work, activity, facilitation
+  triggers: run a group activity; manage group work in a class; structure a team task with roles
 ---
 
 # Run a group activity where every member has a role and the output is collected on time

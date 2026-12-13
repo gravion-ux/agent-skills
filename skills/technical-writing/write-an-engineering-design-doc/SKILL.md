@@ -1,9 +1,11 @@
 ---
 name: write-an-engineering-design-doc
 description: Write an engineering design document that covers the context, the shape and the trade-offs. Use when the user needs to document how a system or feature should be built.
-domain: technical-writing
-tags: [design-doc, architecture, engineering]
-triggers: ["write an engineering design doc", "document how this feature should be built", "design document for a system change"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: design-doc, architecture, engineering
+  triggers: write an engineering design doc; document how this feature should be built; design document for a system change
 ---
 
 # Write an engineering design document that covers the context, the shape and the trade-offs

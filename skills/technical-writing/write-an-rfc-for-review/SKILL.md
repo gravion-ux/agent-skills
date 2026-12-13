@@ -1,9 +1,11 @@
 ---
 name: write-an-rfc-for-review
 description: Write an RFC that makes review easy by stating the decision and the objections early. Use when the user wants to propose a change for structured team review.
-domain: technical-writing
-tags: [rfc, review, proposal]
-triggers: ["write an rfc for review", "request for comments document", "propose a change for team review"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: rfc, review, proposal
+  triggers: write an rfc for review; request for comments document; propose a change for team review
 ---
 
 # Write an RFC that makes review easy by stating the decision and the objections early

@@ -1,9 +1,11 @@
 ---
 name: edit-a-document-for-clarity
 description: Edit a document for clarity by cutting what the reader does not need and ordering what they do. Use when the user has a draft that is correct but hard to follow.
-domain: technical-writing
-tags: [editing, clarity, structure]
-triggers: ["edit a document for clarity", "this draft is hard to follow", "tighten my technical writing"]
+license: MIT
+metadata:
+  domain: technical-writing
+  tags: editing, clarity, structure
+  triggers: edit a document for clarity; this draft is hard to follow; tighten my technical writing
 ---
 
 # Edit a document for clarity by cutting what the reader does not need and ordering what they do

@@ -1,9 +1,11 @@
 ---
 name: router-business-ops
 description: Route work in the Business operations domain to the right leaf skill. Use when a task clearly belongs to business-ops.
-domain: business-ops
-tags: [router, routing, business-ops]
-triggers: ["route a business-ops task", "which business-ops skill should I use"]
+license: MIT
+metadata:
+  domain: business-ops
+  tags: router, routing, business-ops
+  triggers: route a business-ops task; which business-ops skill should I use
 ---
 
 # Business operations router

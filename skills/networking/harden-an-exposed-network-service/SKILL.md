@@ -1,9 +1,11 @@
 ---
 name: harden-an-exposed-network-service
 description: Harden an internet-facing service by shrinking its exposure and verifying each control. Use when the user needs to reduce attack surface on a service reachable from an untrusted network.
-domain: networking
-tags: [hardening, exposure, security, tls]
-triggers: ["harden an exposed network service", "reduce the attack surface of this public service", "secure an internet facing network endpoint"]
+license: MIT
+metadata:
+  domain: networking
+  tags: hardening, exposure, security, tls
+  triggers: harden an exposed network service; reduce the attack surface of this public service; secure an internet facing network endpoint
 ---
 
 # Harden an internet-facing service by shrinking its exposure and verifying each control

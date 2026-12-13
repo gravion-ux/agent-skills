@@ -1,9 +1,11 @@
 ---
 name: handle-screen-rotation-and-resizing
 description: Handle rotation and resizing while preserving navigation state, focus, and user input. Use when the user needs an app to remain usable during screen rotation or window resizing.
-domain: mobile-desktop
-tags: [responsive-state, rotation, window-resizing]
-triggers: ["screen rotation handling", "preserve state while resizing", "handle foldable app layouts"]
+license: MIT
+metadata:
+  domain: mobile-desktop
+  tags: responsive-state, rotation, window-resizing
+  triggers: screen rotation handling; preserve state while resizing; handle foldable app layouts
 ---
 
 # Handle rotation and resizing while preserving navigation state, focus, and user input

@@ -1,9 +1,11 @@
 ---
 name: enforce-mfa-for-an-organisation
 description: Require multi-factor authentication for every account, phased in by risk group. Use when the user wants to roll out mandatory second factors across an organisation.
-domain: security
-tags: [mfa, identity, policy]
-triggers: ["enforce mfa for an organisation", "require multi factor authentication everywhere", "roll out two factor authentication"]
+license: MIT
+metadata:
+  domain: security
+  tags: mfa, identity, policy
+  triggers: enforce mfa for an organisation; require multi factor authentication everywhere; roll out two factor authentication
 ---
 
 # Require multi-factor authentication for every account, phased in by risk group

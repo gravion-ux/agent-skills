@@ -1,9 +1,11 @@
 ---
 name: write-a-replay-test-from-a-production-log
 description: Write a replay test from a sanitised production log line and assert the same handling outcome. Use when the user wants a real production incident captured as a repeatable test.
-domain: testing-qa
-tags: [replay-testing, log-fixtures, incident-regression]
-triggers: ["replay test from a production log", "turn a production log into a test", "replay a log line in a test"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: replay-testing, log-fixtures, incident-regression
+  triggers: replay test from a production log; turn a production log into a test; replay a log line in a test
 ---
 
 # Write a replay test from a sanitised production log line and assert the same handling outcome

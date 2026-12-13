@@ -1,9 +1,11 @@
 ---
 name: name-tests-so-failures-explain-themselves
 description: Name tests so a failing test line states the behaviour, input, and expected result. Use when the user wants readable failure output from a large test suite.
-domain: testing-qa
-tags: [test-naming, readability, failure-output]
-triggers: ["name tests so failures explain themselves", "rename a test to be clearer", "readable test names"]
+license: MIT
+metadata:
+  domain: testing-qa
+  tags: test-naming, readability, failure-output
+  triggers: name tests so failures explain themselves; rename a test to be clearer; readable test names
 ---
 
 # Name tests so a failing test line states the behaviour, input, and expected result

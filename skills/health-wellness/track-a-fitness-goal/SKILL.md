@@ -1,9 +1,11 @@
 ---
 name: track-a-fitness-goal
 description: Track a fitness goal with one honest measure and a weekly review that changes the plan. Use when the user wants to track progress towards a fitness goal over weeks or months.
-domain: health-wellness
-tags: [tracking, fitness, goal]
-triggers: ["track a fitness goal", "log progress towards my training target", "measure my fitness progress weekly"]
+license: MIT
+metadata:
+  domain: health-wellness
+  tags: tracking, fitness, goal
+  triggers: track a fitness goal; log progress towards my training target; measure my fitness progress weekly
 ---
 
 # Track a fitness goal with one honest measure and a weekly review that changes the plan

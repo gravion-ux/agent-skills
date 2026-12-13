@@ -1,9 +1,11 @@
 ---
 name: spot-a-nullable-bug-by-reading-types
 description: Locate a nullable dereference bug by following declared types and ownership boundaries. Use when the user suspects a null dereference or missing-value bug in typed code.
-domain: code-quality
-tags: [null-safety, static-types, bug-detection, code-quality]
-triggers: ["nullable type bug", "read types to spot null bug", "nullable dereference review"]
+license: MIT
+metadata:
+  domain: code-quality
+  tags: null-safety, static-types, bug-detection, code-quality
+  triggers: nullable type bug; read types to spot null bug; nullable dereference review
 ---
 
 # Locate a nullable dereference bug by following declared types and ownership boundaries

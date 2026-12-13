@@ -1,9 +1,11 @@
 ---
 name: work-with-a-tired-brain
 description: Choose low-friction work for a tired period instead of pushing through the hardest task. Use when the user has little attention left and needs a workable plan for the remaining time.
-domain: productivity
-tags: [energy-management, low-energy, focus]
-triggers: ["work with a tired brain", "what can I do when I am exhausted", "low energy work session"]
+license: MIT
+metadata:
+  domain: productivity
+  tags: energy-management, low-energy, focus
+  triggers: work with a tired brain; what can I do when I am exhausted; low energy work session
 ---
 
 # Choose low-friction work for a tired period instead of pushing through the hardest task

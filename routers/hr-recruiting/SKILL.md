@@ -1,9 +1,11 @@
 ---
 name: router-hr-recruiting
 description: Route work in the HR and recruiting domain to the right leaf skill. Use when a task clearly belongs to hr-recruiting.
-domain: hr-recruiting
-tags: [router, routing, hr-recruiting]
-triggers: ["route a hr-recruiting task", "which hr-recruiting skill should I use"]
+license: MIT
+metadata:
+  domain: hr-recruiting
+  tags: router, routing, hr-recruiting
+  triggers: route a hr-recruiting task; which hr-recruiting skill should I use
 ---
 
 # HR and recruiting router

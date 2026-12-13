@@ -1,9 +1,11 @@
 ---
 name: write-a-thread-that-holds-attention
 description: Sequence a social thread so each post pulls the reader into the next one. Use when the user wants a multi-post thread that keeps readers scrolling.
-domain: content-creation
-tags: [thread, engagement, social-post]
-triggers: ["write a thread that holds attention", "social media thread", "write a post thread"]
+license: MIT
+metadata:
+  domain: content-creation
+  tags: thread, engagement, social-post
+  triggers: write a thread that holds attention; social media thread; write a post thread
 ---
 
 # Sequence a social thread so each post pulls the reader into the next one
