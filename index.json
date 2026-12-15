@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "generated_from": "catalog/source",
-  "skill_count": 1224,
+  "skill_count": 1225,
   "skills": [
     {
       "name": "add-a-citation-to-a-skill",
@@ -5744,6 +5744,12 @@
       "description": "Detect leaked secrets in continuous-integration workflows and block unsafe publication. Use when the user wants pipelines to stop committing or publishing exposed credentials.",
       "domain": "security",
       "path": "skills/security/detect-secret-leaks-in-ci/SKILL.md"
+    },
+    {
+      "name": "discover-and-disclose-a-random-site-finding",
+      "description": "Find fresh bug bounty targets yourself by rotating niche and region across custom-built ecommerce and SaaS sites, checking for a formal programme or disclosure route first, running passive-only recon, ranking leads by evidence, and disclosing confirmed findings directly when no programme exists. Use when the user wants to find fresh sites to hunt for bug bounty or responsible disclosure instead of waiting for an assigned programme target.",
+      "domain": "security",
+      "path": "skills/security/discover-and-disclose-a-random-site-finding/SKILL.md"
     },
     {
       "name": "enable-audit-logging-for-a-cloud-account",

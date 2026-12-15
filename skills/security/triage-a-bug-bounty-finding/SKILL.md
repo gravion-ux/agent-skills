@@ -56,4 +56,4 @@ Never test against a system without written authorisation, and never print crede
 
 - `hunt-verify-and-report-a-bug-bounty-finding`
 - `triage-a-security-finding`
-- `triage-a-dependency-confusion-risk`
+- `discover-and-disclose-a-random-site-finding`

@@ -71,6 +71,7 @@ Never test against a system without written authorisation, and never print crede
 | `dedupe-a-vulnerability-report` | Use when the user wants to know whether a vulnerability has already been reported, disclosed or fixed before spending effort on a report. |
 | `design-a-privilege-escalation-test` | Use when the user wants to test whether a low-privilege account can reach higher privileges. |
 | `detect-secret-leaks-in-ci` | Use when the user wants pipelines to stop committing or publishing exposed credentials. |
+| `discover-and-disclose-a-random-site-finding` | Use when the user wants to find fresh sites to hunt for bug bounty or responsible disclosure instead of waiting for an assigned programme target. |
 | `enable-audit-logging-for-a-cloud-account` | Use when the user wants proof that administrative actions are recorded for later investigation. |
 | `enforce-authorisation-on-an-api` | Use when the user needs API endpoints to enforce per-user and per-resource access. |
 | `enforce-mfa-for-an-organisation` | Use when the user wants to roll out mandatory second factors across an organisation. |

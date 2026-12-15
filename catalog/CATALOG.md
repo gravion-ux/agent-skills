@@ -2,7 +2,7 @@
 
 Generated from `catalog/source` at version 0.1.0.
 
-Total skills: 1224 across 42 domains.
+Total skills: 1225 across 42 domains.
 
 ## agent-tooling-meta
 
@@ -2069,7 +2069,7 @@ Router: `routers/sales-marketing/SKILL.md` — 26 skills.
 
 ## security
 
-Router: `routers/security/SKILL.md` — 66 skills.
+Router: `routers/security/SKILL.md` — 67 skills.
 
 - `add-input-validation-to-an-endpoint` — Add layered input validation to an endpoint before untrusted data reaches business logic.
   - Triggers: add input validation to an endpoint, validate api request parameters, reject malformed endpoint input
@@ -2097,6 +2097,8 @@ Router: `routers/security/SKILL.md` — 66 skills.
   - Triggers: design a privilege escalation test, test vertical privilege boundaries safely, prove role escalation is blocked
 - `detect-secret-leaks-in-ci` — Detect leaked secrets in continuous-integration workflows and block unsafe publication.
   - Triggers: detect secret leaks in ci, block pipelines that expose credentials, scan build logs and artefacts for secrets
+- `discover-and-disclose-a-random-site-finding` — Find fresh bug bounty targets yourself by rotating niche and region across custom-built ecommerce and SaaS sites, checking for a formal programme or disclosure route first, running passive-only recon, ranking leads by evidence, and disclosing confirmed findings directly when no programme exists.
+  - Triggers: find fresh sites for bug bounty, random site bounty hunting, discover new disclosure targets
 - `enable-audit-logging-for-a-cloud-account` — Turn on audit logging for a cloud account and confirm the trail reaches a durable destination.
   - Triggers: enable cloud audit logging, turn on an organisation activity trail, send cloud audit logs to a log store
 - `enforce-authorisation-on-an-api` — Enforce resource-level authorisation across API routes with deny-by-default access tests.

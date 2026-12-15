@@ -55,5 +55,5 @@ Never test against a system without written authorisation, and never print crede
 ## Related skills
 
 - `triage-a-bug-bounty-finding`
+- `discover-and-disclose-a-random-site-finding`
 - `dedupe-a-vulnerability-report`
-- `triage-a-security-finding`
