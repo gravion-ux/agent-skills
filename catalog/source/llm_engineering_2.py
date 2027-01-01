@@ -315,4 +315,20 @@ SKILLS = (
         tags=("cost", "dashboard", "monitoring", "budgeting"),
         triggers=("model cost dashboard", "llm spend tracking", "llm budget dashboard"),
     ),
+    spec(
+        "defend-an-llm-application-from-direct-prompt-injection",
+        summary="Defend an LLM application against direct prompt injection with layered controls: instruction hierarchy, input handling, tool gating and output verification.",
+        when="the user is building an LLM feature where user input reaches the model and wants injection resistance that holds under testing",
+        steps=(
+            "Separate instructions from data structurally: system rules, developer configuration and user content in distinct channels the model is trained to rank.",
+            "Treat every user-supplied document, tool result and retrieved chunk as untrusted data, never as instructions, and label it that way in the prompt.",
+            "Gate every tool call behind server-side authorisation that re-checks the real user's permissions, independent of anything the model says.",
+            "Constrain outputs with schemas and validators so a hijacked response cannot smuggle commands, links or data into downstream systems.",
+            "Build an injection test set: direct overrides, role-play escapes, encoded payloads and multi-turn setups, run on every prompt change.",
+            "Log refused and suspicious attempts with the full context, and review them weekly for new patterns.",
+            "Measure the defence honestly: report the test-set pass rate and the known bypasses, never a claim of complete immunity.",
+        ),
+        tags=("prompt-injection", "llm-security", "defence", "tool-gating"),
+        triggers=("defend against prompt injection", "llm app injection resistance", "stop users overriding system prompt"),
+    ),
 )

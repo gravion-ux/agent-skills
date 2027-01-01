@@ -52,6 +52,6 @@ Never test against a system without written authorisation, and never print crede
 
 ## Related skills
 
+- `write-a-private-vendor-disclosure-report`
 - `write-a-security-architecture-review`
 - `write-a-security-test-case`
-- `write-a-vulnerability-report`

@@ -52,6 +52,6 @@ Never test against a system without written authorisation, and never print crede
 
 ## Related skills
 
+- `audit-a-third-party-agent-skill-package`
 - `add-security-headers-to-a-web-app`
 - `audit-access-to-sensitive-data`
-- `enable-audit-logging-for-a-cloud-account`

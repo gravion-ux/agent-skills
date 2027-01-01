@@ -85,6 +85,7 @@ Never schedule rest, health or recovery time away to fit more work in.
 | `run-a-structured-brainstorm` | Use when the user wants a wide range of fresh ideas for a problem, project or decision and needs them narrowed to a defensible shortlist. |
 | `say-no-to-a-new-request` | Use when the user has been asked for more work and wants to refuse or redirect it. |
 | `set-a-phone-free-work-window` | Use when the user wants to work uninterrupted without phone notifications for a set period. |
+| `tailor-a-job-application-to-a-role` | Use when the user found a role they want and needs an application that matches its real requirements without inflating anything. |
 | `timebox-a-focus-session` | Use when the user wants to concentrate on one task for a set period of time. |
 | `track-how-your-time-actually-goes` | Use when the user wants to see where their time really went before replanning. |
 | `triage-a-to-do-list-after-travel` | Use when the user returns from travel with a backlog that no longer reflects their priorities. |

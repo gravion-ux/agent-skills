@@ -84,6 +84,7 @@ Never apply a destructive infrastructure change without explicit confirmation an
 | `promote-a-build-through-environments` | Use when the user wants to move the same tested build through successive release environments. |
 | `provision-a-cloud-environment` | Use when the user needs a new isolated environment created in a cloud account. |
 | `reduce-a-container-image-size` | Use when the user wants a smaller or faster-to-pull container image. |
+| `repair-a-failing-ci-pipeline` | Use when the user's continuous integration is failing and they want the pipeline green again without masking the real defect. |
 | `respond-to-a-service-outage` | Use when the user needs to coordinate recovery from an active production service outage. |
 | `right-size-cloud-compute-resources` | Use when the user wants to reduce cloud waste or improve instance sizing. |
 | `roll-back-a-bad-deployment` | Use when the user needs to roll back a deployment that broke the service. |

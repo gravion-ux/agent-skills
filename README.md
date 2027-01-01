@@ -4,7 +4,7 @@
 
 *Demo: routing a task to the best-matching skill in the library.*
 
-A library of **1,225 agent skills** across **42 domains**, with a deterministic router that
+A library of **1,239 agent skills** across **42 domains**, with a deterministic router that
 selects the right skill (and the right chain of skills) for any task — from everyday
 assistant work down to single-step micro-tasks.
 
@@ -16,7 +16,7 @@ assistant work down to single-step micro-tasks.
 
 **It is**
 
-- 1,225 hand-authored skills, each a complete nine-section playbook: purpose, when to use,
+- 1,239 hand-authored skills, each a complete nine-section playbook: purpose, when to use,
   when *not* to use, inputs, procedure, output contract, validation checklist, safety notes
   and related skills.
 - A deterministic BM25 router (`agentskills route`) that ranks the catalogue against a
@@ -42,37 +42,43 @@ assistant work down to single-step micro-tasks.
 
 | Domain | Skills | Domain | Skills |
 |---|---:|---|---:|
-| `ai-agents` | 57 | `agent-tooling-meta` | 26 |
+| `ai-agents` | 58 | `agent-tooling-meta` | 26 |
 | `api-design` | 22 | `architecture-design` | 26 |
 | `business-ops` | 30 | `code-quality` | 30 |
 | `communication` | 26 | `content-creation` | 30 |
 | `cooking-food` | 14 | `data-analysis` | 30 |
 | `data-engineering` | 40 | `databases` | 33 |
-| `design-ux` | 34 | `dev-experience` | 30 |
-| `devops-cloud` | 48 | `documentation` | 30 |
+| `design-ux` | 34 | `dev-experience` | 31 |
+| `devops-cloud` | 49 | `documentation` | 31 |
 | `education` | 22 | `finance-accounting` | 18 |
 | `health-wellness` | 18 | `home-diy` | 18 |
 | `hr-recruiting` | 18 | `image-visual` | 22 |
 | `legal-compliance` | 18 | `learning-skills` | 15 |
-| `llm-engineering` | 44 | `ml-model-training` | 34 |
+| `llm-engineering` | 45 | `ml-model-training` | 34 |
 | `mobile-desktop` | 22 | `networking` | 26 |
 | `observability` | 26 | `personal-finance` | 12 |
-| `productivity` | 35 | `project-management` | 26 |
+| `productivity` | 36 | `project-management` | 26 |
 | `relationships-social` | 11 | `research` | 27 |
-| `sales-marketing` | 26 | `security` | 67 |
+| `sales-marketing` | 26 | `security` | 74 |
 | `software-engineering` | 66 | `technical-writing` | 22 |
 | `testing-qa` | 34 | `travel-lifestyle` | 18 |
-| `video-audio` | 22 | `web-development` | 52 |
-| **Total** | **1,225** | | |
+| `video-audio` | 23 | `web-development` | 52 |
+| **Total** | **1,239** | | |
 
 The generated, always-current version of this table lives in
 [`catalog/CATALOG.md`](catalog/CATALOG.md).
+
+## Skills Directory listing
+
+This catalogue is indexed on [Skills Directory](https://www.skillsdirectory.com/authors/gravion-ux):
+1,268 entries (leaf skills plus domain routers) at last check, every one security-scanned
+and graded A. The leaf-skill count above is the source-of-truth number.
 
 ## Quick start
 
 Install individual skills into Claude Code, Codex, Cursor and 70+ other
 agents with the skills CLI — start with a pack-sized shortlist, not all
-1,225 (see [`packs/`](packs/README.md)):
+1,239 (see [`packs/`](packs/README.md)):
 
 ```bash
 npx skills add gravion-ux/agent-skills --skill hunt-verify-and-report-a-bug-bounty-finding
@@ -151,7 +157,7 @@ for hit in route(catalogue, "write a migration runbook", top=5):
    leaf skill in that domain with its "use when" clause, so an agent can pick a chain
    without reading the whole catalogue.
 
-The three layers are complementary: the scorer narrows 1,225 skills to a shortlist, the
+The three layers are complementary: the scorer narrows 1,239 skills to a shortlist, the
 routers give structural context, and the master skill applies judgement.
 
 **External routers and packs.** [`index.json`](index.json) is the slim public index —

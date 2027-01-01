@@ -53,5 +53,5 @@ Never test against a system without written authorisation, and never print crede
 ## Related skills
 
 - `add-input-validation-to-an-endpoint`
+- `build-a-security-research-evidence-log`
 - `prepare-for-a-security-questionnaire`
-- `respond-to-a-leaked-secret`

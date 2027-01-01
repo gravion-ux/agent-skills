@@ -54,4 +54,4 @@ Never publish audio or footage of a person without consent, and never strip attr
 
 - `write-a-video-script`
 - `record-a-voiceover-cleanly`
-- `write-a-shot-list-for-a-product-film`
+- `script-a-short-form-product-reel`

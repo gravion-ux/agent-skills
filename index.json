@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "generated_from": "catalog/source",
-  "skill_count": 1225,
+  "skill_count": 1239,
   "skills": [
     {
       "name": "add-a-citation-to-a-skill",
@@ -452,6 +452,12 @@
       "description": "Run an agent inside a Docker sandbox with pinned image, restricted mounts and a hard time limit. Use when the user wants an agent's code execution contained in a Docker container.",
       "domain": "ai-agents",
       "path": "skills/ai-agents/run-an-agent-in-a-docker-sandbox/SKILL.md"
+    },
+    {
+      "name": "run-voice-agent-quality-assurance",
+      "description": "Run quality assurance on a voice agent: scripted call scenarios, latency and interruption checks, transcript review and a scored defect list. Use when the user has a voice agent demo or deployment and wants to know exactly where it breaks before customers hear it.",
+      "domain": "ai-agents",
+      "path": "skills/ai-agents/run-voice-agent-quality-assurance/SKILL.md"
     },
     {
       "name": "schedule-a-recurring-agent-task",
@@ -2536,6 +2542,12 @@
       "path": "skills/dev-experience/speed-up-the-inner-development-loop/SKILL.md"
     },
     {
+      "name": "sync-a-developer-profile-across-platforms",
+      "description": "Sync a developer's public profiles across platforms so name, role, counts and links match everywhere, verified live on each surface. Use when the user wants every public profile to tell the same current story with no stale counts or ended roles still showing.",
+      "domain": "dev-experience",
+      "path": "skills/dev-experience/sync-a-developer-profile-across-platforms/SKILL.md"
+    },
+    {
       "name": "version-and-publish-a-shared-library",
       "description": "Version and release a shared library through reproducible builds, compatibility checks, and clear upgrade notes. Use when the user is preparing a versioned release of a shared code library.",
       "domain": "dev-experience",
@@ -2728,6 +2740,12 @@
       "path": "skills/devops-cloud/reduce-a-container-image-size/SKILL.md"
     },
     {
+      "name": "repair-a-failing-ci-pipeline",
+      "description": "Repair a red CI pipeline by reproducing the failure locally, fixing the root cause, and verifying green on the final commit before moving on. Use when the user's continuous integration is failing and they want the pipeline green again without masking the real defect.",
+      "domain": "devops-cloud",
+      "path": "skills/devops-cloud/repair-a-failing-ci-pipeline/SKILL.md"
+    },
+    {
       "name": "respond-to-a-service-outage",
       "description": "Restore a failed cloud service using the prepared rollback path while keeping an incident timeline. Use when the user needs to coordinate recovery from an active production service outage.",
       "domain": "devops-cloud",
@@ -2858,6 +2876,12 @@
       "description": "Describe a service's infrastructure as reviewable code instead of console clicks. Use when the user wants a service's cloud resources defined as code.",
       "domain": "devops-cloud",
       "path": "skills/devops-cloud/write-infrastructure-as-code-for-a-service/SKILL.md"
+    },
+    {
+      "name": "assemble-a-case-document-pack",
+      "description": "Assemble a professional document pack for a formal case: originals in order, a clean cover, page-checked fields and no internal analysis attached. Use when the user must submit documents to an authority, employer or institution and the pack has to be exact and professional.",
+      "domain": "documentation",
+      "path": "skills/documentation/assemble-a-case-document-pack/SKILL.md"
     },
     {
       "name": "capture-a-screen-recording-as-documentation",
@@ -4030,6 +4054,12 @@
       "path": "skills/llm-engineering/cut-prompt-tokens-without-losing-accuracy/SKILL.md"
     },
     {
+      "name": "defend-an-llm-application-from-direct-prompt-injection",
+      "description": "Defend an LLM application against direct prompt injection with layered controls: instruction hierarchy, input handling, tool gating and output verification. Use when the user is building an LLM feature where user input reaches the model and wants injection resistance that holds under testing.",
+      "domain": "llm-engineering",
+      "path": "skills/llm-engineering/defend-an-llm-application-from-direct-prompt-injection/SKILL.md"
+    },
+    {
       "name": "design-a-model-in-the-loop-classifier",
       "description": "Design a model-based classifier with labeled examples, calibrated thresholds, and a safe fallback. Use when the user wants an LLM to classify incoming records on a fixed taxonomy.",
       "domain": "llm-engineering",
@@ -5080,6 +5110,12 @@
       "path": "skills/productivity/set-a-phone-free-work-window/SKILL.md"
     },
     {
+      "name": "tailor-a-job-application-to-a-role",
+      "description": "Tailor a job application to one role: read the full description, map evidence to requirements, and write a short application with only verifiable claims. Use when the user found a role they want and needs an application that matches its real requirements without inflating anything.",
+      "domain": "productivity",
+      "path": "skills/productivity/tailor-a-job-application-to-a-role/SKILL.md"
+    },
+    {
       "name": "timebox-a-focus-session",
       "description": "Run one focused work session with a fixed timer, a single task and a clear finish. Use when the user wants to concentrate on one task for a set period of time.",
       "domain": "productivity",
@@ -5692,6 +5728,12 @@
       "path": "skills/security/apply-the-principle-of-least-privilege/SKILL.md"
     },
     {
+      "name": "audit-a-third-party-agent-skill-package",
+      "description": "Audit a third-party agent skill or plugin package before installing it: read every instruction file, flag hidden directives, secret access and unsafe tool permissions. Use when the user is about to install a third-party agent skill, plugin or MCP package and wants a supply-chain safety verdict first.",
+      "domain": "security",
+      "path": "skills/security/audit-a-third-party-agent-skill-package/SKILL.md"
+    },
+    {
       "name": "audit-access-to-sensitive-data",
       "description": "Audit access to sensitive data and produce a traceable record of unusual data exposure. Use when the user wants to review who accessed sensitive records and identify risky behaviour.",
       "domain": "security",
@@ -5708,6 +5750,12 @@
       "description": "Authenticate service-to-service calls with scoped identities and verified caller identity. Use when the user needs one backend service to call another with a trusted identity.",
       "domain": "security",
       "path": "skills/security/authenticate-service-to-service-calls/SKILL.md"
+    },
+    {
+      "name": "build-a-security-research-evidence-log",
+      "description": "Keep a tamper-evident evidence log for security research: timestamped captures, request and response pairs, controls and verdicts that survive triage scrutiny. Use when the user wants research evidence organised so any finding can be replayed and defended months later.",
+      "domain": "security",
+      "path": "skills/security/build-a-security-research-evidence-log/SKILL.md"
     },
     {
       "name": "build-a-vulnerability-management-program",
@@ -5806,6 +5854,12 @@
       "path": "skills/security/hunt-verify-and-report-a-bug-bounty-finding/SKILL.md"
     },
     {
+      "name": "hunt-wordpress-plugin-patch-siblings",
+      "description": "Diff a WordPress plugin security release against its previous version, identify exactly what was fixed, and hunt incomplete fixes and sibling bugs at every adjacent call site. Use when the user wants to audit a WordPress plugin right after a security fix ships, looking for the sibling issue the patch missed.",
+      "domain": "security",
+      "path": "skills/security/hunt-wordpress-plugin-patch-siblings/SKILL.md"
+    },
+    {
       "name": "implement-data-retention-controls",
       "description": "Apply retention rules so each data class is deleted on schedule and kept no longer. Use when the user wants records deleted automatically once the retention period ends.",
       "domain": "security",
@@ -5840,6 +5894,12 @@
       "description": "Manage encryption keys with controlled rotation, separation of duties, and recoverability. Use when the user needs an encryption key lifecycle designed for production use.",
       "domain": "security",
       "path": "skills/security/manage-encryption-keys/SKILL.md"
+    },
+    {
+      "name": "map-an-authorised-attack-surface",
+      "description": "Map the attack surface of an authorised target before testing: assets, roles, entry points and data flows, ranked by demonstrated-impact potential. Use when the user has written authorisation or a programme scope and wants a ranked testing map before sending a single probe.",
+      "domain": "security",
+      "path": "skills/security/map-an-authorised-attack-surface/SKILL.md"
     },
     {
       "name": "monitor-for-threat-intelligence-matches",
@@ -5900,6 +5960,12 @@
       "description": "Contain a suspected ransomware event by isolating affected hosts and preserving evidence first. Use when the user suspects encryption activity or destructive malware on production systems.",
       "domain": "security",
       "path": "skills/security/respond-to-a-ransomware-suspicion/SKILL.md"
+    },
+    {
+      "name": "retest-a-vendor-security-fix",
+      "description": "Retest a vendor's fixed build against the original proof of concept, with negative controls, and give an honest fixed, partial or still-vulnerable verdict. Use when the user has a fixed build or patched version from a vendor and must confirm whether the reported vulnerability is actually closed.",
+      "domain": "security",
+      "path": "skills/security/retest-a-vendor-security-fix/SKILL.md"
     },
     {
       "name": "review-code-for-injection-risks",
@@ -6010,6 +6076,12 @@
       "path": "skills/security/threat-model-a-new-feature/SKILL.md"
     },
     {
+      "name": "track-a-vulnerability-disclosure-timeline",
+      "description": "Track a private disclosure from first report to fix and credit: dates, replies, deadlines, follow-ups and the public record, without ever resending a duplicate. Use when the user has several vulnerability reports in flight with vendors and needs one honest timeline per report.",
+      "domain": "security",
+      "path": "skills/security/track-a-vulnerability-disclosure-timeline/SKILL.md"
+    },
+    {
       "name": "triage-a-bug-bounty-finding",
       "description": "Gate a bug bounty finding through seven validation questions on scope, authorisation, reproducibility, demonstrated impact, duplicates, severity and evidence before any report is drafted. Use when the user has a candidate bug bounty finding and needs to decide whether it is worth reporting to a programme.",
       "domain": "security",
@@ -6044,6 +6116,12 @@
       "description": "Write a Kubernetes network policy that limits which pods may talk to each other. Use when the user wants to restrict pod-to-pod traffic inside a Kubernetes namespace.",
       "domain": "security",
       "path": "skills/security/write-a-network-policy/SKILL.md"
+    },
+    {
+      "name": "write-a-private-vendor-disclosure-report",
+      "description": "Write a short private disclosure report to a vendor with no bounty programme: demonstrated impact first, proof, root cause, fix, and a clear credit request. Use when the user found a real vulnerability in a product with no security programme and wants to report it privately and directly to the vendor.",
+      "domain": "security",
+      "path": "skills/security/write-a-private-vendor-disclosure-report/SKILL.md"
     },
     {
       "name": "write-a-security-architecture-review",
@@ -7010,6 +7088,12 @@
       "description": "Record a voiceover with a treated room, a fixed microphone position and a quiet warm up. Use when the user wants to capture a clean voice track for a video or podcast.",
       "domain": "video-audio",
       "path": "skills/video-audio/record-a-voiceover-cleanly/SKILL.md"
+    },
+    {
+      "name": "script-a-short-form-product-reel",
+      "description": "Script a 30 to 40 second product reel with a two-second hook, synced captions, one clear claim and a comment-driving closing question. Use when the user wants a short vertical video that shows a tool or project working and earns saves, shares and comments.",
+      "domain": "video-audio",
+      "path": "skills/video-audio/script-a-short-form-product-reel/SKILL.md"
     },
     {
       "name": "storyboard-a-short-video",

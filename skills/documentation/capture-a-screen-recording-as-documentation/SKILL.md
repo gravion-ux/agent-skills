@@ -54,4 +54,4 @@ Never document a command you have not run, and never leave an internal secret in
 
 - `maintain-a-documentation-style-guide`
 - `plan-a-documentation-architecture`
-- `document-a-configuration-option`
+- `assemble-a-case-document-pack`

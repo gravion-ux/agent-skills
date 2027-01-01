@@ -54,4 +54,4 @@ Never document a command you have not run, and never leave an internal secret in
 
 - `capture-a-screen-recording-as-documentation`
 - `maintain-a-documentation-style-guide`
-- `document-a-configuration-option`
+- `assemble-a-case-document-pack`

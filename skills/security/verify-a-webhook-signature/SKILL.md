@@ -54,4 +54,4 @@ Never test against a system without written authorisation, and never print crede
 
 - `hunt-verify-and-report-a-bug-bounty-finding`
 - `add-security-headers-to-a-web-app`
-- `build-a-vulnerability-management-program`
+- `audit-a-third-party-agent-skill-package`

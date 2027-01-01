@@ -82,6 +82,7 @@ Never change a shared default that silently affects every developer without a mi
 | `seed-a-database-with-realistic-test-data` | Use when the user needs repeatable test data for local development or automated checks. |
 | `set-up-a-local-development-environment` | Use when the user needs a consistent local environment for a repository. |
 | `speed-up-the-inner-development-loop` | Use when the user experiences slow feedback while editing code in the repository. |
+| `sync-a-developer-profile-across-platforms` | Use when the user wants every public profile to tell the same current story with no stale counts or ended roles still showing. |
 | `version-and-publish-a-shared-library` | Use when the user is preparing a versioned release of a shared code library. |
 | `write-a-developer-cli-wrapper` | Use when the user wants a repository-specific command-line tool that simplifies a developer workflow. |
 | `write-a-developer-onboarding-checklist` | Use when the user is preparing an onboarding checklist for a new engineering hire. |

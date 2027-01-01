@@ -509,4 +509,20 @@ SKILLS = (
         tags=("brainstorming", "ideation", "creativity", "divergent-thinking", "prioritisation"),
         triggers=("brainstorm ideas for a problem", "generate a wide range of ideas", "structured brainstorming session"),
     ),
+    spec(
+        "tailor-a-job-application-to-a-role",
+        summary="Tailor a job application to one role: read the full description, map evidence to requirements, and write a short application with only verifiable claims.",
+        when="the user found a role they want and needs an application that matches its real requirements without inflating anything",
+        steps=(
+            "Read the full job description and extract the must-have requirements, the work mode, location and the exact application route.",
+            "Check eligibility honestly first: degree, experience, location and authorisation requirements the application cannot wish away.",
+            "Map each requirement to one piece of verifiable evidence: a project, a credit, a merged contribution or a measured result.",
+            "Lead the application with the strongest matching evidence in the first three lines, in the employer's own vocabulary.",
+            "State availability, notice period and compensation expectation only in the terms the user has approved, never invented.",
+            "Cut every claim that cannot be proven from a public link or a document, however good it sounds.",
+            "Submit through the route the description specifies, log the date and role, and follow up only where a reply arrives.",
+        ),
+        tags=("job-application", "career", "tailoring", "evidence"),
+        triggers=("tailor a job application", "apply for this role", "match my profile to a job description"),
+    ),
 )

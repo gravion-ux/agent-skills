@@ -58,6 +58,7 @@ Never document a command you have not run, and never leave an internal secret in
 
 | Skill | Use when |
 |---|---|
+| `assemble-a-case-document-pack` | Use when the user must submit documents to an authority, employer or institution and the pack has to be exact and professional. |
 | `capture-a-screen-recording-as-documentation` | Use when the user wants a screen recording to serve as usable product documentation. |
 | `document-a-configuration-option` | Use when the user needs a configuration option documented for adoption and support. |
 | `document-a-local-development-setup` | Use when the user wants a local development setup that another contributor can reproduce. |

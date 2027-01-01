@@ -1,12 +1,12 @@
 # tests/test_source_counts.py
 from catalog.source import domain_of
 
-TOTAL_SKILLS = 1225
+TOTAL_SKILLS = 1239
 TOTAL_DOMAINS = 42
 
 EXPECTED = {
     "agent-tooling-meta": 26,
-    "ai-agents": 57,
+    "ai-agents": 58,
     "api-design": 22,
     "architecture-design": 26,
     "business-ops": 30,
@@ -18,9 +18,9 @@ EXPECTED = {
     "data-engineering": 40,
     "databases": 33,
     "design-ux": 34,
-    "dev-experience": 30,
-    "devops-cloud": 48,
-    "documentation": 30,
+    "dev-experience": 31,
+    "devops-cloud": 49,
+    "documentation": 31,
     "education": 22,
     "finance-accounting": 18,
     "health-wellness": 18,
@@ -29,23 +29,23 @@ EXPECTED = {
     "image-visual": 22,
     "learning-skills": 15,
     "legal-compliance": 18,
-    "llm-engineering": 44,
+    "llm-engineering": 45,
     "ml-model-training": 34,
     "mobile-desktop": 22,
     "networking": 26,
     "observability": 26,
     "personal-finance": 12,
-    "productivity": 35,
+    "productivity": 36,
     "project-management": 26,
     "relationships-social": 11,
     "research": 27,
     "sales-marketing": 26,
-    "security": 67,
+    "security": 74,
     "software-engineering": 66,
     "technical-writing": 22,
     "testing-qa": 34,
     "travel-lifestyle": 18,
-    "video-audio": 22,
+    "video-audio": 23,
     "web-development": 52,
 }
 

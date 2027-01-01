@@ -53,5 +53,5 @@ Never test against a system without written authorisation, and never print crede
 ## Related skills
 
 - `add-security-headers-to-a-web-app`
-- `build-a-vulnerability-management-program`
-- `configure-a-cloud-firewall-baseline`
+- `audit-a-third-party-agent-skill-package`
+- `build-a-security-research-evidence-log`

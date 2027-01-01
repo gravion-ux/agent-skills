@@ -547,4 +547,20 @@ SKILLS = (
             "get a new engineer productive in seven days",
         ),
     ),
+    spec(
+        "sync-a-developer-profile-across-platforms",
+        summary="Sync a developer's public profiles across platforms so name, role, counts and links match everywhere, verified live on each surface.",
+        when="the user wants every public profile to tell the same current story with no stale counts or ended roles still showing",
+        steps=(
+            "List every surface first: code host, portfolio, professional network, writing platforms, bounty profiles and social accounts.",
+            "Verify the source-of-truth facts live before editing: project counts, credits, current role and links, never from memory.",
+            "Write one canonical identity line and reuse it verbatim, so search engines see the same entity everywhere.",
+            "Update one surface at a time and read it back publicly, because a saved edit that does not render is not done.",
+            "End finished roles with their real end date instead of deleting history, and remove stale claims that no longer verify.",
+            "Record what each surface now shows and which ones are blocked on sign-in, with the exact step needed to unblock them.",
+            "Re-check the whole set after any credit, role or count change, on the same day it changes.",
+        ),
+        tags=("profile", "portfolio", "sync", "identity"),
+        triggers=("sync developer profiles everywhere", "update all my profiles", "profile counts are stale"),
+    ),
 )

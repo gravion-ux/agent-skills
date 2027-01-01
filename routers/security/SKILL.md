@@ -62,9 +62,11 @@ Never test against a system without written authorisation, and never print crede
 | `add-security-headers-to-a-web-app` | Use when the user wants a web application to send a hardened set of browser security headers. |
 | `apply-data-classification-labels` | Use when the user wants to classify stored data and make the handling rules follow automatically. |
 | `apply-the-principle-of-least-privilege` | Use when the user wants service, user, or role permissions narrowed to justified access. |
+| `audit-a-third-party-agent-skill-package` | Use when the user is about to install a third-party agent skill, plugin or MCP package and wants a supply-chain safety verdict first. |
 | `audit-access-to-sensitive-data` | Use when the user wants to review who accessed sensitive records and identify risky behaviour. |
 | `audit-third-party-security-posture` | Use when the user wants to review the controls a supplier applies to your data. |
 | `authenticate-service-to-service-calls` | Use when the user needs one backend service to call another with a trusted identity. |
+| `build-a-security-research-evidence-log` | Use when the user wants research evidence organised so any finding can be replayed and defended months later. |
 | `build-a-vulnerability-management-program` | Use when the user wants a repeatable way to handle findings across many teams. |
 | `configure-a-cloud-firewall-baseline` | Use when the user wants a reviewed default deny firewall rule set for a cloud network. |
 | `configure-cors-safely` | Use when the user needs browser cross-origin requests controlled on an API service. |
@@ -81,12 +83,14 @@ Never test against a system without written authorisation, and never print crede
 | `harden-a-database-connection` | Use when the user wants to protect the path between an application and its database. |
 | `harden-a-kubernetes-cluster` | Use when the user wants to raise the security posture of an existing Kubernetes cluster. |
 | `hunt-verify-and-report-a-bug-bounty-finding` | Use when the user wants to hunt a bug bounty target end to end — finding, verifying, deduping and reporting real vulnerabilities without ever submitting an unproven claim. |
+| `hunt-wordpress-plugin-patch-siblings` | Use when the user wants to audit a WordPress plugin right after a security fix ships, looking for the sibling issue the patch missed. |
 | `implement-data-retention-controls` | Use when the user wants records deleted automatically once the retention period ends. |
 | `implement-secure-file-uploads` | Use when the user needs an application to accept user files without exposing unsafe content. |
 | `implement-secure-session-handling` | Use when the user needs server-side or token sessions secured across authentication events. |
 | `investigate-a-cloud-access-anomaly` | Use when the user reports an unfamiliar sign-in or unusual privilege use in a cloud account. |
 | `lock-down-an-ssh-server` | Use when the user wants to reduce the exposure of an SSH server on a reachable network. |
 | `manage-encryption-keys` | Use when the user needs an encryption key lifecycle designed for production use. |
+| `map-an-authorised-attack-surface` | Use when the user has written authorisation or a programme scope and wants a ranked testing map before sending a single probe. |
 | `monitor-for-threat-intelligence-matches` | Use when the user wants new threat data checked against the systems they run. |
 | `offboard-an-employee-securely` | Use when the user needs to revoke every access path for someone who is leaving. |
 | `patch-a-critical-cve` | Use when the user wants to remediate a published critical vulnerability on a live system. |
@@ -97,6 +101,7 @@ Never test against a system without written authorisation, and never print crede
 | `redact-sensitive-data-from-logs` | Use when the user wants to stop sensitive values reaching a log store or a third party collector. |
 | `respond-to-a-leaked-secret` | Use when the user reports a credential exposed in code, logs, chat, or a public repository. |
 | `respond-to-a-ransomware-suspicion` | Use when the user suspects encryption activity or destructive malware on production systems. |
+| `retest-a-vendor-security-fix` | Use when the user has a fixed build or patched version from a vendor and must confirm whether the reported vulnerability is actually closed. |
 | `review-code-for-injection-risks` | Use when the user wants untrusted input paths reviewed for injection vulnerabilities. |
 | `review-permissions-in-an-iam-policy` | Use when the user wants an identity policy checked for excessive permissions before deployment. |
 | `review-privileged-access-requests` | Use when the user must decide whether to grant temporary elevated access. |
@@ -115,12 +120,14 @@ Never test against a system without written authorisation, and never print crede
 | `test-backup-restores-for-recovery-readiness` | Use when the user wants evidence that the backup set can be restored in practice. |
 | `test-object-level-authorisation-on-an-api` | Use when the user wants to check whether an API enforces per-object ownership — the broken object level authorisation (BOLA/IDOR) class — on a system they own or are authorised to test. |
 | `threat-model-a-new-feature` | Use when the user wants a new feature assessed for threats before implementation. |
+| `track-a-vulnerability-disclosure-timeline` | Use when the user has several vulnerability reports in flight with vendors and needs one honest timeline per report. |
 | `triage-a-bug-bounty-finding` | Use when the user has a candidate bug bounty finding and needs to decide whether it is worth reporting to a programme. |
 | `triage-a-dependency-confusion-risk` | Use when the user suspects their build pulls internal packages whose names could be claimed or shadowed on a public package registry. |
 | `triage-a-security-finding` | Use when the user has a new security finding that needs validation and prioritisation. |
 | `verify-a-webhook-signature` | Use when the user needs an inbound webhook endpoint to authenticate sender messages. |
 | `verify-software-supply-chain-integrity` | Use when the user wants evidence that a released artefact came from the expected source. |
 | `write-a-network-policy` | Use when the user wants to restrict pod-to-pod traffic inside a Kubernetes namespace. |
+| `write-a-private-vendor-disclosure-report` | Use when the user found a real vulnerability in a product with no security programme and wants to report it privately and directly to the vendor. |
 | `write-a-security-architecture-review` | Use when the user wants a design checked for security before it is built. |
 | `write-a-security-test-case` | Use when the user wants a repeatable test for a specific security control or vulnerability. |
 | `write-a-vulnerability-report` | Use when the user has a confirmed vulnerability and needs a report a triager can reproduce and act on without follow-up questions. |

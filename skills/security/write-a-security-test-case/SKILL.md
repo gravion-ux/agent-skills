@@ -54,4 +54,4 @@ Never test against a system without written authorisation, and never print crede
 
 - `write-a-security-architecture-review`
 - `add-security-headers-to-a-web-app`
-- `design-a-privilege-escalation-test`
+- `build-a-security-research-evidence-log`

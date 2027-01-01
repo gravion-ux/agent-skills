@@ -52,6 +52,6 @@ Never document a command you have not run, and never leave an internal secret in
 
 ## Related skills
 
+- `assemble-a-case-document-pack`
 - `document-a-configuration-option`
 - `document-a-third-party-integration`
-- `structure-a-document-for-scanning`

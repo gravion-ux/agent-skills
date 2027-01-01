@@ -54,4 +54,4 @@ Never log raw prompts that may contain personal data, and never ship a prompt ch
 
 - `build-a-system-prompt-with-guardrails`
 - `cache-model-responses-by-prompt-hash`
-- `structure-a-prompt-with-context-and-instructions`
+- `defend-an-llm-application-from-direct-prompt-injection`

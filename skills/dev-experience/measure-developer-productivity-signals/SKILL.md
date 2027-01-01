@@ -54,4 +54,4 @@ Never change a shared default that silently affects every developer without a mi
 
 - `onboard-a-new-developer-in-a-week`
 - `publish-an-internal-developer-package`
-- `write-a-developer-cli-wrapper`
+- `sync-a-developer-profile-across-platforms`

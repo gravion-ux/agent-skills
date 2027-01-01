@@ -343,4 +343,20 @@ SKILLS = (
         tags=("release-automation", "pull-request", "changelog", "release"),
         triggers=("automate a release with a pull request", "release pull request workflow", "generate a changelog release pr"),
     ),
+    spec(
+        "repair-a-failing-ci-pipeline",
+        summary="Repair a red CI pipeline by reproducing the failure locally, fixing the root cause, and verifying green on the final commit before moving on.",
+        when="the user's continuous integration is failing and they want the pipeline green again without masking the real defect",
+        steps=(
+            "Read the failing job's log to the first real error, ignoring cascade failures and deprecation warnings.",
+            "Reproduce the exact failing command locally with the same versions the pipeline pins, and confirm it fails the same way.",
+            "Classify the cause honestly: code defect, test defect, environment drift or flaky infrastructure, with the evidence for the class.",
+            "Fix the root cause in the smallest change that addresses it, adding a regression test when the defect is in code.",
+            "Run the repository's full test suite locally and publish only when it passes, one repository at a time.",
+            "Verify the pipeline is green on the final commit, including lint, secret scan and code-scanning jobs, not just the test job.",
+            "Record the failure class and fix in the project log so the same red pipeline is recognised instantly next time.",
+        ),
+        tags=("ci", "pipeline", "repair", "green-build"),
+        triggers=("repair a failing ci pipeline", "fix red ci builds", "ci is failing how to fix"),
+    ),
 )

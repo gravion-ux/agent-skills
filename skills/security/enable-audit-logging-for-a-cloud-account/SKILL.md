@@ -52,6 +52,6 @@ Never test against a system without written authorisation, and never print crede
 
 ## Related skills
 
+- `audit-a-third-party-agent-skill-package`
 - `configure-a-cloud-firewall-baseline`
 - `investigate-a-cloud-access-anomaly`
-- `prepare-for-a-security-questionnaire`

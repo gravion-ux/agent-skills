@@ -448,4 +448,20 @@ SKILLS = (
         tags=("prompt-injection", "indirect-injection", "agent-security", "untrusted-content"),
         triggers=("protect an agent from prompt injection", "indirect prompt injection defence", "stop web pages instructing my agent"),
     ),
+    spec(
+        "run-voice-agent-quality-assurance",
+        summary="Run quality assurance on a voice agent: scripted call scenarios, latency and interruption checks, transcript review and a scored defect list.",
+        when="the user has a voice agent demo or deployment and wants to know exactly where it breaks before customers hear it",
+        steps=(
+            "Write call scenarios from real intents: booking, complaint, price question, angry caller, silent caller and mid-sentence interruption.",
+            "Measure the basics on every call: time to first audio, turn-taking gaps, barge-in behaviour and whether the agent talks over the caller.",
+            "Review transcripts against the audio, flagging misheard names, numbers and dates, because those are the errors callers remember.",
+            "Test the failure paths: unknown question, out-of-scope request, background noise and a caller who switches language mid-call.",
+            "Score each scenario pass, partial or fail with the exact timestamped moment that decided it.",
+            "Separate demo-ready from production-ready honestly: telephony, consent recording and compliance checks are their own gate.",
+            "Retest the fixed build against the same scenario set and report the score change, not a fresh impression.",
+        ),
+        tags=("voice-agent", "qa", "testing", "call-quality"),
+        triggers=("voice agent quality assurance", "test a voice agent", "voice bot call testing"),
+    ),
 )

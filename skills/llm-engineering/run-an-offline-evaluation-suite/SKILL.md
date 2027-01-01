@@ -54,4 +54,4 @@ Never log raw prompts that may contain personal data, and never ship a prompt ch
 
 - `run-an-ab-test-between-prompts`
 - `build-an-agentic-rag-loop`
-- `design-a-rag-evaluation-set`
+- `defend-an-llm-application-from-direct-prompt-injection`

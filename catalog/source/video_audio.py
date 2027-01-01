@@ -403,4 +403,20 @@ SKILLS = (
             "list every frame for a product video",
         ),
     ),
+    spec(
+        "script-a-short-form-product-reel",
+        summary="Script a 30 to 40 second product reel with a two-second hook, synced captions, one clear claim and a comment-driving closing question.",
+        when="the user wants a short vertical video that shows a tool or project working and earns saves, shares and comments",
+        steps=(
+            "Research the current format first: what hooks, pacing and caption styles are working this week in the niche.",
+            "Open with the result in the first two seconds, the working screen or the number, before any introduction.",
+            "Write one claim per beat, each beat three to five seconds, with the caption text matching the spoken words exactly.",
+            "Show the product doing the thing, not slides about the thing, and keep every frame filled and legible on a phone.",
+            "Close with a genuine question that invites a comment and a save-worthy summary frame worth screenshotting.",
+            "Check the render frame by frame for caption sync, watermark, audio level and any blurred or cropped text before posting.",
+            "Post once per platform with handles in the caption, and never repost the same reel as new.",
+        ),
+        tags=("reel", "short-video", "script", "captions"),
+        triggers=("script a product reel", "short form video hook", "make a tool demo reel"),
+    ),
 )

@@ -108,6 +108,7 @@ Never widen the tool allow-list without explicit approval, never run an irrevers
 | `route-a-task-to-a-smaller-model` | Use when the user wants eligible agent tasks delegated to a cheaper or faster model. |
 | `run-a-chief-verifier-multi-agent-task` | Use when the user wants a large task split across several agents with one accountable chief checking every result before it is used. |
 | `run-an-agent-in-a-docker-sandbox` | Use when the user wants an agent's code execution contained in a Docker container. |
+| `run-voice-agent-quality-assurance` | Use when the user has a voice agent demo or deployment and wants to know exactly where it breaks before customers hear it. |
 | `schedule-a-recurring-agent-task` | Use when the user wants an authorized agent action to run on a recurring schedule. |
 | `score-an-agent-run` | Use when the user wants to judge whether an agent run met its quality bar. |
 | `stream-agent-progress-to-a-user` | Use when the user wants live visibility into a long-running agent task. |

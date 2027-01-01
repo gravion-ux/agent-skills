@@ -53,5 +53,5 @@ Never test against a system without written authorisation, and never print crede
 ## Related skills
 
 - `add-security-headers-to-a-web-app`
+- `build-a-security-research-evidence-log`
 - `enable-audit-logging-for-a-cloud-account`
-- `run-a-security-awareness-session`

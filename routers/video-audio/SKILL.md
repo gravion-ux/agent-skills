@@ -75,6 +75,7 @@ Never publish audio or footage of a person without consent, and never strip attr
 | `plan-a-video-edit` | Use when the user wants to plan how a source recording becomes a finished edit. |
 | `record-a-demo-video` | Use when the user wants to capture a product demo for publishing. |
 | `record-a-voiceover-cleanly` | Use when the user wants to capture a clean voice track for a video or podcast. |
+| `script-a-short-form-product-reel` | Use when the user wants a short vertical video that shows a tool or project working and earns saves, shares and comments. |
 | `storyboard-a-short-video` | Use when the user wants a visual plan for a short piece of video. |
 | `write-a-shot-list-for-a-product-film` | Use when the user needs a shot list for a filmed product piece. |
 | `write-a-video-description-and-metadata` | Use when the user needs the publishing details that sit beside a finished video. |

@@ -52,6 +52,6 @@ Never schedule rest, health or recovery time away to fit more work in.
 
 ## Related skills
 
+- `tailor-a-job-application-to-a-role`
 - `triage-a-to-do-list-after-travel`
 - `automate-a-repetitive-admin-task`
-- `build-a-morning-routine-that-lasts`

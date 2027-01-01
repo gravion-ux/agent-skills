@@ -54,4 +54,4 @@ Never change a shared default that silently affects every developer without a mi
 
 - `adopt-a-new-linter-rule-safely`
 - `scaffold-a-new-service-repository`
-- `write-a-developer-cli-wrapper`
+- `sync-a-developer-profile-across-platforms`

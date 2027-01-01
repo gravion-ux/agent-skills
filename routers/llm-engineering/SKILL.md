@@ -74,6 +74,7 @@ Never log raw prompts that may contain personal data, and never ship a prompt ch
 | `compare-two-models-on-your-task` | Use when the user wants evidence for choosing between two LLMs for a specific workload. |
 | `constrain-a-model-output-to-json-schema` | Use when the user needs structured model output that downstream code can parse. |
 | `cut-prompt-tokens-without-losing-accuracy` | Use when the user has an llm prompt that exceeds its token budget. |
+| `defend-an-llm-application-from-direct-prompt-injection` | Use when the user is building an LLM feature where user input reaches the model and wants injection resistance that holds under testing. |
 | `design-a-model-in-the-loop-classifier` | Use when the user wants an LLM to classify incoming records on a fixed taxonomy. |
 | `design-a-rag-evaluation-set` | Use when the user needs a repeatable benchmark for a retrieval-augmented application. |
 | `design-a-schema-validated-tool-response` | Use when the user wants tool results constrained to a predictable machine-readable schema. |

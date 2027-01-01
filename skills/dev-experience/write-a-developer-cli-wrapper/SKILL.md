@@ -54,4 +54,4 @@ Never change a shared default that silently affects every developer without a mi
 
 - `write-a-developer-onboarding-checklist`
 - `onboard-a-new-developer-in-a-week`
-- `write-a-good-commit-message`
+- `sync-a-developer-profile-across-platforms`

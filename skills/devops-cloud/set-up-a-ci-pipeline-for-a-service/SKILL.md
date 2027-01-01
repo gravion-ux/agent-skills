@@ -54,4 +54,4 @@ Never apply a destructive infrastructure change without explicit confirmation an
 
 - `set-up-a-canary-environment-for-testing`
 - `set-up-a-cd-pipeline-with-safe-rollouts`
-- `set-up-a-virtual-network-and-subnets`
+- `repair-a-failing-ci-pipeline`

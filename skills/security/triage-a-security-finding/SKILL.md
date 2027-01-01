@@ -54,4 +54,4 @@ Never test against a system without written authorisation, and never print crede
 
 - `triage-a-bug-bounty-finding`
 - `add-security-headers-to-a-web-app`
-- `discover-and-disclose-a-random-site-finding`
+- `build-a-security-research-evidence-log`

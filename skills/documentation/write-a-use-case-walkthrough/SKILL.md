@@ -52,6 +52,6 @@ Never document a command you have not run, and never leave an internal secret in
 
 ## Related skills
 
+- `assemble-a-case-document-pack`
 - `write-a-changelog`
 - `write-a-checklist-in-a-runbook`
-- `write-a-comparison-table-of-options`

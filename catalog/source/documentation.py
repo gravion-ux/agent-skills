@@ -427,4 +427,20 @@ SKILLS = (
         tags=("style-guide", "writing-standards", "consistency"),
         triggers=("documentation style guide", "maintain documentation style rules", "writing rules for docs"),
     ),
+    spec(
+        "assemble-a-case-document-pack",
+        summary="Assemble a professional document pack for a formal case: originals in order, a clean cover, page-checked fields and no internal analysis attached.",
+        when="the user must submit documents to an authority, employer or institution and the pack has to be exact and professional",
+        steps=(
+            "List every document the submission requires and check each original exists before building anything.",
+            "Order the pack the way the reader will use it: cover, summary of what is enclosed, then originals in chronological order.",
+            "Check every front-page field against the originals: names, dates, reference numbers and addresses, character by character.",
+            "Remove anything internal: working notes, analysis and drafts never travel with a formal submission.",
+            "Produce one professional PDF, then read every page as the opposing reader would, hunting for anything that weakens the case.",
+            "Show the final pack to the owner for approval before it is sent, printed or uploaded anywhere.",
+            "Keep the sent copy, the receiving stamp or acknowledgement and the date together in the case record.",
+        ),
+        tags=("documents", "case-pack", "pdf", "submission"),
+        triggers=("assemble a document pack", "prepare case documents", "professional pdf submission pack"),
+    ),
 )

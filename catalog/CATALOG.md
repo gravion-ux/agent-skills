@@ -2,7 +2,7 @@
 
 Generated from `catalog/source` at version 0.1.0.
 
-Total skills: 1225 across 42 domains.
+Total skills: 1239 across 42 domains.
 
 ## agent-tooling-meta
 
@@ -63,7 +63,7 @@ Router: `routers/agent-tooling-meta/SKILL.md` — 26 skills.
 
 ## ai-agents
 
-Router: `routers/ai-agents/SKILL.md` — 57 skills.
+Router: `routers/ai-agents/SKILL.md` — 58 skills.
 
 - `add-human-approval-to-an-agent-step` — Add a human approval gate before an agent step that changes external state, with a recorded decision.
   - Triggers: human approval for an agent step, pause an agent for confirmation, add a confirm-before-run gate
@@ -163,6 +163,8 @@ Router: `routers/ai-agents/SKILL.md` — 57 skills.
   - Triggers: run a multi agent task with a chief verifier, coordinate subagents and verify their work, chief agent delegating to specialist agents
 - `run-an-agent-in-a-docker-sandbox` — Run an agent inside a Docker sandbox with pinned image, restricted mounts and a hard time limit.
   - Triggers: docker sandbox for an agent, run an agent in a container, containerised agent execution
+- `run-voice-agent-quality-assurance` — Run quality assurance on a voice agent: scripted call scenarios, latency and interruption checks, transcript review and a scored defect list.
+  - Triggers: voice agent quality assurance, test a voice agent, voice bot call testing
 - `schedule-a-recurring-agent-task` — Schedule a recurring agent task with isolated runs, bounded catch-up, and auditable outcomes.
   - Triggers: schedule a recurring agent task, run an agent on a schedule, repeat an automated agent job
 - `score-an-agent-run` — Score an agent run against the evaluation set and separate hard failures from partial outcomes.
@@ -867,7 +869,7 @@ Router: `routers/design-ux/SKILL.md` — 34 skills.
 
 ## dev-experience
 
-Router: `routers/dev-experience/SKILL.md` — 30 skills.
+Router: `routers/dev-experience/SKILL.md` — 31 skills.
 
 - `add-a-health-check-endpoint` — Add a health-check endpoint that reports service readiness without exposing sensitive internals.
   - Triggers: add a health check endpoint, create a service readiness probe, implement liveness and readiness endpoints
@@ -917,6 +919,8 @@ Router: `routers/dev-experience/SKILL.md` — 30 skills.
   - Triggers: set up local development environment, configure a reproducible dev environment, prepare my local developer setup
 - `speed-up-the-inner-development-loop` — Shorten the edit-to-feedback cycle by profiling and removing delays from the local build path.
   - Triggers: speed up the inner development loop, make local feedback faster, reduce edit to feedback time
+- `sync-a-developer-profile-across-platforms` — Sync a developer's public profiles across platforms so name, role, counts and links match everywhere, verified live on each surface.
+  - Triggers: sync developer profiles everywhere, update all my profiles, profile counts are stale
 - `version-and-publish-a-shared-library` — Version and release a shared library through reproducible builds, compatibility checks, and clear upgrade notes.
   - Triggers: version and publish a shared library, release a shared code package, cut a versioned library release
 - `write-a-developer-cli-wrapper` — Wrap a developer CLI with safe defaults, readable output, and commands that match the repository workflow.
@@ -932,7 +936,7 @@ Router: `routers/dev-experience/SKILL.md` — 30 skills.
 
 ## devops-cloud
 
-Router: `routers/devops-cloud/SKILL.md` — 48 skills.
+Router: `routers/devops-cloud/SKILL.md` — 49 skills.
 
 - `apply-a-cost-budget-to-cloud-resources` — Set budgets, quotas and alerts so cloud spend stays inside an agreed ceiling.
   - Triggers: apply a cloud cost budget, control cloud spending, set a cloud budget alert
@@ -986,6 +990,8 @@ Router: `routers/devops-cloud/SKILL.md` — 48 skills.
   - Triggers: provision a cloud environment, set up a new cloud account, create a cloud environment
 - `reduce-a-container-image-size` — Shrink a container image without changing how the service behaves.
   - Triggers: reduce container image size, shrink a docker image, speed up image pulls
+- `repair-a-failing-ci-pipeline` — Repair a red CI pipeline by reproducing the failure locally, fixing the root cause, and verifying green on the final commit before moving on.
+  - Triggers: repair a failing ci pipeline, fix red ci builds, ci is failing how to fix
 - `respond-to-a-service-outage` — Restore a failed cloud service using the prepared rollback path while keeping an incident timeline.
   - Triggers: respond to a cloud service outage, service outage recovery runbook, restore a failed service
 - `right-size-cloud-compute-resources` — Resize cloud compute from measured usage so capacity matches real demand.
@@ -1033,8 +1039,10 @@ Router: `routers/devops-cloud/SKILL.md` — 48 skills.
 
 ## documentation
 
-Router: `routers/documentation/SKILL.md` — 30 skills.
+Router: `routers/documentation/SKILL.md` — 31 skills.
 
+- `assemble-a-case-document-pack` — Assemble a professional document pack for a formal case: originals in order, a clean cover, page-checked fields and no internal analysis attached.
+  - Triggers: assemble a document pack, prepare case documents, professional pdf submission pack
 - `capture-a-screen-recording-as-documentation` — Turn a product recording into a focused guide with captions, steps, and checkpoints.
   - Triggers: screen recording guide, capture a screen recording as docs, record a product walkthrough
 - `document-a-configuration-option` — Define one configuration option with its type, default, behavior, and safe examples.
@@ -1436,7 +1444,7 @@ Router: `routers/legal-compliance/SKILL.md` — 18 skills.
 
 ## llm-engineering
 
-Router: `routers/llm-engineering/SKILL.md` — 44 skills.
+Router: `routers/llm-engineering/SKILL.md` — 45 skills.
 
 - `add-typed-function-definitions-for-tools` — Add typed function definitions that expose each tool's purpose, arguments, and result clearly.
   - Triggers: add typed function definitions, typed tool function schema, define model tool parameters
@@ -1470,6 +1478,8 @@ Router: `routers/llm-engineering/SKILL.md` — 44 skills.
   - Triggers: llm json schema output, llm structured output schema, validate llm json output
 - `cut-prompt-tokens-without-losing-accuracy` — Reduce prompt tokens with measured edits that preserve accuracy on a fixed evaluation set.
   - Triggers: cut llm prompt tokens, reduce llm prompt cost, llm prompt compression
+- `defend-an-llm-application-from-direct-prompt-injection` — Defend an LLM application against direct prompt injection with layered controls: instruction hierarchy, input handling, tool gating and output verification.
+  - Triggers: defend against prompt injection, llm app injection resistance, stop users overriding system prompt
 - `design-a-model-in-the-loop-classifier` — Design a model-based classifier with labeled examples, calibrated thresholds, and a safe fallback.
   - Triggers: model in loop classifier, llm classification prompt, classify records with confidence
 - `design-a-rag-evaluation-set` — Create a labelled evaluation set that tests retrieval and generation against realistic corpus questions.
@@ -1794,7 +1804,7 @@ Router: `routers/personal-finance/SKILL.md` — 12 skills.
 
 ## productivity
 
-Router: `routers/productivity/SKILL.md` — 35 skills.
+Router: `routers/productivity/SKILL.md` — 36 skills.
 
 - `automate-a-repetitive-admin-task` — Turn a repeated administrative chore into a rule the agent runs on a schedule.
   - Triggers: automate a repetitive admin task, set up a recurring admin automation, run this chore automatically
@@ -1850,6 +1860,8 @@ Router: `routers/productivity/SKILL.md` — 35 skills.
   - Triggers: say no to a new request, decline extra work politely, help me refuse a request
 - `set-a-phone-free-work-window` — Define a phone-free work window with a start signal, a backup device and a rule for emergencies.
   - Triggers: phone free work window, block my phone while I work, work without phone notifications
+- `tailor-a-job-application-to-a-role` — Tailor a job application to one role: read the full description, map evidence to requirements, and write a short application with only verifiable claims.
+  - Triggers: tailor a job application, apply for this role, match my profile to a job description
 - `timebox-a-focus-session` — Run one focused work session with a fixed timer, a single task and a clear finish.
   - Triggers: timebox a focus session, run a focus timer, one task focus block
 - `track-how-your-time-actually-goes` — Compare logged time with planned time and correct the next plan from the gap.
@@ -2069,7 +2081,7 @@ Router: `routers/sales-marketing/SKILL.md` — 26 skills.
 
 ## security
 
-Router: `routers/security/SKILL.md` — 67 skills.
+Router: `routers/security/SKILL.md` — 74 skills.
 
 - `add-input-validation-to-an-endpoint` — Add layered input validation to an endpoint before untrusted data reaches business logic.
   - Triggers: add input validation to an endpoint, validate api request parameters, reject malformed endpoint input
@@ -2079,12 +2091,16 @@ Router: `routers/security/SKILL.md` — 67 skills.
   - Triggers: apply data classification labels, label data by sensitivity level, set a data classification scheme
 - `apply-the-principle-of-least-privilege` — Reduce identity permissions to the minimum needed for each task and verify the result.
   - Triggers: apply the principle of least privilege, reduce service permissions to minimum access, tighten role scopes and permissions
+- `audit-a-third-party-agent-skill-package` — Audit a third-party agent skill or plugin package before installing it: read every instruction file, flag hidden directives, secret access and unsafe tool permissions.
+  - Triggers: audit a third party skill package, is this agent skill safe to install, check a plugin before installing
 - `audit-access-to-sensitive-data` — Audit access to sensitive data and produce a traceable record of unusual data exposure.
   - Triggers: audit access to sensitive data, review sensitive record access logs, detect unusual exports of confidential data
 - `audit-third-party-security-posture` — Assess a vendor's security posture with evidence and record the gaps you accept.
   - Triggers: audit third party security posture, review a supplier's security controls, assess vendor security evidence
 - `authenticate-service-to-service-calls` — Authenticate service-to-service calls with scoped identities and verified caller identity.
   - Triggers: authenticate service to service calls, secure internal api calls with workload identity, verify a calling service identity
+- `build-a-security-research-evidence-log` — Keep a tamper-evident evidence log for security research: timestamped captures, request and response pairs, controls and verdicts that survive triage scrutiny.
+  - Triggers: build an evidence log, organise proof of concept captures, security research record keeping
 - `build-a-vulnerability-management-program` — Set up a vulnerability programme that assigns, tracks and retires findings on a published schedule.
   - Triggers: build a vulnerability management program, run a vulnerability remediation programme, set fix deadlines for security findings
 - `configure-a-cloud-firewall-baseline` — Set a cloud firewall baseline that blocks public access except to the ports the service needs.
@@ -2117,6 +2133,8 @@ Router: `routers/security/SKILL.md` — 67 skills.
   - Triggers: harden a kubernetes cluster, apply pod security standards to a cluster, tighten kubernetes control plane settings
 - `hunt-verify-and-report-a-bug-bounty-finding` — Run a complete bug bounty hunt on an authorised target — scope first, then testing from low to high severity, safe verification, duplicate checking, a replayable proof of concept and a submission-ready report, stopping whenever a step cannot be proven.
   - Triggers: hunt a bug bounty target end to end, find verify and report a bug bounty bug, complete bug bounty hunt with poc and report
+- `hunt-wordpress-plugin-patch-siblings` — Diff a WordPress plugin security release against its previous version, identify exactly what was fixed, and hunt incomplete fixes and sibling bugs at every adjacent call site.
+  - Triggers: hunt wordpress patch siblings, diff a plugin security fix, incomplete wordpress plugin fix
 - `implement-data-retention-controls` — Apply retention rules so each data class is deleted on schedule and kept no longer.
   - Triggers: implement data retention controls, delete records on schedule automatically, set a legal hold on retention rules
 - `implement-secure-file-uploads` — Implement file uploads that constrain content, isolate storage, and block executable delivery.
@@ -2129,6 +2147,8 @@ Router: `routers/security/SKILL.md` — 67 skills.
   - Triggers: harden an ssh server, disable ssh password login, restrict ssh access to key based logins
 - `manage-encryption-keys` — Manage encryption keys with controlled rotation, separation of duties, and recoverability.
   - Triggers: manage encryption keys, rotate a data encryption key safely, design a production key lifecycle
+- `map-an-authorised-attack-surface` — Map the attack surface of an authorised target before testing: assets, roles, entry points and data flows, ranked by demonstrated-impact potential.
+  - Triggers: map an authorised attack surface, plan a security test scope, rank entry points before testing
 - `monitor-for-threat-intelligence-matches` — Watch threat intelligence feeds and confirm each match against the actual estate.
   - Triggers: monitor for threat intelligence matches, match threat indicators against your estate, watch a threat feed for real hits
 - `offboard-an-employee-securely` — Remove a departing employee's access while preserving the records needed for review.
@@ -2149,6 +2169,8 @@ Router: `routers/security/SKILL.md` — 67 skills.
   - Triggers: respond to a leaked secret, contain an exposed credential, handle a secret found in a repository
 - `respond-to-a-ransomware-suspicion` — Contain a suspected ransomware event by isolating affected hosts and preserving evidence first.
   - Triggers: respond to a ransomware suspicion, contain suspected ransomware activity, handle a suspected encryption attack
+- `retest-a-vendor-security-fix` — Retest a vendor's fixed build against the original proof of concept, with negative controls, and give an honest fixed, partial or still-vulnerable verdict.
+  - Triggers: retest a vendor fix, verify a patched build, is this vulnerability fixed now
 - `review-code-for-injection-risks` — Review code for injection paths and document reproducible fixes for each finding.
   - Triggers: review code for injection risks, scan source code for injection, find injection vulnerabilities in code
 - `review-permissions-in-an-iam-policy` — Review an IAM policy for unsafe actions, resource scope, and missing conditions.
@@ -2185,6 +2207,8 @@ Router: `routers/security/SKILL.md` — 67 skills.
   - Triggers: test object level authorisation, check an api for idor, bola test with two accounts
 - `threat-model-a-new-feature` — Produce an evidence-based threat model for a new feature before release.
   - Triggers: threat model a new feature, feature threat model, identify security threats for a feature
+- `track-a-vulnerability-disclosure-timeline` — Track a private disclosure from first report to fix and credit: dates, replies, deadlines, follow-ups and the public record, without ever resending a duplicate.
+  - Triggers: track disclosure timelines, follow up vulnerability reports, vendor report status tracking
 - `triage-a-bug-bounty-finding` — Gate a bug bounty finding through seven validation questions on scope, authorisation, reproducibility, demonstrated impact, duplicates, severity and evidence before any report is drafted.
   - Triggers: triage a bug bounty finding, should I report this bounty finding, validate a finding before submitting it
 - `triage-a-dependency-confusion-risk` — Triage a dependency-confusion risk by inventorying internal package names, checking whether they resolve on public registries, and closing the namespace gaps that let an attacker publish a malicious namesake.
@@ -2197,6 +2221,8 @@ Router: `routers/security/SKILL.md` — 67 skills.
   - Triggers: verify software supply chain integrity, confirm an artefact came from the expected source, check build provenance end to end
 - `write-a-network-policy` — Write a Kubernetes network policy that limits which pods may talk to each other.
   - Triggers: write a kubernetes network policy, restrict pod to pod traffic, limit namespace egress with a policy
+- `write-a-private-vendor-disclosure-report` — Write a short private disclosure report to a vendor with no bounty programme: demonstrated impact first, proof, root cause, fix, and a clear credit request.
+  - Triggers: report a bug to a vendor privately, write a vendor disclosure email, no bounty programme how to report
 - `write-a-security-architecture-review` — Review a design for security gaps and record each gap with the control that would close it.
   - Triggers: write a security architecture review, review a design for security gaps, check a system design for security
 - `write-a-security-test-case` — Write a focused security test that proves a control blocks an abusive request safely.
@@ -2508,7 +2534,7 @@ Router: `routers/travel-lifestyle/SKILL.md` — 18 skills.
 
 ## video-audio
 
-Router: `routers/video-audio/SKILL.md` — 22 skills.
+Router: `routers/video-audio/SKILL.md` — 23 skills.
 
 - `add-a-lower-third-and-branding` — Add a lower third and branding that identify the speaker without covering the content.
   - Triggers: add a lower third and branding, put a name title on a video, place a brand mark on footage
@@ -2544,6 +2570,8 @@ Router: `routers/video-audio/SKILL.md` — 22 skills.
   - Triggers: record a demo video, capture a product demo for publishing, film a walkthrough of the app
 - `record-a-voiceover-cleanly` — Record a voiceover with a treated room, a fixed microphone position and a quiet warm up.
   - Triggers: record a voiceover cleanly, capture a clean voice track, set up a home recording booth for narration
+- `script-a-short-form-product-reel` — Script a 30 to 40 second product reel with a two-second hook, synced captions, one clear claim and a comment-driving closing question.
+  - Triggers: script a product reel, short form video hook, make a tool demo reel
 - `storyboard-a-short-video` — Storyboard a short video as a sequence of frames that each carry one idea.
   - Triggers: storyboard a short video, draw the shots for a video, make a frame by frame video plan
 - `write-a-shot-list-for-a-product-film` — Write a shot list for a product film that names every frame, its size and the purpose it serves.
