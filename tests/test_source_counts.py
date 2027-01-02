@@ -1,7 +1,7 @@
 # tests/test_source_counts.py
 from catalog.source import domain_of
 
-TOTAL_SKILLS = 1239
+TOTAL_SKILLS = 1240
 TOTAL_DOMAINS = 42
 
 EXPECTED = {
@@ -37,7 +37,7 @@ EXPECTED = {
     "personal-finance": 12,
     "productivity": 36,
     "project-management": 26,
-    "relationships-social": 11,
+    "relationships-social": 12,
     "research": 27,
     "sales-marketing": 26,
     "security": 74,

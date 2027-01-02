@@ -1,6 +1,6 @@
 # Master appendix
 
-Generated from `catalog/source` at version 0.1.0. 1239 skills across 42 domains.
+Generated from `catalog/source` at version 0.1.0. 1240 skills across 42 domains.
 
 ## Domain map
 
@@ -38,7 +38,7 @@ Generated from `catalog/source` at version 0.1.0. 1239 skills across 42 domains.
 | `personal-finance` | `routers/personal-finance/SKILL.md` | 12 |
 | `productivity` | `routers/productivity/SKILL.md` | 36 |
 | `project-management` | `routers/project-management/SKILL.md` | 26 |
-| `relationships-social` | `routers/relationships-social/SKILL.md` | 11 |
+| `relationships-social` | `routers/relationships-social/SKILL.md` | 12 |
 | `research` | `routers/research/SKILL.md` | 27 |
 | `sales-marketing` | `routers/sales-marketing/SKILL.md` | 26 |
 | `security` | `routers/security/SKILL.md` | 74 |

@@ -2,7 +2,7 @@
 
 Generated from `catalog/source` at version 0.1.0.
 
-Total skills: 1239 across 42 domains.
+Total skills: 1240 across 42 domains.
 
 ## agent-tooling-meta
 
@@ -1938,10 +1938,12 @@ Router: `routers/project-management/SKILL.md` — 26 skills.
 
 ## relationships-social
 
-Router: `routers/relationships-social/SKILL.md` — 11 skills.
+Router: `routers/relationships-social/SKILL.md` — 12 skills.
 
 - `apologise-well` — Apologise in a way that names the harm, takes responsibility and moves forward.
   - Triggers: apologise well, how to apologise for real, write an apology that lands properly
+- `end-a-friendship-respectfully` — End a friendship clearly and respectfully when continued contact is no longer wanted or healthy.
+  - Triggers: end a friendship respectfully, tell a friend I want to end the friendship, step away from a friendship without escalating conflict
 - `handle-a-friendship-slight` — Handle a small hurt in a friendship by naming it once and checking what it meant.
   - Triggers: handle a friendship slight, my friend let me down how do I raise it, resolve a small betrayal between friends
 - `handle-a-social-invitation-you-cannot-accept` — Decline a social invitation warmly, briefly and without inventing an excuse.
