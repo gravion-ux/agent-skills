@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
   "generated_from": "catalog/source",
-  "skill_count": 1239,
+  "skill_count": 1240,
   "skills": [
     {
       "name": "add-a-citation-to-a-skill",
@@ -5324,6 +5324,12 @@
       "description": "Apologise in a way that names the harm, takes responsibility and moves forward. Use when the user has done something that needs a real apology rather than an excuse.",
       "domain": "relationships-social",
       "path": "skills/relationships-social/apologise-well/SKILL.md"
+    },
+    {
+      "name": "end-a-friendship-respectfully",
+      "description": "End a friendship clearly and respectfully when continued contact is no longer wanted or healthy. Use when the user has decided, or is seriously considering, ending a friendship and wants to communicate the decision without blame or unnecessary escalation.",
+      "domain": "relationships-social",
+      "path": "skills/relationships-social/end-a-friendship-respectfully/SKILL.md"
     },
     {
       "name": "handle-a-friendship-slight",

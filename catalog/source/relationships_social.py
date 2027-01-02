@@ -161,4 +161,22 @@ SKILLS = (
         tags=("decline", "invitation", "social"),
         triggers=("decline a social invitation", "say no to an invitation without an excuse", "politely refuse an event I cannot attend"),
     ),
+    spec(
+        "end-a-friendship-respectfully",
+        summary="End a friendship clearly and respectfully when continued contact is no longer wanted or healthy.",
+        when="the user has decided, or is seriously considering, ending a friendship and wants to communicate the decision without blame or unnecessary escalation",
+        steps=(
+            "Check whether the decision is about a temporary conflict or a settled need to end the relationship.",
+            "Choose a direct, proportionate channel that is safe and appropriate for the history of the friendship.",
+            "State the decision clearly, using first-person language and avoiding a debate over every past disagreement.",
+            "Set any practical contact boundaries and explain how shared plans or belongings will be handled.",
+            "Prepare a brief response to pressure, and allow both people space after the conversation."
+        ),
+        tags=("friendship", "relationship-ending", "communication", "boundaries"),
+        triggers=(
+            "end a friendship respectfully",
+            "tell a friend I want to end the friendship",
+            "step away from a friendship without escalating conflict",
+        ),
+    ),
 )

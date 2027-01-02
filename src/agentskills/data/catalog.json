@@ -16505,6 +16505,49 @@
       ]
     },
     {
+      "name": "end-a-friendship-respectfully",
+      "domain": "relationships-social",
+      "summary": "End a friendship clearly and respectfully when continued contact is no longer wanted or healthy.",
+      "description": "End a friendship clearly and respectfully when continued contact is no longer wanted or healthy. Use when the user has decided, or is seriously considering, ending a friendship and wants to communicate the decision without blame or unnecessary escalation.",
+      "tags": [
+        "friendship",
+        "relationship-ending",
+        "communication",
+        "boundaries"
+      ],
+      "triggers": [
+        "end a friendship respectfully",
+        "tell a friend I want to end the friendship",
+        "step away from a friendship without escalating conflict"
+      ],
+      "steps": [
+        "Check whether the decision is about a temporary conflict or a settled need to end the relationship.",
+        "Choose a direct, proportionate channel that is safe and appropriate for the history of the friendship.",
+        "State the decision clearly, using first-person language and avoiding a debate over every past disagreement.",
+        "Set any practical contact boundaries and explain how shared plans or belongings will be handled.",
+        "Prepare a brief response to pressure, and allow both people space after the conversation."
+      ],
+      "when_to_use": "Use when the user has decided, or is seriously considering, ending a friendship and wants to communicate the decision without blame or unnecessary escalation.",
+      "when_not_to_use": "Do not use this for a workplace conflict that needs a formal process; use communication or business-ops instead.",
+      "inputs": [
+        "The situation and the relationship",
+        "What the user wants to happen next",
+        "The tone and the boundaries that apply"
+      ],
+      "output_contract": "A suggested approach with wording the user can adapt, plus the outcome to watch for.",
+      "checks": [
+        "The tone matches the relationship",
+        "The ask is reasonable and specific",
+        "The user can edit before sending"
+      ],
+      "safety": "Never send the message without approval, and never advise on a situation where the user is at risk of harm.",
+      "related": [
+        "handle-a-friendship-slight",
+        "keep-a-long-distance-friendship",
+        "handle-a-social-invitation-you-cannot-accept"
+      ]
+    },
+    {
       "name": "enforce-authorisation-on-an-api",
       "domain": "security",
       "summary": "Enforce resource-level authorisation across API routes with deny-by-default access tests.",

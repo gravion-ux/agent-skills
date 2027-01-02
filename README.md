@@ -4,7 +4,7 @@
 
 *Demo: routing a task to the best-matching skill in the library.*
 
-A library of **1,239 agent skills** across **42 domains**, with a deterministic router that
+A library of **1,240 agent skills** across **42 domains**, with a deterministic router that
 selects the right skill (and the right chain of skills) for any task — from everyday
 assistant work down to single-step micro-tasks.
 
@@ -58,12 +58,12 @@ assistant work down to single-step micro-tasks.
 | `mobile-desktop` | 22 | `networking` | 26 |
 | `observability` | 26 | `personal-finance` | 12 |
 | `productivity` | 36 | `project-management` | 26 |
-| `relationships-social` | 11 | `research` | 27 |
+| `relationships-social` | 12 | `research` | 27 |
 | `sales-marketing` | 26 | `security` | 74 |
 | `software-engineering` | 66 | `technical-writing` | 22 |
 | `testing-qa` | 34 | `travel-lifestyle` | 18 |
 | `video-audio` | 23 | `web-development` | 52 |
-| **Total** | **1,239** | | |
+| **Total** | **1,240** | | |
 
 The generated, always-current version of this table lives in
 [`catalog/CATALOG.md`](catalog/CATALOG.md).
